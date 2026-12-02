@@ -1,16 +1,22 @@
 {
-"atualizado": "2026-12-01T09:30-03:00",
+"atualizado": "2026-12-02T09:22-03:00",
 "limite": 150.0,
 "primeira": false,
 "paginas": 89,
-"novos": [],
+"novos": [
+"B07WJR8SWX",
+"B0CDGD973C",
+"B08DSS7HJ3",
+"B0876ZL9D4",
+"B0CYZZJ1QF",
+"B09MNNCHYG"
+],
 "jazz": [
 "B0B53KZPDH",
 "B0D1VWKQK8",
 "B0BMSKP5TY",
 "B0D7T7Z73G",
 "B01C9PIFL4",
-"B0CX4RYQC6",
 "B0DN8HS9QL",
 "B0BKV34246",
 "B0CJ768WK7",
@@ -19,6 +25,7 @@
 "B0C6PXV8PT",
 "B0DRXZZLFY",
 "B0CJP32D6J",
+"B01J1TDXXQ",
 "B0F67G3BZH",
 "B07K4ZCNNN",
 "B0CHK1BX82",
@@ -31,20 +38,21 @@
 "B07WNLY2CW",
 "B0F5NBTS62",
 "B0DB8WPXQW",
-"B01J1TDXXQ",
 "B0D33TLNFG",
 "B07QWNQQP3",
+"B0CX4RYQC6",
+"B0D6BYS1K6",
 "B0DGDDK9DK",
 "B0F5N1CSM7",
 "B0F4DT36ZM",
+"B0BQ3VC5QS",
 "B0C825KR4R",
 "B0D5SFM7T7",
 "B0CCK4YZP4",
 "B0DXYNM7VB",
 "B07VCMLR64",
 "B0BYPLBS6T",
-"B0D4VWPX52",
-"B0D6BYS1K6"
+"B0D4VWPX52"
 ],
 "discos": [
 {
@@ -75,12 +83,12 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0CJSNP5KP",
-"titulo": "BROKEN HEART B/W GIMME GIMME",
-"artista": "The Contessas",
+"asin": "B0BNJT5JHM",
+"titulo": "QUELLE (colour VINYL)",
+"artista": "",
 "ano": "2025",
-"preco": 55.38,
-"foto": "https://m.media-amazon.com/images/I/61UNJrDlE4L._AC_UY218_.jpg",
+"preco": 55.04,
+"foto": "https://m.media-amazon.com/images/I/51FRett9xqL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -108,15 +116,6 @@
 "ano": "2018",
 "preco": 59.3,
 "foto": "https://m.media-amazon.com/images/I/81O0VEEOnEL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0BNJT5JHM",
-"titulo": "QUELLE (colour VINYL)",
-"artista": "",
-"ano": "2025",
-"preco": 61.15,
-"foto": "https://m.media-amazon.com/images/I/51FRett9xqL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -282,15 +281,6 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
-"asin": "B005CQ26WC",
-"titulo": "See The Sun",
-"artista": "",
-"ano": "2025",
-"preco": 73.01,
-"foto": "https://m.media-amazon.com/images/I/41A8wCXWSAS._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B0B1HVFVQQ",
 "titulo": "JUNGLE ROCK",
 "artista": "Hank Mizell",
@@ -306,6 +296,15 @@
 "ano": "2025",
 "preco": 73.8,
 "foto": "https://m.media-amazon.com/images/I/51bLqfDOLaL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B005CQ26WC",
+"titulo": "See The Sun",
+"artista": "",
+"ano": "2025",
+"preco": 73.84,
+"foto": "https://m.media-amazon.com/images/I/41A8wCXWSAS._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -327,15 +326,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0DC14D2ND",
-"titulo": "Only Last Night",
-"artista": "Herman's Hermits",
-"ano": "2024",
-"preco": 74.3,
-"foto": "https://m.media-amazon.com/images/I/8180ioTU1dL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B01HXGXHDU",
 "titulo": "Breaking The Rules",
 "artista": "",
@@ -351,15 +341,6 @@
 "ano": "",
 "preco": 74.77,
 "foto": "https://m.media-amazon.com/images/I/91u+TW7EUcL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B087CRN3BQ",
-"titulo": "Tiny Little Movies",
-"artista": "Will Hoge",
-"ano": "2020",
-"preco": 74.82,
-"foto": "https://m.media-amazon.com/images/I/81awOojiM4L._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -406,6 +387,18 @@
 "preco": 75.71,
 "foto": "https://m.media-amazon.com/images/I/71c4VTUIPML._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B07WJR8SWX",
+"titulo": "Jules",
+"artista": "Julien Chang",
+"ano": "2025",
+"preco": 75.94,
+"foto": "https://m.media-amazon.com/images/I/91thEb6kE9L._AC_UY218_.jpg",
+"visto": "2026-12-02T09:22-03:00",
+"nota": 82,
+"nota_url": "https://www.metacritic.com/music/jules/julien-chang/critic-reviews/",
+"nota_desde": "2026-12-02T09:22"
 },
 {
 "asin": "B08G9L6Z72",
@@ -591,21 +584,21 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B0CB8RQLLD",
+"titulo": "Love Grows (Where My Rosemary Goes) - Picture Disc 7-Inch Vinyl",
+"artista": "Edison Lighthouse",
+"ano": "2025",
+"preco": 79.43,
+"foto": "https://m.media-amazon.com/images/I/91ubFnH0x+L._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B00F3OLVEW",
 "titulo": "Prayer of the Woods",
 "artista": "",
 "ano": "2025",
 "preco": 79.52,
 "foto": "https://m.media-amazon.com/images/I/81s30lHGP1L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B01MRD6UFV",
-"titulo": "OTHER LOVE SONGS",
-"artista": "",
-"ano": "2025",
-"preco": 79.62,
-"foto": "https://m.media-amazon.com/images/I/816at0tZfuL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -690,30 +683,12 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B01LA4WD1S",
-"titulo": "Got Dressed Up To Be Let Down",
-"artista": "",
-"ano": "",
-"preco": 80.9,
-"foto": "https://m.media-amazon.com/images/I/71bHI8A5nwL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B079JGMNNC",
 "titulo": "Fly With Me",
 "artista": "Iration",
 "ano": "2025",
 "preco": 80.93,
 "foto": "https://m.media-amazon.com/images/I/71RNI97D03L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0CB8RQLLD",
-"titulo": "Love Grows (Where My Rosemary Goes) - Picture Disc 7-Inch Vinyl",
-"artista": "Edison Lighthouse",
-"ano": "2025",
-"preco": 81.03,
-"foto": "https://m.media-amazon.com/images/I/91ubFnH0x+L._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -771,30 +746,12 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B09H4CHCQM",
-"titulo": "Peso In My Pocket",
-"artista": "Toby Keith",
-"ano": "2021",
-"preco": 81.41,
-"foto": "https://m.media-amazon.com/images/I/81ut-jGHKGL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B09KM45TL4",
 "titulo": "Real Heart (Black)",
 "artista": "",
 "ano": "2025",
 "preco": 81.43,
 "foto": "https://m.media-amazon.com/images/I/711w0rHF5pL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B08CWM9RL9",
-"titulo": "Rudolph The Red Nosed Reindeer And Other Christmas Classics",
-"artista": "Gene Autry",
-"ano": "2020",
-"preco": 81.49,
-"foto": "https://m.media-amazon.com/images/I/71zxG9rG2fL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -880,6 +837,15 @@
 "ano": "2025",
 "preco": 81.99,
 "foto": "https://m.media-amazon.com/images/I/41aUJ2cyGbL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B08CWM9RL9",
+"titulo": "Rudolph The Red Nosed Reindeer And Other Christmas Classics",
+"artista": "Gene Autry",
+"ano": "2020",
+"preco": 82.28,
+"foto": "https://m.media-amazon.com/images/I/71zxG9rG2fL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -1012,16 +978,13 @@
 "nota_desde": "2026-11-02T17:21"
 },
 {
-"asin": "B0992YK98S",
-"titulo": "The Dreaming Fields",
-"artista": "Matraca Berg",
+"asin": "B0CLFKKW7G",
+"titulo": "Popsicle Obstacle",
+"artista": "Islandman",
 "ano": "2025",
-"preco": 83.79,
-"foto": "https://m.media-amazon.com/images/I/71sZvboTsSL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"nota": 82,
-"nota_url": "https://www.metacritic.com/music/the-dreaming-fields/matraca-berg/critic-reviews/",
-"nota_desde": "2026-11-02T17:21"
+"preco": 83.84,
+"foto": "https://m.media-amazon.com/images/I/31T1e09bZML._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B00NAXE7L2",
@@ -1033,12 +996,12 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B07NBCMW7W",
-"titulo": "Ground Trouble Jaw / Walt Wolfman",
-"artista": "SWIFT,RICHARD",
-"ano": "2025",
-"preco": 84.06,
-"foto": "https://m.media-amazon.com/images/I/81yHuVBREjL._AC_UY218_.jpg",
+"asin": "B0CVJRQJGX",
+"titulo": "NO BETTER TIME (EP)",
+"artista": "Dylan Gossett",
+"ano": "2026",
+"preco": 83.97,
+"foto": "https://m.media-amazon.com/images/I/71U+iPhdkyL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -1156,15 +1119,6 @@
 "ano": "2025",
 "preco": 85.36,
 "foto": "https://m.media-amazon.com/images/I/71dFL1HShsL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0CGF61L7S",
-"titulo": "Restless Thoughts[Turquoise LP]",
-"artista": "",
-"ano": "2025",
-"preco": 85.37,
-"foto": "https://m.media-amazon.com/images/I/81FmzHTSbhL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -1436,6 +1390,15 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B0C9KKR18H",
+"titulo": "Movie Of The Week",
+"artista": "Shakey Graves",
+"ano": "2025",
+"preco": 87.36,
+"foto": "https://m.media-amazon.com/images/I/618U3ShvzOL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B09TDZCB94",
 "titulo": "Singles Vol.1 (tan)",
 "artista": "Slow Meadow",
@@ -1535,15 +1498,6 @@
 "ano": "",
 "preco": 87.65,
 "foto": "https://m.media-amazon.com/images/I/61Jntn6IlAL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B081WPY6BG",
-"titulo": "TORNILLO",
-"artista": "",
-"ano": "2025",
-"preco": 87.68,
-"foto": "https://m.media-amazon.com/images/I/719GT5uG+lL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -1667,15 +1621,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B07HQ9XT8F",
-"titulo": "Raunchy & Other Great Instrumentals",
-"artista": "Bill Justis",
-"ano": "2025",
-"preco": 88.72,
-"foto": "https://m.media-amazon.com/images/I/71JTbjrj63L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B09Y1L2FWX",
 "titulo": "FARM TO TABLE",
 "artista": "Bartees Strange",
@@ -1709,6 +1654,15 @@
 "nota_desde": "2026-11-29T19:22"
 },
 {
+"asin": "B0CHZ21XHM",
+"titulo": "WHEEL (30TH ANNIVERSARY/REMASTERED)",
+"artista": "Rosanne Cash",
+"ano": "2025",
+"preco": 88.9,
+"foto": "https://m.media-amazon.com/images/I/716vl921CyL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0CK4LR883",
 "titulo": "Squeeze The Needle",
 "artista": "",
@@ -1724,15 +1678,6 @@
 "ano": "",
 "preco": 88.98,
 "foto": "https://m.media-amazon.com/images/I/7170PHbcfgL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B09YBYZT24",
-"titulo": "EDEN",
-"artista": "Joyce DiDonato",
-"ano": "2023",
-"preco": 89.09,
-"foto": "https://m.media-amazon.com/images/I/719uwM19KiL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -1830,15 +1775,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0CVJRQJGX",
-"titulo": "NO BETTER TIME (EP)",
-"artista": "Dylan Gossett",
-"ano": "2026",
-"preco": 89.54,
-"foto": "https://m.media-amazon.com/images/I/71U+iPhdkyL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B095HWCT5W",
 "titulo": "Yard Sale",
 "artista": "Suzanne Santo",
@@ -1884,6 +1820,15 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B09YBYZT24",
+"titulo": "EDEN",
+"artista": "Joyce DiDonato",
+"ano": "2023",
+"preco": 89.9,
+"foto": "https://m.media-amazon.com/images/I/719uwM19KiL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B00JANDVXG",
 "titulo": "Walk Me Home",
 "artista": "",
@@ -1899,6 +1844,15 @@
 "ano": "2025",
 "preco": 89.99,
 "foto": "https://m.media-amazon.com/images/I/91KipnD6JwL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0BMZ8FYXG",
+"titulo": "Original Dap King",
+"artista": "",
+"ano": "2025",
+"preco": 90.33,
+"foto": "https://m.media-amazon.com/images/I/615tBenpsNL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -2142,6 +2096,15 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B0C6R71H5Z",
+"titulo": "SWIM TEAM",
+"artista": "",
+"ano": "2025",
+"preco": 91.8,
+"foto": "https://m.media-amazon.com/images/I/71SL2p4D6dL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0CKWN5FYW",
 "titulo": "It's Always Christmas Somewhere",
 "artista": "Alela Diane & The Hackles",
@@ -2151,21 +2114,21 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B07G2D7QF1",
-"titulo": "Peaced And Slightly Pulverized",
-"artista": "",
-"ano": "2025",
-"preco": 91.92,
-"foto": "https://m.media-amazon.com/images/I/81FLGgEE7yL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B082JNSTWX",
 "titulo": "Pearl Snaps (Reissue)",
 "artista": "Jason Boland & The Stragglers",
 "ano": "2020",
 "preco": 91.99,
 "foto": "https://m.media-amazon.com/images/I/71Sz36psXML._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B09NDX5YRM",
+"titulo": "Skeletal Lightning",
+"artista": "",
+"ano": "2025",
+"preco": 92.23,
+"foto": "https://m.media-amazon.com/images/I/811DpWD+0JL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -2568,6 +2531,18 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B09HR26L8K",
+"titulo": "The Light Saw Me",
+"artista": "Jason Boland & The Stragglers",
+"ano": "2025",
+"preco": 94.37,
+"foto": "https://m.media-amazon.com/images/I/81eBn+sWDpL._AC_UY218_.jpg",
+"visto": "2026-11-03T20:14-03:00",
+"nota": 74,
+"nota_url": "https://www.metacritic.com/music/the-light-saw-me/jason-boland-the-stragglers/critic-reviews/",
+"nota_desde": "2026-11-03T20:14"
+},
+{
 "asin": "B0BFFR55KH",
 "titulo": "SUN STILL SEEMS TO MOVE (COKE BOTTLE CLEAR VINYL)",
 "artista": "Shannen Moser",
@@ -2628,15 +2603,6 @@
 "ano": "2024",
 "preco": 94.88,
 "foto": "https://m.media-amazon.com/images/I/61emCEySpqL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0CNPH2QZQ",
-"titulo": "Bitchcraft (Colored Vinyl, Orange, Limited Edition)",
-"artista": "",
-"ano": "",
-"preco": 94.88,
-"foto": "https://m.media-amazon.com/images/I/81KFSGuCeXL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -3054,15 +3020,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0C9KKR18H",
-"titulo": "Movie Of The Week",
-"artista": "Shakey Graves",
-"ano": "2025",
-"preco": 97.07,
-"foto": "https://m.media-amazon.com/images/I/618U3ShvzOL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B088N62GXN",
 "titulo": "Dandelion",
 "artista": "Carolina Story",
@@ -3099,6 +3056,15 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B0CDGD973C",
+"titulo": "Sounds of North American Frogs",
+"artista": "Various Artists",
+"ano": "2025",
+"preco": 97.4,
+"foto": "https://m.media-amazon.com/images/I/71lVQ+H21WL._AC_UY218_.jpg",
+"visto": "2026-12-02T09:22-03:00"
+},
+{
 "asin": "B0CFC74K9F",
 "titulo": "VOLUME 1",
 "artista": "Craig Owens",
@@ -3117,12 +3083,30 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B09HSKX7V7",
+"titulo": "Stress Dreams",
+"artista": "Greensky Bluegrass",
+"ano": "2022",
+"preco": 97.53,
+"foto": "https://m.media-amazon.com/images/I/91NnVC19IxL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0BS1Q11XP",
 "titulo": "A Study of the Human Experience (Atlantic 75th Anniversary) - Volume 1 & 2",
 "artista": "",
 "ano": "",
 "preco": 97.58,
 "foto": "https://m.media-amazon.com/images/I/71PNIavr3WL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B09KN2Q84V",
+"titulo": "Back To Us [LP]",
+"artista": "",
+"ano": "2025",
+"preco": 97.6,
+"foto": "https://m.media-amazon.com/images/I/81fc-uqqnML._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -3186,6 +3170,15 @@
 "ano": "2025",
 "preco": 97.86,
 "foto": "https://m.media-amazon.com/images/I/619wMlEZmLL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0CSKSTJS6",
+"titulo": "EXTRA LIFE (POSIONBLOOM VINYL)",
+"artista": "Crushed",
+"ano": "2025",
+"preco": 98.06,
+"foto": "https://m.media-amazon.com/images/I/91B+L6J8UQL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -3279,15 +3272,6 @@
 "ano": "2024",
 "preco": 98.65,
 "foto": "https://m.media-amazon.com/images/I/91wNQcW-HKL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0CHZ21XHM",
-"titulo": "WHEEL (30TH ANNIVERSARY/REMASTERED)",
-"artista": "Rosanne Cash",
-"ano": "2025",
-"preco": 98.78,
-"foto": "https://m.media-amazon.com/images/I/716vl921CyL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -3522,15 +3506,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0C6TW72FR",
-"titulo": "That Grand, Old Feeling",
-"artista": "William Matheny",
-"ano": "2025",
-"preco": 100.25,
-"foto": "https://m.media-amazon.com/images/I/81vpR+pSveL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B0BSNTQKHN",
 "titulo": "YOU ONLY GET A FEW",
 "artista": "Upstate",
@@ -3546,6 +3521,15 @@
 "ano": "2023",
 "preco": 100.37,
 "foto": "https://m.media-amazon.com/images/I/61Rwwi71UQL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0C6TW72FR",
+"titulo": "That Grand, Old Feeling",
+"artista": "William Matheny",
+"ano": "2025",
+"preco": 100.39,
+"foto": "https://m.media-amazon.com/images/I/81vpR+pSveL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -3582,15 +3566,6 @@
 "ano": "2024",
 "preco": 100.44,
 "foto": "https://m.media-amazon.com/images/I/91lP+4kgb9L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B07D5952NB",
-"titulo": "Love And Loathing",
-"artista": "WITH CONFIDENCE",
-"ano": "",
-"preco": 100.47,
-"foto": "https://m.media-amazon.com/images/I/811CeNgfc8L._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -3807,15 +3782,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0C6R71H5Z",
-"titulo": "SWIM TEAM",
-"artista": "",
-"ano": "2025",
-"preco": 102.0,
-"foto": "https://m.media-amazon.com/images/I/71SL2p4D6dL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B0C6V4WXW9",
 "titulo": "Antipodes",
 "artista": "Caroline Jones",
@@ -3870,13 +3836,13 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B01EU0HCEC",
-"titulo": "Lonesome On'ry and Mean: A Tribute To Waylon Jennings",
-"artista": "",
+"asin": "B09Q6GLB2D",
+"titulo": "NORMAL NEVER WAS V",
+"artista": "Crass",
 "ano": "2025",
-"preco": 102.18,
-"foto": "https://m.media-amazon.com/images/I/61Ntkbyn+KS._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
+"preco": 102.33,
+"foto": "https://m.media-amazon.com/images/I/71UctPJuPzL._AC_UY218_.jpg",
+"visto": "2026-11-03T20:14-03:00"
 },
 {
 "asin": "B0DMJNCJ9K",
@@ -3991,12 +3957,12 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0CX4RYQC6",
-"titulo": "Amen",
-"artista": "Joy Guidry",
-"ano": "2024",
-"preco": 102.93,
-"foto": "https://m.media-amazon.com/images/I/710XlDqikTL._AC_UY218_.jpg",
+"asin": "B0CJJPZJCF",
+"titulo": "Scrooge A Christmas Carol (Music From The Netflix Film)",
+"artista": "Various Artists",
+"ano": "2025",
+"preco": 102.87,
+"foto": "https://m.media-amazon.com/images/I/81fNWiC-TQL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -4014,7 +3980,7 @@
 "artista": "Busra Kayikci",
 "ano": "2024",
 "preco": 103.09,
-"foto": "https://m.media-amazon.com/images/I/61KEYiqogJL._AC_UY218_.jpg",
+"foto": "https://m.media-amazon.com/images/I/71gvkxxq2GL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -4097,6 +4063,15 @@
 "preco": 103.99,
 "foto": "https://m.media-amazon.com/images/I/6148NMZsy+L._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0CHM6P3V1",
+"titulo": "Invaluable Vol. 1 & 2",
+"artista": "Delilah Holliday",
+"ano": "2025",
+"preco": 104.01,
+"foto": "https://m.media-amazon.com/images/I/81ZRixYpIRL._AC_UY218_.jpg",
+"visto": "2026-11-03T20:14-03:00"
 },
 {
 "asin": "B0CDHQ84DM",
@@ -4301,18 +4276,6 @@
 "preco": 104.84,
 "foto": "https://m.media-amazon.com/images/I/916CoYektGL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B09HR26L8K",
-"titulo": "The Light Saw Me",
-"artista": "Jason Boland & The Stragglers",
-"ano": "2025",
-"preco": 104.85,
-"foto": "https://m.media-amazon.com/images/I/81eBn+sWDpL._AC_UY218_.jpg",
-"visto": "2026-11-03T20:14-03:00",
-"nota": 74,
-"nota_url": "https://www.metacritic.com/music/the-light-saw-me/jason-boland-the-stragglers/critic-reviews/",
-"nota_desde": "2026-11-03T20:14"
 },
 {
 "asin": "B0CJ5W55LQ",
@@ -4882,15 +4845,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0CQBDCPCT",
-"titulo": "House Flipper 2 (Original Soundtrack)",
-"artista": "Weifan Chang",
-"ano": "2024",
-"preco": 108.25,
-"foto": "https://m.media-amazon.com/images/I/81orokwPRgL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B07C5BQMY2",
 "titulo": "Live Vibes [Yellow LP]",
 "artista": "Tank And The Bangas",
@@ -4915,6 +4869,15 @@
 "ano": "2024",
 "preco": 108.37,
 "foto": "https://m.media-amazon.com/images/I/71P0UHcaeRL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0CQBDCPCT",
+"titulo": "House Flipper 2 (Original Soundtrack)",
+"artista": "Weifan Chang",
+"ano": "2024",
+"preco": 108.4,
+"foto": "https://m.media-amazon.com/images/I/81orokwPRgL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -5161,6 +5124,18 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B01C3ILMZI",
+"titulo": "Juarez",
+"artista": "Terry Allen",
+"ano": "2025",
+"preco": 109.88,
+"foto": "https://m.media-amazon.com/images/I/81uxZzM+kxL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"nota": 84,
+"nota_url": "https://www.metacritic.com/music/juarez-reissue/terry-allen/critic-reviews/",
+"nota_desde": "2026-11-02T17:21"
+},
+{
 "asin": "B0CC9NZP7W",
 "titulo": "CAVES [LP]",
 "artista": "NEEDTOBREATHE",
@@ -5206,12 +5181,30 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B01J1TDXXQ",
+"titulo": "Going Places",
+"artista": "Herb Alpert & the Tijuana Bras",
+"ano": "2019",
+"preco": 110.33,
+"foto": "https://m.media-amazon.com/images/I/817pMBGGLjL._AC_UY218_.jpg",
+"visto": "2026-11-23T15:01-03:00"
+},
+{
 "asin": "B011Q2B14O",
 "titulo": "Lonely Roller",
 "artista": "",
 "ano": "",
 "preco": 110.34,
 "foto": "https://m.media-amazon.com/images/I/71rv4pLF7UL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
+"asin": "B0B5S4L6MW",
+"titulo": "Artist 2.0",
+"artista": "A Boogie Wit da Hoodie",
+"ano": "2022",
+"preco": 110.35,
+"foto": "https://m.media-amazon.com/images/I/61MVI2uptYL._AC_UY218_.jpg",
 "visto": "2026-11-22T19:57-03:00"
 },
 {
@@ -5700,7 +5693,7 @@
 "artista": "Miguel Bose",
 "ano": "2024",
 "preco": 113.25,
-"foto": "https://m.media-amazon.com/images/I/51Gk+Cwd0eL._AC_UY218_.jpg",
+"foto": "https://m.media-amazon.com/images/I/61gPwgJrSiL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -5809,15 +5802,6 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
-"asin": "B09Q6GLB2D",
-"titulo": "NORMAL NEVER WAS V",
-"artista": "Crass",
-"ano": "2025",
-"preco": 113.7,
-"foto": "https://m.media-amazon.com/images/I/71UctPJuPzL._AC_UY218_.jpg",
-"visto": "2026-11-03T20:14-03:00"
-},
-{
 "asin": "B08W7DWQLF",
 "titulo": "XXXX",
 "artista": "You Say Party",
@@ -5860,15 +5844,6 @@
 "ano": "2025",
 "preco": 113.91,
 "foto": "https://m.media-amazon.com/images/I/81brwp8GjqL._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
-},
-{
-"asin": "B09R38Q4TY",
-"titulo": "Hollow Heart",
-"artista": "The Hanging Stars",
-"ano": "2022",
-"preco": 113.93,
-"foto": "https://m.media-amazon.com/images/I/71jTo9Mtx+L._AC_UY218_.jpg",
 "visto": "2026-11-22T19:57-03:00"
 },
 {
@@ -5965,15 +5940,6 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
-"asin": "B0CJJPZJCF",
-"titulo": "Scrooge A Christmas Carol (Music From The Netflix Film)",
-"artista": "Various Artists",
-"ano": "2025",
-"preco": 114.3,
-"foto": "https://m.media-amazon.com/images/I/81fNWiC-TQL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B0849VNRXR",
 "titulo": "Dualtone Christmas (Various Artists) [Vinyl] Various Artists",
 "artista": "Various Artists",
@@ -6026,6 +5992,15 @@
 "preco": 114.59,
 "foto": "https://m.media-amazon.com/images/I/61lvuw5vgKL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B09R38Q4TY",
+"titulo": "Hollow Heart",
+"artista": "The Hanging Stars",
+"ano": "2022",
+"preco": 114.63,
+"foto": "https://m.media-amazon.com/images/I/71jTo9Mtx+L._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
 },
 {
 "asin": "B07DNQH27M",
@@ -6167,15 +6142,6 @@
 "preco": 115.44,
 "foto": "https://m.media-amazon.com/images/I/61Wj9-qYn9L._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0CHM6P3V1",
-"titulo": "Invaluable Vol. 1 & 2",
-"artista": "Delilah Holliday",
-"ano": "2025",
-"preco": 115.57,
-"foto": "https://m.media-amazon.com/images/I/81ZRixYpIRL._AC_UY218_.jpg",
-"visto": "2026-11-03T20:14-03:00"
 },
 {
 "asin": "B0C5B24Q78",
@@ -6433,15 +6399,6 @@
 "nota_desde": "2026-11-22T19:57"
 },
 {
-"asin": "B07TKNFVQJ",
-"titulo": "Lookout Low",
-"artista": "",
-"ano": "",
-"preco": 116.85,
-"foto": "https://m.media-amazon.com/images/I/91h0mBaPi0L._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
 "asin": "B0DST653Y4",
 "titulo": "Justus (180 Gram Clear Violet Vinyl/Anniversary Edition/Gatefold Cover)",
 "artista": "The Monkees",
@@ -6478,6 +6435,15 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
+"asin": "B077G46HDY",
+"titulo": "It's Not Us",
+"artista": "Umphrey's McGee",
+"ano": "2025",
+"preco": 117.17,
+"foto": "https://m.media-amazon.com/images/I/A1gLQMpSt8L._AC_UY218_.jpg",
+"visto": "2026-11-09T09:49-03:00"
+},
+{
 "asin": "B0CGXQH6CY",
 "titulo": "So Runs the World Away (METALLIC SILVER VINYL)",
 "artista": "Josh Ritter",
@@ -6508,6 +6474,33 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B0BD7W8L6G",
+"titulo": "LOOKING GLASS",
+"artista": "",
+"ano": "2025",
+"preco": 117.59,
+"foto": "https://m.media-amazon.com/images/I/71FceGSedeL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0CXMCH5TN",
+"titulo": "SUPER MAGICK",
+"artista": "Better Than Ezra",
+"ano": "2024",
+"preco": 117.6,
+"foto": "https://m.media-amazon.com/images/I/910IR-SGzWL._AC_UY218_.jpg",
+"visto": "2026-11-03T20:14-03:00"
+},
+{
+"asin": "B00UN7FIT8",
+"titulo": "Land",
+"artista": "",
+"ano": "",
+"preco": 117.62,
+"foto": "https://m.media-amazon.com/images/I/71CEnrj+prL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0DB64QVBC",
 "titulo": "Music Is Connection",
 "artista": "Ryan Keberle, Catharsis",
@@ -6515,6 +6508,99 @@
 "preco": 117.69,
 "foto": "https://m.media-amazon.com/images/I/818Pirn++ML._AC_UY218_.jpg",
 "visto": "2026-11-22T19:57-03:00"
+},
+{
+"asin": "B06XXVGKPB",
+"titulo": "Hymns To The Night",
+"artista": "",
+"ano": "",
+"preco": 117.78,
+"foto": "https://m.media-amazon.com/images/I/71ZTaz+EUmL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
+"asin": "B0DHD7LVNS",
+"titulo": "A Holly Jolly Christmas[Snow White 7\" Single]",
+"artista": "Burl Ives",
+"ano": "2024",
+"preco": 117.79,
+"foto": "https://m.media-amazon.com/images/I/712BIcD5rgL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0BFQMBDR6",
+"titulo": "DANCER",
+"artista": "Born Without Bones",
+"ano": "2025",
+"preco": 117.81,
+"foto": "https://m.media-amazon.com/images/I/81v517ApfSL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
+"asin": "B07F44ZYJD",
+"titulo": "Great America",
+"artista": "",
+"ano": "",
+"preco": 117.85,
+"foto": "https://m.media-amazon.com/images/I/81LMWLSqnzL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B00H5DNBGU",
+"titulo": "Along the Way",
+"artista": "Mark Mcguire",
+"ano": "2014",
+"preco": 117.85,
+"foto": "https://m.media-amazon.com/images/I/71Yhnxsk+gL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00",
+"nota": 75,
+"nota_url": "https://www.metacritic.com/music/along-the-way/mark-mcguire/critic-reviews/",
+"nota_desde": "2026-11-22T19:57"
+},
+{
+"asin": "B0B7DKN345",
+"titulo": "Harlequin [Vinyl] Sofie Royer",
+"artista": "ROYER,SOFIE",
+"ano": "2022",
+"preco": 117.9,
+"foto": "https://m.media-amazon.com/images/I/71rrhOGqnxL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B09T2XGZ3R",
+"titulo": "Salutations",
+"artista": "",
+"ano": "",
+"preco": 117.97,
+"foto": "https://m.media-amazon.com/images/I/714XF5d7yxL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B08M7JBF5M",
+"titulo": "Black Sheep (Lp) Clr",
+"artista": "Meade Austin",
+"ano": "2020",
+"preco": 118.06,
+"foto": "https://m.media-amazon.com/images/I/510y14JTkzL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
+"asin": "B0BJQCW1JC",
+"titulo": "SOUTHERN CHARM",
+"artista": "Alex Melton",
+"ano": "2025",
+"preco": 118.19,
+"foto": "https://m.media-amazon.com/images/I/91mHkscZOkL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0B75F92KP",
+"titulo": "It's Just a Dream",
+"artista": "BLOOM,KATH",
+"ano": "2025",
+"preco": 118.21,
+"foto": "https://m.media-amazon.com/images/I/71lfDFUGdRL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B0BBN4HXZL",
@@ -6604,15 +6690,6 @@
 "nota_desde": "2026-11-22T19:57"
 },
 {
-"asin": "B0DCGJ548Q",
-"titulo": "New Ghosts",
-"artista": "The Copyrights",
-"ano": "2024",
-"preco": 118.52,
-"foto": "https://m.media-amazon.com/images/I/91KQGemmqNL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B07N9LRN33",
 "titulo": "Absolute Zero",
 "artista": "Bruce Hornsby",
@@ -6623,6 +6700,15 @@
 "nota": 82,
 "nota_url": "https://www.metacritic.com/music/absolute-zero/bruce-hornsby/critic-reviews/",
 "nota_desde": "2026-11-02T17:21"
+},
+{
+"asin": "B08DSS7HJ3",
+"titulo": "Ultimate Christmas [2 LP]",
+"artista": "Peggy Lee",
+"ano": "2020",
+"preco": 118.55,
+"foto": "https://m.media-amazon.com/images/I/617hggf3rVL._AC_UY218_.jpg",
+"visto": "2026-12-02T09:22-03:00"
 },
 {
 "asin": "B09FTKDF5P",
@@ -6673,15 +6759,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0CKY3HWP5",
-"titulo": "Jangle Bells: A Rough Trade Shops Christmas Selection / Various",
-"artista": "Jangle Bells: Rough Trade Shops Xmas Selection",
-"ano": "2025",
-"preco": 118.87,
-"foto": "https://m.media-amazon.com/images/I/719tkyP9fEL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B0F5NBTS62",
 "titulo": "Flutes & Strings",
 "artista": "Myron Walden",
@@ -6725,6 +6802,15 @@
 "preco": 119.01,
 "foto": "https://m.media-amazon.com/images/I/71UY3pLCuKL._AC_UY218_.jpg",
 "visto": "2026-11-10T10:17-03:00"
+},
+{
+"asin": "B0CKY3HWP5",
+"titulo": "Jangle Bells: A Rough Trade Shops Christmas Selection / Various",
+"artista": "Jangle Bells: Rough Trade Shops Xmas Selection",
+"ano": "2025",
+"preco": 119.01,
+"foto": "https://m.media-amazon.com/images/I/719tkyP9fEL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B0C6B3HF59",
@@ -6781,15 +6867,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0948RP5V9",
-"titulo": "Depreciated [LP]",
-"artista": "John R. Miller",
-"ano": "2021",
-"preco": 119.47,
-"foto": "https://m.media-amazon.com/images/I/71ra2LF4iML._AC_UY218_.jpg",
-"visto": "2026-11-26T10:19-03:00"
-},
-{
 "asin": "B0D2L8569R",
 "titulo": "BARATO & ROMANTICO",
 "artista": "Maximiliano Calvo",
@@ -6805,6 +6882,15 @@
 "ano": "2025",
 "preco": 119.91,
 "foto": "https://m.media-amazon.com/images/I/71Cn8xxyt+L._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0CNPH2QZQ",
+"titulo": "Bitchcraft (Colored Vinyl, Orange, Limited Edition)",
+"artista": "",
+"ano": "",
+"preco": 119.98,
+"foto": "https://m.media-amazon.com/images/I/81KFSGuCeXL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -6853,24 +6939,6 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
-"asin": "B0B6CKGCZB",
-"titulo": "CHRISTMAS IN THE AIRE LP",
-"artista": "MANNHEIM STEAMROLLER",
-"ano": "2022",
-"preco": 120.38,
-"foto": "https://m.media-amazon.com/images/I/81hHxoJd3jL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0BZFCCWLN",
-"titulo": "DEBUSSY: & 144;TUDES",
-"artista": "Anne Queffelec",
-"ano": "2025",
-"preco": 120.39,
-"foto": "https://m.media-amazon.com/images/I/91B9n4I1WmL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B01A6CYSS6",
 "titulo": "Little Windows",
 "artista": "Teddy Thompson and Kelly Jones",
@@ -6905,15 +6973,6 @@
 "preco": 120.54,
 "foto": "https://m.media-amazon.com/images/I/710b06BiyYL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B07S28XGKK",
-"titulo": "Rouge",
-"artista": "Yuna",
-"ano": "",
-"preco": 120.56,
-"foto": "https://m.media-amazon.com/images/I/61ND1XWpkuL._AC_UY218_.jpg",
-"visto": "2026-11-14T07:31-03:00"
 },
 {
 "asin": "B07KHLF4R9",
@@ -7033,15 +7092,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0BRZ2TQ59",
-"titulo": "Bright Blues",
-"artista": "",
-"ano": "",
-"preco": 121.16,
-"foto": "https://m.media-amazon.com/images/I/719qrUdqbdL._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
-},
-{
 "asin": "B003RDZ8NQ",
 "titulo": "Where the Messengers Meet",
 "artista": "",
@@ -7094,6 +7144,15 @@
 "preco": 121.29,
 "foto": "https://m.media-amazon.com/images/I/81Tcdy3gnGL._AC_UY218_.jpg",
 "visto": "2026-11-22T19:57-03:00"
+},
+{
+"asin": "B09K1T6LQY",
+"titulo": "Olly Olly",
+"artista": "Penny & Sparrow",
+"ano": "2022",
+"preco": 121.31,
+"foto": "https://m.media-amazon.com/images/I/81vviBbhc8L._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B07SSDQS6T",
@@ -7198,6 +7257,15 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B0CNY5VK5S",
+"titulo": "RISE OF THE SILVERBACK (grey MARBLE VINYL)",
+"artista": "NEMS/Scram Jones",
+"ano": "2025",
+"preco": 121.92,
+"foto": "https://m.media-amazon.com/images/I/A1QBL6+p5dL._AC_UY218_.jpg",
+"visto": "2026-11-10T10:17-03:00"
+},
+{
 "asin": "B08HGPZ1PF",
 "titulo": "Wanted 50's Rock N Roll / Various",
 "artista": "Various Artists",
@@ -7291,6 +7359,15 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B0CQH55MVS",
+"titulo": "Rhapsody in Blue",
+"artista": "Béla Fleck",
+"ano": "2024",
+"preco": 122.22,
+"foto": "https://m.media-amazon.com/images/I/91cYLy3Y7JL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0B52MC2S4",
 "titulo": "Under the Shade of Green",
 "artista": "",
@@ -7318,15 +7395,6 @@
 "visto": "2026-11-07T22:34-03:00"
 },
 {
-"asin": "B0C825B5DJ",
-"titulo": "VESTAL SPACY RITUAL",
-"artista": "Masonna",
-"ano": "2025",
-"preco": 122.43,
-"foto": "https://m.media-amazon.com/images/I/61sD1cN5mOL._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
-},
-{
 "asin": "B09S3WSL5B",
 "titulo": "Beaumonster",
 "artista": "",
@@ -7334,15 +7402,6 @@
 "preco": 122.56,
 "foto": "https://m.media-amazon.com/images/I/81JjqpxCuQL._AC_UY218_.jpg",
 "visto": "2026-11-09T09:49-03:00"
-},
-{
-"asin": "B01J1TDXXQ",
-"titulo": "Going Places",
-"artista": "Herb Alpert & the Tijuana Bras",
-"ano": "2019",
-"preco": 122.59,
-"foto": "https://m.media-amazon.com/images/I/817pMBGGLjL._AC_UY218_.jpg",
-"visto": "2026-11-23T15:01-03:00"
 },
 {
 "asin": "B0DTFB1MQR",
@@ -7390,6 +7449,15 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B0C825B5DJ",
+"titulo": "VESTAL SPACY RITUAL",
+"artista": "Masonna",
+"ano": "2025",
+"preco": 122.81,
+"foto": "https://m.media-amazon.com/images/I/61sD1cN5mOL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
 "asin": "B085DQXGKM",
 "titulo": "Darrell Scott Sings the Blues of Hank Williams",
 "artista": "Darrell Scott",
@@ -7417,15 +7485,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0CBQPBWQM",
-"titulo": "SOLO FOR TAMBURIUM (2LP)",
-"artista": "Catherine Christer Hennix",
-"ano": "2025",
-"preco": 123.02,
-"foto": "https://m.media-amazon.com/images/I/91AMbHBA8YL._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
-},
-{
 "asin": "B0CV7V7ND9",
 "titulo": "Fragile as Humans",
 "artista": "Emily Barker",
@@ -7442,15 +7501,6 @@
 "preco": 123.09,
 "foto": "https://m.media-amazon.com/images/I/5162slE47mL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0B7H94B1Z",
-"titulo": "MEMORIAL",
-"artista": "",
-"ano": "2025",
-"preco": 123.1,
-"foto": "https://m.media-amazon.com/images/I/916JPDIQAqL._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
 },
 {
 "asin": "B081WPY6C4",
@@ -7471,6 +7521,15 @@
 "visto": "2026-11-05T11:22-03:00"
 },
 {
+"asin": "B0CBQPBWQM",
+"titulo": "SOLO FOR TAMBURIUM (2LP)",
+"artista": "Catherine Christer Hennix",
+"ano": "2025",
+"preco": 123.26,
+"foto": "https://m.media-amazon.com/images/I/91AMbHBA8YL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
 "asin": "B0F6KMF9TK",
 "titulo": "Magnifier",
 "artista": "Mason Jennings",
@@ -7486,15 +7545,6 @@
 "ano": "2024",
 "preco": 123.32,
 "foto": "https://m.media-amazon.com/images/I/71FSOw2MvdL._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
-"asin": "B0CDSC3L27",
-"titulo": "The Algorithm (Clear Vinyl)",
-"artista": "",
-"ano": "2025",
-"preco": 123.35,
-"foto": "https://m.media-amazon.com/images/I/81QttY2U2QL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
 },
 {
@@ -7675,15 +7725,6 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
-"asin": "B0CSR8XZ8H",
-"titulo": "Unextinct",
-"artista": "Hideous Divinity",
-"ano": "2024",
-"preco": 124.06,
-"foto": "https://m.media-amazon.com/images/I/81qpwiEE5yL._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
 "asin": "B0DLBXFS8R",
 "titulo": "UNSUBSRIBE FROM THE UNDERGROUND",
 "artista": "",
@@ -7693,18 +7734,6 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
-"asin": "B0BZT6HSMV",
-"titulo": "ALL HER PLANS",
-"artista": "Cable Ties",
-"ano": "2025",
-"preco": 124.15,
-"foto": "https://m.media-amazon.com/images/I/919uLOWiuJL._AC_UY218_.jpg",
-"visto": "2026-11-26T10:19-03:00",
-"nota": 80,
-"nota_url": "https://www.metacritic.com/music/all-her-plans/cable-ties/critic-reviews/",
-"nota_desde": "2026-11-26T10:19"
-},
-{
 "asin": "B0CK7XDRSN",
 "titulo": "WHAT'S WRONG (PINK VINYL)",
 "artista": "Elliott Fullam",
@@ -7712,6 +7741,18 @@
 "preco": 124.16,
 "foto": "https://m.media-amazon.com/images/I/91bQinh9+xL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
+},
+{
+"asin": "B0BZT6HSMV",
+"titulo": "ALL HER PLANS",
+"artista": "Cable Ties",
+"ano": "2025",
+"preco": 124.17,
+"foto": "https://m.media-amazon.com/images/I/919uLOWiuJL._AC_UY218_.jpg",
+"visto": "2026-11-26T10:19-03:00",
+"nota": 80,
+"nota_url": "https://www.metacritic.com/music/all-her-plans/cable-ties/critic-reviews/",
+"nota_desde": "2026-11-26T10:19"
 },
 {
 "asin": "B07HBPS1R9",
@@ -7757,6 +7798,15 @@
 "preco": 124.26,
 "foto": "https://m.media-amazon.com/images/I/71AvyOynj0L._AC_UY218_.jpg",
 "visto": "2026-11-22T19:57-03:00"
+},
+{
+"asin": "B012CZ4Z74",
+"titulo": "Metalmania",
+"artista": "",
+"ano": "",
+"preco": 124.28,
+"foto": "https://m.media-amazon.com/images/I/61o2fojykEL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B0D33TLNFG",
@@ -7849,6 +7899,15 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
+"asin": "B0DCGJ548Q",
+"titulo": "New Ghosts",
+"artista": "The Copyrights",
+"ano": "2024",
+"preco": 124.9,
+"foto": "https://m.media-amazon.com/images/I/91KQGemmqNL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0BZJRR7RP",
 "titulo": "Coco Moon (Gatefold LP Jacket)",
 "artista": "",
@@ -7901,6 +7960,15 @@
 "preco": 125.16,
 "foto": "https://m.media-amazon.com/images/I/41WFX7nCQnL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
+},
+{
+"asin": "B0B7H94B1Z",
+"titulo": "MEMORIAL",
+"artista": "",
+"ano": "2025",
+"preco": 125.19,
+"foto": "https://m.media-amazon.com/images/I/916JPDIQAqL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
 },
 {
 "asin": "B07GJFSN69",
@@ -8035,6 +8103,15 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B07ZWBD8BY",
+"titulo": "Continuum b/w Fate",
+"artista": "Loma Prieta",
+"ano": "2025",
+"preco": 125.81,
+"foto": "https://m.media-amazon.com/images/I/81nVDxQGXlL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0CZTVH49B",
 "titulo": "Plastic Culture",
 "artista": "Hit Parade",
@@ -8063,18 +8140,6 @@
 "nota": 79,
 "nota_url": "https://www.metacritic.com/music/sorry-i-havent-called/vagabon/critic-reviews/",
 "nota_desde": "2026-11-25T15:02"
-},
-{
-"asin": "B0997ZKGQ6",
-"titulo": "True Love",
-"artista": "Hovvdy",
-"ano": "2021",
-"preco": 125.92,
-"foto": "https://m.media-amazon.com/images/I/81Xj8EPdAbL._AC_UY218_.jpg",
-"visto": "2026-11-08T16:28-03:00",
-"nota": 76,
-"nota_url": "https://www.metacritic.com/music/true-love/hovvdy/critic-reviews/",
-"nota_desde": "2026-11-08T16:28"
 },
 {
 "asin": "B0DQTKNZTW",
@@ -8248,13 +8313,16 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B09TWMKC19",
-"titulo": "And The Hits Just Keep On Comin' : 50th Anniversary (Honey Beige 180gm Vinyl) [Import] (180 Gram Vinyl, Colored Vinyl, Beige, United Kingdom - Import)",
-"artista": "",
-"ano": "2025",
-"preco": 126.76,
-"foto": "https://m.media-amazon.com/images/I/91RPo5cBreL._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
+"asin": "B0988RCV7Q",
+"titulo": "Cracks",
+"artista": "Bendik Giske",
+"ano": "2021",
+"preco": 126.7,
+"foto": "https://m.media-amazon.com/images/I/51Pd7ypDyVL._AC_UY218_.jpg",
+"visto": "2026-11-05T11:22-03:00",
+"nota": 75,
+"nota_url": "https://www.metacritic.com/music/cracks/bendik-giske/critic-reviews/",
+"nota_desde": "2026-11-05T11:22"
 },
 {
 "asin": "B0D8BXDRR7",
@@ -8320,6 +8388,15 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
+"asin": "B09TWMKC19",
+"titulo": "And The Hits Just Keep On Comin' : 50th Anniversary (Honey Beige 180gm Vinyl) [Import] (180 Gram Vinyl, Colored Vinyl, Beige, United Kingdom - Import)",
+"artista": "",
+"ano": "2025",
+"preco": 127.16,
+"foto": "https://m.media-amazon.com/images/I/91RPo5cBreL._AC_UY218_.jpg",
+"visto": "2026-11-25T15:02-03:00"
+},
+{
 "asin": "B08TSKKY6X",
 "titulo": "DEACON",
 "artista": "Serpentwithfeet",
@@ -8333,22 +8410,22 @@
 "bandcamp": "https://serpentwithfeet.bandcamp.com/album/deacon"
 },
 {
-"asin": "B0BCD511S3",
-"titulo": "Coalesce (Colored Vinyl, Gatefold LP Jacket",
-"artista": "",
-"ano": "2025",
-"preco": 127.28,
-"foto": "https://m.media-amazon.com/images/I/B1Qo3La33ZL._AC_UY218_.jpg",
-"visto": "2026-11-18T11:28-03:00"
-},
-{
 "asin": "B0DXVVP82T",
 "titulo": "Convertible Hearse",
 "artista": "CDSM",
 "ano": "2025",
-"preco": 127.3,
+"preco": 127.31,
 "foto": "https://m.media-amazon.com/images/I/81+lRA+vuLL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
+},
+{
+"asin": "B0948RP5V9",
+"titulo": "Depreciated [LP]",
+"artista": "John R. Miller",
+"ano": "2021",
+"preco": 127.37,
+"foto": "https://m.media-amazon.com/images/I/71ra2LF4iML._AC_UY218_.jpg",
+"visto": "2026-11-26T10:19-03:00"
 },
 {
 "asin": "B0CJMMN1MY",
@@ -8484,6 +8561,15 @@
 "preco": 127.98,
 "foto": "https://m.media-amazon.com/images/I/613Yt7KzyCL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
+},
+{
+"asin": "B0CJSNP5KP",
+"titulo": "BROKEN HEART B/W GIMME GIMME",
+"artista": "The Contessas",
+"ano": "2025",
+"preco": 127.98,
+"foto": "https://m.media-amazon.com/images/I/61UNJrDlE4L._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B0D72B861S",
@@ -8750,15 +8836,6 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
-"asin": "B0BZXVGTZC",
-"titulo": "The Most Exciting Organ Ever",
-"artista": "",
-"ano": "2025",
-"preco": 129.57,
-"foto": "https://m.media-amazon.com/images/I/61uWqyxt6GL._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
 "asin": "B0BVRN6FQC",
 "titulo": "Can't Stay Forever[Grape LP]",
 "artista": "Eat Your Heart Out",
@@ -8840,15 +8917,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B00F7K5PNK",
-"titulo": "Magpie & the Dandelion",
-"artista": "AVETT BROTHERS",
-"ano": "2026",
-"preco": 129.82,
-"foto": "https://m.media-amazon.com/images/I/81PDuUskv7L._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
 "asin": "B0CNBZ41VF",
 "titulo": "Delasi - Audacity of Free Thought [Vinil LP] - Brownswood Recordings | Hip-Hop Afrobeat Spoken Word",
 "artista": "Delasi",
@@ -8865,19 +8933,6 @@
 "preco": 129.86,
 "foto": "https://m.media-amazon.com/images/I/71-Rz8Ofs4L._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0C6SCLTYL",
-"titulo": "The Returner[Coral LP]",
-"artista": "Allison Russell",
-"ano": "",
-"preco": 129.9,
-"foto": "https://m.media-amazon.com/images/I/71Wawgup+oL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"nota": 93,
-"nota_url": "https://www.metacritic.com/music/the-returner/allison-russell/critic-reviews/",
-"nota_desde": "2026-11-02T17:21",
-"bandcamp": "https://allisonrussell.bandcamp.com/album/the-returner"
 },
 {
 "asin": "B0CTFMG9GH",
@@ -8944,15 +8999,6 @@
 "preco": 130.05,
 "foto": "https://m.media-amazon.com/images/I/710igA0sCzL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
-},
-{
-"asin": "B077G46HDY",
-"titulo": "It's Not Us",
-"artista": "Umphrey's McGee",
-"ano": "2025",
-"preco": 130.19,
-"foto": "https://m.media-amazon.com/images/I/A1gLQMpSt8L._AC_UY218_.jpg",
-"visto": "2026-11-09T09:49-03:00"
 },
 {
 "asin": "B0C28TLYXT",
@@ -9096,6 +9142,19 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B0C6SCLTYL",
+"titulo": "The Returner[Coral LP]",
+"artista": "Allison Russell",
+"ano": "",
+"preco": 131.04,
+"foto": "https://m.media-amazon.com/images/I/71Wawgup+oL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"nota": 93,
+"nota_url": "https://www.metacritic.com/music/the-returner/allison-russell/critic-reviews/",
+"nota_desde": "2026-11-02T17:21",
+"bandcamp": "https://allisonrussell.bandcamp.com/album/the-returner"
+},
+{
 "asin": "B0BP88WDBD",
 "titulo": "DOWN ROUNDER",
 "artista": "Cat Clyde",
@@ -9148,6 +9207,36 @@
 "preco": 131.25,
 "foto": "https://m.media-amazon.com/images/I/61BgvzxHLuL._AC_UY218_.jpg",
 "visto": "2026-11-22T19:57-03:00"
+},
+{
+"asin": "B0CX4RYQC6",
+"titulo": "Amen",
+"artista": "Joy Guidry",
+"ano": "2024",
+"preco": 131.44,
+"foto": "https://m.media-amazon.com/images/I/710XlDqikTL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B000TXNK6Y",
+"titulo": "Ancestral Swamp",
+"artista": "",
+"ano": "2025",
+"preco": 131.48,
+"foto": "https://m.media-amazon.com/images/I/514Rmfn4TvL._AC_UY218_.jpg",
+"visto": "2026-11-24T17:07-03:00"
+},
+{
+"asin": "B0F8LYBNLV",
+"titulo": "Crown of Roses [VINYL]",
+"artista": "Patty Griffin",
+"ano": "2025",
+"preco": 131.59,
+"foto": "https://m.media-amazon.com/images/I/81ukB96HJ8L._AC_UY218_.jpg",
+"visto": "2026-11-18T11:28-03:00",
+"nota": 84,
+"nota_url": "https://www.metacritic.com/music/crown-of-roses/patty-griffin/critic-reviews/",
+"nota_desde": "2026-11-18T11:28"
 },
 {
 "asin": "B002ACKBRS",
@@ -9258,15 +9347,6 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
-"asin": "B016DHJ7Z2",
-"titulo": "Digital Shades, Vol, 1",
-"artista": "",
-"ano": "",
-"preco": 132.27,
-"foto": "https://m.media-amazon.com/images/I/71DZr6rjk3L._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
 "asin": "B0DNDBLTRP",
 "titulo": "Atmospherics",
 "artista": "Hands Like Houses",
@@ -9274,6 +9354,15 @@
 "preco": 132.32,
 "foto": "https://m.media-amazon.com/images/I/913Gb1dd-lL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
+},
+{
+"asin": "B0CPJQDF4Z",
+"titulo": "Todo Me Recuerda A Ti Limited Powder - Blue Vinyl",
+"artista": "Sheena Easton",
+"ano": "2024",
+"preco": 132.35,
+"foto": "https://m.media-amazon.com/images/I/71P8NhW33jL._AC_UY218_.jpg",
+"visto": "2026-11-05T11:22-03:00"
 },
 {
 "asin": "B08HTG8WFB",
@@ -9292,6 +9381,15 @@
 "preco": 132.48,
 "foto": "https://m.media-amazon.com/images/I/813Z6qa7etS._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
+},
+{
+"asin": "B0BWNK6495",
+"titulo": "Damn Love [2 LP]",
+"artista": "Kip Moore",
+"ano": "",
+"preco": 132.53,
+"foto": "https://m.media-amazon.com/images/I/91VZdwIC88L._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B0CLSJ6RL3",
@@ -9372,15 +9470,6 @@
 "ano": "2020",
 "preco": 132.9,
 "foto": "https://m.media-amazon.com/images/I/91u-8irk6BL._AC_UY218_.jpg",
-"visto": "2026-11-26T10:19-03:00"
-},
-{
-"asin": "B0099WWPCG",
-"titulo": "Now for Plan a",
-"artista": "",
-"ano": "2025",
-"preco": 132.99,
-"foto": "https://m.media-amazon.com/images/I/312-yq9POhL._AC_UY218_.jpg",
 "visto": "2026-11-26T10:19-03:00"
 },
 {
@@ -9477,6 +9566,24 @@
 "nota_desde": "2026-11-25T15:02"
 },
 {
+"asin": "B072Q2KZXN",
+"titulo": "50,000,000 Elvis Fans Can't Be Wrong",
+"artista": "",
+"ano": "2025",
+"preco": 133.43,
+"foto": "https://m.media-amazon.com/images/I/71e+SE343eL._AC_UY218_.jpg",
+"visto": "2026-11-07T22:34-03:00"
+},
+{
+"asin": "B0BGSWLWLF",
+"titulo": "WE NEED CHRISTMAS (150G)",
+"artista": "WEST,MATTHEW",
+"ano": "2022",
+"preco": 133.43,
+"foto": "https://m.media-amazon.com/images/I/61hfS6VEbPL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B08SNMCMCW",
 "titulo": "Sonatina for Maria",
 "artista": "Ihsan Al-Munzer",
@@ -9525,15 +9632,6 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
-"asin": "B0D9PGZPT2",
-"titulo": "Brace Yourself Records | Álbum Indie | Vinil | Lançamento Exclusivo",
-"artista": "Lazy Day",
-"ano": "2024",
-"preco": 133.75,
-"foto": "https://m.media-amazon.com/images/I/61n0c8iGGoL._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
 "asin": "B098GSRNX4",
 "titulo": "Ten Thousand Roses",
 "artista": "Dori Freeman",
@@ -9541,15 +9639,6 @@
 "preco": 133.8,
 "foto": "https://m.media-amazon.com/images/I/81j9WfVx3CS._AC_UY218_.jpg",
 "visto": "2026-11-26T10:19-03:00"
-},
-{
-"asin": "B0F54TPNMT",
-"titulo": "Take Only What You Need to Survive - Half Clear/ Half Neon Pink w/ Neon Pink Splatter",
-"artista": "Somerset Thrower",
-"ano": "2025",
-"preco": 133.81,
-"foto": "https://m.media-amazon.com/images/I/A1jqZKtcNGL._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
 },
 {
 "asin": "B0DBNXWZF1",
@@ -9588,6 +9677,15 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B0D9PGZPT2",
+"titulo": "Brace Yourself Records | Álbum Indie | Vinil | Lançamento Exclusivo",
+"artista": "Lazy Day",
+"ano": "2024",
+"preco": 134.13,
+"foto": "https://m.media-amazon.com/images/I/61n0c8iGGoL._AC_UY218_.jpg",
+"visto": "2026-11-25T15:02-03:00"
+},
+{
 "asin": "B0BC69GMGQ",
 "titulo": "Mauvais Ordre (Gatefold LP Jacket, Poster)",
 "artista": "LOMEPAL",
@@ -9613,6 +9711,18 @@
 "preco": 134.3,
 "foto": "https://m.media-amazon.com/images/I/710FCjszIXL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B01J3SJYLU",
+"titulo": "Shine On Rainy Day",
+"artista": "Brent Cobb",
+"ano": "",
+"preco": 134.33,
+"foto": "https://m.media-amazon.com/images/I/81tutiesAYL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"nota": 81,
+"nota_url": "https://www.metacritic.com/music/shine-on-rainy-day/brent-cobb/critic-reviews/",
+"nota_desde": "2026-11-02T17:21"
 },
 {
 "asin": "B0DP4GDM5Q",
@@ -9642,6 +9752,24 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
+"asin": "B0D6BYS1K6",
+"titulo": "OTHER SIDE OF EDDIE BO (YELLOW VINYL)",
+"artista": "Eddie Bo",
+"ano": "2024",
+"preco": 134.77,
+"foto": "https://m.media-amazon.com/images/I/81n5CYIVayL._AC_UY218_.jpg",
+"visto": "2026-11-29T19:22-03:00"
+},
+{
+"asin": "B01I4PAYJO",
+"titulo": "Move Like A Ghost",
+"artista": "",
+"ano": "2025",
+"preco": 134.77,
+"foto": "https://m.media-amazon.com/images/I/81l8RCuXmJL._AC_UY218_.jpg",
+"visto": "2026-11-25T15:02-03:00"
+},
+{
 "asin": "B0DVBD6HL3",
 "titulo": "Always Will Be",
 "artista": "Amy Irving",
@@ -9649,15 +9777,6 @@
 "preco": 134.78,
 "foto": "https://m.media-amazon.com/images/I/915bYk-DIcL._AC_UY218_.jpg",
 "visto": "2026-11-05T11:22-03:00"
-},
-{
-"asin": "B09K1T6LQY",
-"titulo": "Olly Olly",
-"artista": "Penny & Sparrow",
-"ano": "2022",
-"preco": 134.79,
-"foto": "https://m.media-amazon.com/images/I/81vviBbhc8L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B08Z2THQ8N",
@@ -9708,6 +9827,15 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B0DJ3JPJDD",
+"titulo": "Parlophone - Álbum Exclusivo [CD/Vinil]",
+"artista": "Jacqueline du Pre",
+"ano": "2025",
+"preco": 134.96,
+"foto": "https://m.media-amazon.com/images/I/715MGIIs5RL._AC_UY218_.jpg",
+"visto": "2026-11-07T22:34-03:00"
+},
+{
 "asin": "B0D5D8N9H5",
 "titulo": "Gravity",
 "artista": "Rob Lamothe",
@@ -9756,6 +9884,15 @@
 "nota_desde": "2026-11-02T17:21"
 },
 {
+"asin": "B0D5Y49K78",
+"titulo": "Nicole Miglis - Myopia [Disco de Vinil Galáxia Roxo e Preto + Cartão de Download] Sargent House",
+"artista": "Nicole Miglis",
+"ano": "2024",
+"preco": 135.15,
+"foto": "https://m.media-amazon.com/images/I/81mEM-9Cn+L._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
 "asin": "B0CQNVWL9J",
 "titulo": "Big George: Featuring George Coleman",
 "artista": "One for All",
@@ -9765,6 +9902,19 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B09BGFB6FS",
+"titulo": "Buffalo Nichols",
+"artista": "Buffalo Nichols",
+"ano": "2025",
+"preco": 135.31,
+"foto": "https://m.media-amazon.com/images/I/81ksnytrujL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"nota": 90,
+"nota_url": "https://www.metacritic.com/music/buffalo-nichols/buffalo-nichols/critic-reviews/",
+"nota_desde": "2026-11-02T17:21",
+"bandcamp": "https://buffalonichols.bandcamp.com/album/buffalo-nichols-2"
+},
+{
 "asin": "B0D34R9JJT",
 "titulo": "Borned In Ya",
 "artista": "Melissa Carper",
@@ -9772,6 +9922,15 @@
 "preco": 135.32,
 "foto": "https://m.media-amazon.com/images/I/91DCNZvOAIL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
+},
+{
+"asin": "B0DCCFSSTN",
+"titulo": "Senora Azul LP + CD",
+"artista": "Canovas Rodrigo Adolfo Y Guzma ( Crag )",
+"ano": "2024",
+"preco": 135.36,
+"foto": "https://m.media-amazon.com/images/I/71AWUpzAnEL._AC_UY218_.jpg",
+"visto": "2026-11-25T15:02-03:00"
 },
 {
 "asin": "B07YMFVT1M",
@@ -9799,15 +9958,6 @@
 "preco": 135.41,
 "foto": "https://m.media-amazon.com/images/I/61QcOeyzvqL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
-},
-{
-"asin": "B0CNY5VK5S",
-"titulo": "RISE OF THE SILVERBACK (grey MARBLE VINYL)",
-"artista": "NEMS/Scram Jones",
-"ano": "2025",
-"preco": 135.47,
-"foto": "https://m.media-amazon.com/images/I/A1QBL6+p5dL._AC_UY218_.jpg",
-"visto": "2026-11-10T10:17-03:00"
 },
 {
 "asin": "B01GU5U6NY",
@@ -9858,12 +10008,12 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
-"asin": "B0CQH55MVS",
-"titulo": "Rhapsody in Blue",
-"artista": "Béla Fleck",
-"ano": "2024",
-"preco": 135.8,
-"foto": "https://m.media-amazon.com/images/I/91cYLy3Y7JL._AC_UY218_.jpg",
+"asin": "B0BB3BXCY5",
+"titulo": "Rescue Story (Deluxe Edition, Colored Vinyl, White, 150 Gram Vinyl)",
+"artista": "",
+"ano": "",
+"preco": 135.86,
+"foto": "https://m.media-amazon.com/images/I/715EBNpGm0S._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -9894,6 +10044,24 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B0D92TCZGS",
+"titulo": "Zinc [VINYL]",
+"artista": "Gallant",
+"ano": "2024",
+"preco": 135.99,
+"foto": "https://m.media-amazon.com/images/I/61RwtJpkCgL._AC_UY218_.jpg",
+"visto": "2026-11-02T16:00-03:00"
+},
+{
+"asin": "B07S28XGKK",
+"titulo": "Rouge",
+"artista": "Yuna",
+"ano": "",
+"preco": 136.01,
+"foto": "https://m.media-amazon.com/images/I/61ND1XWpkuL._AC_UY218_.jpg",
+"visto": "2026-11-14T07:31-03:00"
+},
+{
 "asin": "B0F5N1CSM7",
 "titulo": "The Big Room",
 "artista": "Joe Farnsworth",
@@ -9919,18 +10087,6 @@
 "preco": 136.1,
 "foto": "https://m.media-amazon.com/images/I/61gcwiPSv2L._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
-},
-{
-"asin": "B08LJPKCXV",
-"titulo": "When You Found Me",
-"artista": "Lucero",
-"ano": "2021",
-"preco": 136.11,
-"foto": "https://m.media-amazon.com/images/I/81CdNofWnYL._AC_UY218_.jpg",
-"visto": "2026-11-29T19:22-03:00",
-"nota": 75,
-"nota_url": "https://www.metacritic.com/music/when-you-found-me/lucero/critic-reviews/",
-"nota_desde": "2026-11-29T19:22"
 },
 {
 "asin": "B0F4DT36ZM",
@@ -10009,13 +10165,13 @@
 "bandcamp": "https://fouryearstrong.bandcamp.com/album/go-down-in-history"
 },
 {
-"asin": "B01N48PWPZ",
-"titulo": "Something Wild",
-"artista": "",
-"ano": "",
-"preco": 136.37,
-"foto": "https://m.media-amazon.com/images/I/91pWv7LaZ0L._AC_UY218_.jpg",
-"visto": "2026-11-20T10:18-03:00"
+"asin": "B0BQ3VC5QS",
+"titulo": "PRIME (2LP)",
+"artista": "Christian McBride, New Jawn",
+"ano": "2023",
+"preco": 136.34,
+"foto": "https://m.media-amazon.com/images/I/715ZohAJDpL._AC_UY218_.jpg",
+"visto": "2026-11-25T15:02-03:00"
 },
 {
 "asin": "B07CZTSNZN",
@@ -10084,15 +10240,6 @@
 "visto": "2026-11-07T22:34-03:00"
 },
 {
-"asin": "B01LZJDX5F",
-"titulo": "A Little Something More From",
-"artista": "Nathaniel Rateliff & The Night Sweats",
-"ano": "",
-"preco": 136.83,
-"foto": "https://m.media-amazon.com/images/I/81CyIsrWTFL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B083WCSWL5",
 "titulo": "Banana Splits - The Tra La La Song",
 "artista": "DICKIES",
@@ -10109,15 +10256,6 @@
 "preco": 136.87,
 "foto": "https://m.media-amazon.com/images/I/81egU9BGiES._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
-},
-{
-"asin": "B09CC4JC91",
-"titulo": "Blind Willie McTell",
-"artista": "",
-"ano": "2025",
-"preco": 136.88,
-"foto": "https://m.media-amazon.com/images/I/61u-nymL-oL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B09HHMZNG3",
@@ -10279,6 +10417,15 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B09CC4JC91",
+"titulo": "Blind Willie McTell",
+"artista": "",
+"ano": "2025",
+"preco": 137.8,
+"foto": "https://m.media-amazon.com/images/I/61u-nymL-oL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0D5SFM7T7",
 "titulo": "Jeff Goldblum & The Mildred Snitzer Orchestra Lover / Tattoo feat. Haley Reinhart Single 7 Polegadas Disco de Vinil Importado Decca",
 "artista": "Jeff Goldblum & The Mildred Snitzer Orchestra/Haley Reinhart",
@@ -10396,6 +10543,15 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
+"asin": "B01N48PWPZ",
+"titulo": "Something Wild",
+"artista": "",
+"ano": "",
+"preco": 138.63,
+"foto": "https://m.media-amazon.com/images/I/91pWv7LaZ0L._AC_UY218_.jpg",
+"visto": "2026-11-20T10:18-03:00"
+},
+{
 "asin": "B0BSXMTBHR",
 "titulo": "ANY DAY NOW (CRYSTAL CLEAR VINYL)",
 "artista": "Krezip",
@@ -10459,6 +10615,18 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
+"asin": "B08LJPKCXV",
+"titulo": "When You Found Me",
+"artista": "Lucero",
+"ano": "2021",
+"preco": 139.09,
+"foto": "https://m.media-amazon.com/images/I/81CdNofWnYL._AC_UY218_.jpg",
+"visto": "2026-11-29T19:22-03:00",
+"nota": 75,
+"nota_url": "https://www.metacritic.com/music/when-you-found-me/lucero/critic-reviews/",
+"nota_desde": "2026-11-29T19:22"
+},
+{
 "asin": "B0CD2TFJB8",
 "titulo": "Creamy Mami The Magic Angel: 80's J-POP HITS on VINYL (40th Anniv. Ed)",
 "artista": "Creamy Mami (Takako Ota)",
@@ -10520,6 +10688,18 @@
 "preco": 139.33,
 "foto": "https://m.media-amazon.com/images/I/A1UB8WJkJvL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0CV4KR9H4",
+"titulo": "As Above, So Below[Deep Purple LP]",
+"artista": "Sampa The Great",
+"ano": "2024",
+"preco": 139.35,
+"foto": "https://m.media-amazon.com/images/I/912mCI07oSL._AC_UY218_.jpg",
+"visto": "2026-11-29T19:22-03:00",
+"nota": 79,
+"nota_url": "https://www.metacritic.com/music/as-above-so-below/sampa-the-great/critic-reviews/",
+"nota_desde": "2026-11-29T19:22"
 },
 {
 "asin": "B095GJVX3F",
@@ -10606,15 +10786,6 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
-"asin": "B07ZWBD8BY",
-"titulo": "Continuum b/w Fate",
-"artista": "Loma Prieta",
-"ano": "2025",
-"preco": 139.79,
-"foto": "https://m.media-amazon.com/images/I/81nVDxQGXlL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B07PGQWRNM",
 "titulo": "Full Moon, Heavy Light",
 "artista": "Ona",
@@ -10631,15 +10802,6 @@
 "preco": 139.85,
 "foto": "https://m.media-amazon.com/images/I/61WzpXnZSVL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B07YTDY1H1",
-"titulo": "The Deep",
-"artista": "clipping.",
-"ano": "2019",
-"preco": 139.89,
-"foto": "https://m.media-amazon.com/images/I/91gt9LU9gRL._AC_UY218_.jpg",
-"visto": "2026-11-26T10:19-03:00"
 },
 {
 "asin": "B074WK3HBY",
@@ -10823,18 +10985,6 @@
 "preco": 140.76,
 "foto": "https://m.media-amazon.com/images/I/81kU7HYr5RL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
-},
-{
-"asin": "B0988RCV7Q",
-"titulo": "Cracks",
-"artista": "Bendik Giske",
-"ano": "2021",
-"preco": 140.78,
-"foto": "https://m.media-amazon.com/images/I/51Pd7ypDyVL._AC_UY218_.jpg",
-"visto": "2026-11-05T11:22-03:00",
-"nota": 75,
-"nota_url": "https://www.metacritic.com/music/cracks/bendik-giske/critic-reviews/",
-"nota_desde": "2026-11-05T11:22"
 },
 {
 "asin": "B0BCXBHF9V",
@@ -11126,15 +11276,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0DCCFSSTN",
-"titulo": "Senora Azul LP + CD",
-"artista": "Canovas Rodrigo Adolfo Y Guzma ( Crag )",
-"ano": "2024",
-"preco": 142.64,
-"foto": "https://m.media-amazon.com/images/I/71AWUpzAnEL._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
 "asin": "B0CCK4YZP4",
 "titulo": "Not Strictly Soul",
 "artista": "The James Taylor Quartet",
@@ -11300,13 +11441,13 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
-"asin": "B09CRLTRN1",
-"titulo": "Billy Idol - Happy Holidays",
-"artista": "Billy Idol",
-"ano": "2021",
-"preco": 143.45,
-"foto": "https://m.media-amazon.com/images/I/81E35VjK4BL._AC_UY218_.jpg",
-"visto": "2026-11-03T20:14-03:00"
+"asin": "B0BPMQRS74",
+"titulo": "Armageddon [Vinyl] Between You & Me",
+"artista": "Between You & Me",
+"ano": "2025",
+"preco": 143.49,
+"foto": "https://m.media-amazon.com/images/I/91Im7YDoZlL._AC_UY218_.jpg",
+"visto": "2026-11-05T11:22-03:00"
 },
 {
 "asin": "B0BN4HR6RS",
@@ -11325,15 +11466,6 @@
 "preco": 143.61,
 "foto": "https://m.media-amazon.com/images/I/71tp+etCgVL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
-},
-{
-"asin": "B0DCC4V4HM",
-"titulo": "States of Nature - Brighter Than Before [Vinil LP] Sell The Heart Records 2024",
-"artista": "STATES OF NATURE",
-"ano": "2024",
-"preco": 143.66,
-"foto": "https://m.media-amazon.com/images/I/91syk6VQIbL._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
 },
 {
 "asin": "B00516ZWRY",
@@ -11363,22 +11495,22 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0B7X36M5X",
-"titulo": "Obeisance Rising",
-"artista": "Hideous Divinity",
+"asin": "B01H77QU9I",
+"titulo": "The Bible 2",
+"artista": "",
 "ano": "2025",
-"preco": 143.89,
-"foto": "https://m.media-amazon.com/images/I/717ED3fD-NL._AC_UY218_.jpg",
-"visto": "2026-11-29T19:22-03:00"
+"preco": 143.91,
+"foto": "https://m.media-amazon.com/images/I/81HlrLpkoqL._AC_UY218_.jpg",
+"visto": "2026-11-10T10:17-03:00"
 },
 {
-"asin": "B0BWNK6495",
-"titulo": "Damn Love [2 LP]",
-"artista": "Kip Moore",
-"ano": "",
-"preco": 143.95,
-"foto": "https://m.media-amazon.com/images/I/91VZdwIC88L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
+"asin": "B0DCC4V4HM",
+"titulo": "States of Nature - Brighter Than Before [Vinil LP] Sell The Heart Records 2024",
+"artista": "STATES OF NATURE",
+"ano": "2024",
+"preco": 143.96,
+"foto": "https://m.media-amazon.com/images/I/91syk6VQIbL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
 },
 {
 "asin": "B09HDPT1H7",
@@ -11436,6 +11568,15 @@
 "nota": 76,
 "nota_url": "https://www.metacritic.com/music/a-way-forward/nation-of-language/critic-reviews/",
 "nota_desde": "2026-11-14T07:31"
+},
+{
+"asin": "B0876ZL9D4",
+"titulo": "Silver Dream",
+"artista": "Moon Taxi",
+"ano": "2021",
+"preco": 144.1,
+"foto": "https://m.media-amazon.com/images/I/818zyAeUGYL._AC_UY218_.jpg",
+"visto": "2026-12-02T09:22-03:00"
 },
 {
 "asin": "B0DHD9VHB1",
@@ -11540,15 +11681,6 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
-"asin": "B005HI7MU6",
-"titulo": "Impossible Spaces",
-"artista": "",
-"ano": "",
-"preco": 144.44,
-"foto": "https://m.media-amazon.com/images/I/A1qaH0gw10L._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
-},
-{
 "asin": "B0BWV6KL79",
 "titulo": "The Moth, the Lizard, and the Secret Machines (180 Gram Vinyl, Colored Vinyl)",
 "artista": "",
@@ -11586,15 +11718,6 @@
 "nota": 56,
 "nota_url": "https://www.metacritic.com/music/why-you-so-crazy/the-dandy-warhols/critic-reviews/",
 "nota_desde": "2026-11-29T19:22"
-},
-{
-"asin": "B000TXNK6Y",
-"titulo": "Ancestral Swamp",
-"artista": "",
-"ano": "2025",
-"preco": 144.79,
-"foto": "https://m.media-amazon.com/images/I/514Rmfn4TvL._AC_UY218_.jpg",
-"visto": "2026-11-24T17:07-03:00"
 },
 {
 "asin": "B0F6Z1TWMH",
@@ -11660,6 +11783,15 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
+"asin": "B0F2FZXX5M",
+"titulo": "Soul Bender",
+"artista": "The Grip Weeds",
+"ano": "2025",
+"preco": 145.31,
+"foto": "https://m.media-amazon.com/images/I/81JPWpUopNL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
 "asin": "B0CN65D7F9",
 "titulo": "NEW UNKNOWN",
 "artista": "Hundred Watt Heart",
@@ -11694,6 +11826,18 @@
 "preco": 145.38,
 "foto": "https://m.media-amazon.com/images/I/81NIN8hoB+L._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
+},
+{
+"asin": "B017I1G2R8",
+"titulo": "Full Circle",
+"artista": "Loretta Lynn",
+"ano": "",
+"preco": 145.39,
+"foto": "https://m.media-amazon.com/images/I/911V++NeIaL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"nota": 84,
+"nota_url": "https://www.metacritic.com/music/full-circle/loretta-lynn/critic-reviews/",
+"nota_desde": "2026-11-02T17:21"
 },
 {
 "asin": "B0BZZLV4TM",
@@ -11858,18 +12002,6 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
-"asin": "B0F8LYBNLV",
-"titulo": "Crown of Roses [VINYL]",
-"artista": "Patty Griffin",
-"ano": "2025",
-"preco": 146.21,
-"foto": "https://m.media-amazon.com/images/I/81ukB96HJ8L._AC_UY218_.jpg",
-"visto": "2026-11-18T11:28-03:00",
-"nota": 84,
-"nota_url": "https://www.metacritic.com/music/crown-of-roses/patty-griffin/critic-reviews/",
-"nota_desde": "2026-11-18T11:28"
-},
-{
 "asin": "B078Y21FT6",
 "titulo": "Girl Going Nowhere",
 "artista": "Ashley Mcbryde",
@@ -11909,6 +12041,15 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B015JQ8SG2",
+"titulo": "Raise Your Expectations",
+"artista": "Animotion",
+"ano": "2025",
+"preco": 146.45,
+"foto": "https://m.media-amazon.com/images/I/71bnWiOvoJL._AC_UY218_.jpg",
+"visto": "2026-11-22T19:57-03:00"
+},
+{
 "asin": "B0F1MMLJD4",
 "titulo": "Unforgiving Mistress [VINYL]",
 "artista": "CORB LUND",
@@ -11927,6 +12068,15 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
+"asin": "B0B7X36M5X",
+"titulo": "Obeisance Rising",
+"artista": "Hideous Divinity",
+"ano": "2025",
+"preco": 146.62,
+"foto": "https://m.media-amazon.com/images/I/717ED3fD-NL._AC_UY218_.jpg",
+"visto": "2026-11-29T19:22-03:00"
+},
+{
 "asin": "B0D63G6214",
 "titulo": "...And His Splash Band",
 "artista": "Liam Benzvi",
@@ -11934,6 +12084,15 @@
 "preco": 146.65,
 "foto": "https://m.media-amazon.com/images/I/A1yoBTe31cL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
+},
+{
+"asin": "B0DGNTVHX6",
+"titulo": "Woods James & Jennings Shooter - Hear The Thunder Crack [Vinil LP Edição Limitada 2024]",
+"artista": "Woods, James / Jennings, Shooter",
+"ano": "2024",
+"preco": 146.68,
+"foto": "https://m.media-amazon.com/images/I/81qF07yiQFL._AC_UY218_.jpg",
+"visto": "2026-11-08T16:28-03:00"
 },
 {
 "asin": "B0BHKZFWP3",
@@ -11999,15 +12158,6 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
-"asin": "B0CPJQDF4Z",
-"titulo": "Todo Me Recuerda A Ti Limited Powder - Blue Vinyl",
-"artista": "Sheena Easton",
-"ano": "2024",
-"preco": 147.05,
-"foto": "https://m.media-amazon.com/images/I/71P8NhW33jL._AC_UY218_.jpg",
-"visto": "2026-11-05T11:22-03:00"
-},
-{
 "asin": "B0CJ3GT221",
 "titulo": "ONE FOR JACKIE (2LP)",
 "artista": "Rett Madison",
@@ -12015,6 +12165,15 @@
 "preco": 147.07,
 "foto": "https://m.media-amazon.com/images/I/91XSKko8D2L._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
+},
+{
+"asin": "B0D4R9TYGJ",
+"titulo": "QUIT (X)",
+"artista": "HARDY",
+"ano": "2024",
+"preco": 147.14,
+"foto": "https://m.media-amazon.com/images/I/81V9yuTU0rL._AC_UY218_.jpg",
+"visto": "2026-11-08T16:28-03:00"
 },
 {
 "asin": "B0B5F1SV6N",
@@ -12062,6 +12221,15 @@
 "visto": "2026-11-06T17:12-03:00"
 },
 {
+"asin": "B0CYZZJ1QF",
+"titulo": "INCREDIBLE (BLUE VINYL)",
+"artista": "Davy Jones",
+"ano": "2024",
+"preco": 147.38,
+"foto": "https://m.media-amazon.com/images/I/71eTqGettPL._AC_UY218_.jpg",
+"visto": "2026-12-02T09:22-03:00"
+},
+{
 "asin": "B0D742MHQ7",
 "titulo": "Ton Guerrier Massai",
 "artista": "Najoua Belyzel",
@@ -12087,6 +12255,15 @@
 "preco": 147.45,
 "foto": "https://m.media-amazon.com/images/I/71ezmaBBPML._AC_UY218_.jpg",
 "visto": "2026-11-14T07:31-03:00"
+},
+{
+"asin": "B09MNNCHYG",
+"titulo": "5051083174145",
+"artista": "Summer Sun / Like Stone (sean Ono Lennon Remixes)",
+"ano": "2025",
+"preco": 147.47,
+"foto": "https://m.media-amazon.com/images/I/A1rv8+HF0pL._AC_UY218_.jpg",
+"visto": "2026-12-02T09:22-03:00"
 },
 {
 "asin": "B0BT235Y84",
@@ -12183,15 +12360,6 @@
 "preco": 148.2,
 "foto": "https://m.media-amazon.com/images/I/71X5nkwDTVL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
-},
-{
-"asin": "B072Q2KZXN",
-"titulo": "50,000,000 Elvis Fans Can't Be Wrong",
-"artista": "",
-"ano": "2025",
-"preco": 148.25,
-"foto": "https://m.media-amazon.com/images/I/71e+SE343eL._AC_UY218_.jpg",
-"visto": "2026-11-07T22:34-03:00"
 },
 {
 "asin": "B0CJ1QNPXJ",
@@ -12332,15 +12500,6 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
-"asin": "B0CZ2CQ1W3",
-"titulo": "PERMANENT PLEASURE",
-"artista": "Joywave",
-"ano": "2024",
-"preco": 148.95,
-"foto": "https://m.media-amazon.com/images/I/71QMXhY9zLL._AC_UY218_.jpg",
-"visto": "2026-11-26T10:19-03:00"
-},
-{
 "asin": "B0BQXGR4CX",
 "titulo": "Pink Moon",
 "artista": "",
@@ -12458,18 +12617,6 @@
 "visto": "2026-11-29T19:22-03:00"
 },
 {
-"asin": "B0CV4KR9H4",
-"titulo": "As Above, So Below[Deep Purple LP]",
-"artista": "Sampa The Great",
-"ano": "2024",
-"preco": 149.67,
-"foto": "https://m.media-amazon.com/images/I/912mCI07oSL._AC_UY218_.jpg",
-"visto": "2026-11-29T19:22-03:00",
-"nota": 79,
-"nota_url": "https://www.metacritic.com/music/as-above-so-below/sampa-the-great/critic-reviews/",
-"nota_desde": "2026-11-29T19:22"
-},
-{
 "asin": "B079BF4GDS",
 "titulo": "Love Sleeps Deep",
 "artista": "",
@@ -12477,24 +12624,6 @@
 "preco": 149.69,
 "foto": "https://m.media-amazon.com/images/I/81igcxjNdJL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0D6BYS1K6",
-"titulo": "OTHER SIDE OF EDDIE BO (YELLOW VINYL)",
-"artista": "Eddie Bo",
-"ano": "2024",
-"preco": 149.74,
-"foto": "https://m.media-amazon.com/images/I/81n5CYIVayL._AC_UY218_.jpg",
-"visto": "2026-11-29T19:22-03:00"
-},
-{
-"asin": "B01I4PAYJO",
-"titulo": "Move Like A Ghost",
-"artista": "",
-"ano": "2025",
-"preco": 149.74,
-"foto": "https://m.media-amazon.com/images/I/81l8RCuXmJL._AC_UY218_.jpg",
-"visto": "2026-11-25T15:02-03:00"
 },
 {
 "asin": "B07BQN12YK",
@@ -12534,15 +12663,6 @@
 "preco": 149.93,
 "foto": "https://m.media-amazon.com/images/I/71QNGnx-+cL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
-},
-{
-"asin": "B0DJ3JPJDD",
-"titulo": "Parlophone - Álbum Exclusivo [CD/Vinil]",
-"artista": "Jacqueline du Pre",
-"ano": "2025",
-"preco": 149.95,
-"foto": "https://m.media-amazon.com/images/I/715MGIIs5RL._AC_UY218_.jpg",
-"visto": "2026-11-07T22:34-03:00"
 }
 ]
 }
