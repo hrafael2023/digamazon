@@ -1,10 +1,10 @@
 {
  "estado": "buscando",
- "mensagem": "",
- "quando": "2026-12-07T09:44:50-03:00",
- "etapa": "buscando",
- "pagina": 84,
+ "mensagem": "a Amazon pediu uma verificação anti-robô na página 85",
+ "quando": "2026-12-07T09:45:07-03:00",
+ "etapa": "esperando",
+ "pagina": 85,
  "previstas": 95,
- "discos": 1322,
+ "discos": 0,
  "inicio": "2026-12-07T09:00:52-03:00"
 }
