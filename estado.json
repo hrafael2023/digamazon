@@ -1,5 +1,10 @@
 {
- "estado": "ok",
- "mensagem": "1461 discos, 4 novos",
- "quando": "2026-12-06T09:52:06-03:00"
+ "estado": "buscando",
+ "mensagem": "",
+ "quando": "2026-12-07T09:00:53-03:00",
+ "etapa": "buscando",
+ "pagina": 0,
+ "previstas": 95,
+ "discos": 0,
+ "inicio": "2026-12-07T09:00:52-03:00"
 }
