@@ -1,10 +1,10 @@
 {
  "estado": "buscando",
  "mensagem": "",
- "quando": "2026-12-12T17:13:23-03:00",
+ "quando": "2026-12-12T17:14:19-03:00",
  "etapa": "buscando",
- "pagina": 46,
+ "pagina": 50,
  "previstas": 91,
- "discos": 736,
+ "discos": 800,
  "inicio": "2026-12-12T12:25:09-03:00"
 }
