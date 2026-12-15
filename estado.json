@@ -1,10 +1,10 @@
 {
  "estado": "buscando",
- "mensagem": "<urlopen error [Errno 65] No route to host>",
- "quando": "2026-12-15T09:39:50-03:00",
- "etapa": "esperando",
+ "mensagem": "",
+ "quando": "2026-12-15T09:48:51-03:00",
+ "etapa": "buscando",
  "pagina": 44,
  "previstas": 96,
- "discos": 0,
+ "discos": 704,
  "inicio": "2026-12-15T09:25:53-03:00"
 }
