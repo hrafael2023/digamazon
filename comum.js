@@ -9,6 +9,16 @@ const real = n => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL"
 const capaGrande = foto => foto.replace(/\._AC_[^.]*_\./, "._SL400_.");
 let dados = null;
 
+// Página do disco no Bandcamp; se não foi achada lá, a busca do Bandcamp pelo
+// artista e pelo nome sem os complementos da Amazon ([LP], (Vinil Azul)...),
+// que fazem a busca não encontrar nada.
+function bandcamp(d) {
+  if (d.bandcamp) return d.bandcamp;
+  const nome = d.titulo.replace(/\[[^\]]*(\]|$)|\([^)]*(\)|$)/g, " ");
+  const q = `${d.artista} ${nome}`.replace(/\s+/g, " ").trim();
+  return "https://bandcamp.com/search?item_type=a&q=" + encodeURIComponent(q);
+}
+
 // A busca agora é automática, todo dia às 9h; a chave do antigo botão Dig não é mais usada.
 try { localStorage.removeItem("digamazon.token"); localStorage.removeItem("digamazon.pedido"); } catch (e) {}
 

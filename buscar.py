@@ -204,13 +204,13 @@ def anotar(discos, achados, vistos):
     """Junta a cada disco quando ele apareceu e, se tiver, a nota do Metacritic e o Bandcamp."""
     for d in discos:
         d["visto"] = vistos[d["asin"]]
-        if d["asin"] in achados:
-            n = achados[d["asin"]]
+        n = achados.get(d["asin"], {})
+        if n.get("nota") is not None:
             d["nota"] = n["nota"]
             d["nota_url"] = n["url"]
             d["nota_desde"] = n["quando"]
-            if n.get("bandcamp"):
-                d["bandcamp"] = n["bandcamp"]
+        if n.get("bandcamp"):
+            d["bandcamp"] = n["bandcamp"]
 
 
 class Falhou(Exception):
