@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=3.7">
+<link rel="stylesheet" href="estilo.css?v=3.8">
 </head>
 <body>
 <header class="topo">
@@ -53,16 +53,15 @@
   <nav class="paginas" id="paginas" aria-label="Páginas"></nav>
 </main>
 
-<footer class="rodape">DigAmazon · versão 3.7</footer>
+<footer class="rodape">DigAmazon · versão 3.8</footer>
 
-<script src="comum.js?v=3.7"></script>
+<script src="comum.js?v=3.8"></script>
 <script>
 // Estrela de 10 pontas; gira por trás do texto, que fica parado.
 const ESTRELA = '<svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,0 61.4,14.8 79.4,9.5 79.9,28.3 97.6,34.5 87,50 97.6,65.5 79.9,71.7 79.4,90.5 61.4,85.2 50,100 38.6,85.2 20.6,90.5 20.1,71.7 2.4,65.5 13,50 2.4,34.5 20.1,28.3 20.6,9.5 38.6,14.8"/></svg><b>Dig!</b>';
 
-const PLAY = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>';
 
-// O cartão leva à Amazon; o Escutar abre o disco no Bandcamp (ou a busca, se não foi achado lá).
+// O cartão leva à Amazon; o Escutar abre o disco no Bandcamp (desativado se não foi achado lá).
 function card(d, novo) {
   const caixa = document.createElement("div");
   caixa.className = "disco" + (novo ? " novo" : "");
@@ -81,10 +80,7 @@ function card(d, novo) {
   const ar = document.createElement("div"); ar.className = "artista"; ar.textContent = [d.artista, d.ano].filter(Boolean).join(" · ");
   const p = document.createElement("div"); p.className = "preco"; p.textContent = real(d.preco);
   info.append(t, ar, p); a.append(capa, info);
-  const ouvir = document.createElement("a"); ouvir.className = "escutar";
-  ouvir.href = bandcamp(d);
-  ouvir.target = "_blank"; ouvir.rel = "noopener";
-  ouvir.innerHTML = PLAY + "Escutar";
+  const ouvir = escutar(d);
   caixa.prepend(a, ouvir);
   return caixa;
 }
