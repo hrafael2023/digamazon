@@ -1,15 +1,11 @@
 {
-"atualizado": "2026-12-15T19:23-03:00",
+"atualizado": "2026-12-16T09:28-03:00",
 "limite": 150.0,
 "primeira": false,
 "paginas": 96,
 "novos": [
-"B0CSKPP54Y",
-"B0BHL15XJ3",
-"B09XZD7BDZ",
-"B0C6YBPBB4",
-"B09SWQ2KX7",
-"B07PXD9H2Q"
+"B0C8DF9B4L",
+"B0CLBP3D44"
 ],
 "jazz": [
 "B01C9PIFL4",
@@ -39,11 +35,11 @@
 "B0D1CWXRP5",
 "B0CX4RYQC6",
 "B0DB8WPXQW",
+"B0CLBP3D44",
 "B00JVV5IM4",
 "B0CSM22MQH",
 "B0DRXZZLFY",
 "B09GN6NCT9",
-"B0BLQYMQKS",
 "B0D33TLNFG",
 "B0C1P9Z655",
 "B0D58GP4NS",
@@ -913,16 +909,6 @@
 "bandcamp": "https://goodlovelies.bandcamp.com/album/burn-the-plan"
 },
 {
-"asin": "B09Q6GLB2D",
-"titulo": "NORMAL NEVER WAS V",
-"artista": "Crass",
-"ano": "2025",
-"preco": 80.84,
-"foto": "https://m.media-amazon.com/images/I/71UctPJuPzL._AC_UY218_.jpg",
-"visto": "2026-11-03T20:14-03:00",
-"bandcamp": "https://crass.bandcamp.com/album/normal-never-was-v"
-},
-{
 "asin": "B079JGMNNC",
 "titulo": "Fly With Me",
 "artista": "Iration",
@@ -1100,16 +1086,6 @@
 "foto": "https://m.media-amazon.com/images/I/61kcWW6DDEL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00",
 "bandcamp": "https://santilli.bandcamp.com/album/tidal"
-},
-{
-"asin": "B0CJ5W55LQ",
-"titulo": "NEW LOST AGES (NATURAL WARM GREY VINYL)",
-"artista": "Tyler Ramsey",
-"ano": "2025",
-"preco": 82.85,
-"foto": "https://m.media-amazon.com/images/I/61gH6FPPRxL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"bandcamp": "https://tylerramsey.bandcamp.com/album/new-lost-ages"
 },
 {
 "asin": "B0BNNRY14N",
@@ -2088,16 +2064,6 @@
 "bandcamp": "https://jpharris.bandcamp.com/album/jp-harris-is-a-trash-fire"
 },
 {
-"asin": "B0B7F5MYNP",
-"titulo": "WHO'S GONNA LOVE YOU",
-"artista": "Dirty Streets",
-"ano": "2025",
-"preco": 90.43,
-"foto": "https://m.media-amazon.com/images/I/81i5EazZOVL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"bandcamp": "https://dirtystreets.bandcamp.com/album/whos-gonna-love-you"
-},
-{
 "asin": "B0D3VM9R88",
 "titulo": "Morning Cleanser",
 "artista": "Gil Tamazyan",
@@ -2187,15 +2153,6 @@
 "ano": "2025",
 "preco": 90.9,
 "foto": "https://m.media-amazon.com/images/I/616vhVWG-7L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B00V862GXE",
-"titulo": "& We Explode",
-"artista": "",
-"ano": "",
-"preco": 90.96,
-"foto": "https://m.media-amazon.com/images/I/81TqrmhpKSS._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -2356,7 +2313,7 @@
 "titulo": "If I Fail Are We Still Cool?",
 "artista": "Patrick Paige II",
 "ano": "2025",
-"preco": 91.76,
+"preco": 91.74,
 "foto": "https://m.media-amazon.com/images/I/81EFHEm19nL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00",
 "bandcamp": "https://patrickpaigeii.bandcamp.com/album/if-i-fail-are-we-still-cool"
@@ -2815,7 +2772,7 @@
 "titulo": "King Pleasure Sings / Annie Ross Sings",
 "artista": "King Pleasure/Annie Ross",
 "ano": "",
-"preco": 93.8,
+"preco": 93.78,
 "foto": "https://m.media-amazon.com/images/I/41vpwYSN7jL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
@@ -3244,19 +3201,6 @@
 "bandcamp": "https://joannasternberg.bandcamp.com/album/then-i-try-some-more"
 },
 {
-"asin": "B091WGBDM7",
-"titulo": "Love Drips And Gathers",
-"artista": "Piroshka",
-"ano": "2021",
-"preco": 95.97,
-"foto": "https://m.media-amazon.com/images/I/71HM5-oRfIL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"nota": 76,
-"nota_url": "https://www.metacritic.com/music/love-drips-and-gathers/piroshka/critic-reviews/",
-"nota_desde": "2026-11-02T17:21",
-"bandcamp": "https://piroshka.bandcamp.com/album/love-drips-gathers"
-},
-{
 "asin": "B07J3GXNPV",
 "titulo": "Kid Doe (Particle Kid And John D - Lucky Wheel)",
 "artista": "Kid Doe (Particle Kid & John D",
@@ -3391,15 +3335,6 @@
 "visto": "2026-11-22T19:57-03:00"
 },
 {
-"asin": "B07F811R12",
-"titulo": "Coming Home: Early Classics",
-"artista": "",
-"ano": "2025",
-"preco": 96.79,
-"foto": "https://m.media-amazon.com/images/I/71kpZpzPsNL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
 "asin": "B0CFC74K9F",
 "titulo": "VOLUME 1",
 "artista": "Craig Owens",
@@ -3425,15 +3360,6 @@
 "preco": 97.43,
 "foto": "https://m.media-amazon.com/images/I/714jiYABXUL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B0DT6DFGKY",
-"titulo": "Five Leaves Left (Echoes On Solo Piano)",
-"artista": "Demian Dorelli",
-"ano": "2025",
-"preco": 97.47,
-"foto": "https://m.media-amazon.com/images/I/81AEgvP2NgL._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
 },
 {
 "asin": "B07FVFD6GX",
@@ -3652,16 +3578,6 @@
 "preco": 98.72,
 "foto": "https://m.media-amazon.com/images/I/71A-6iCaBpL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
-},
-{
-"asin": "B01LDIMHHG",
-"titulo": "In Orbit",
-"artista": "Kurt Baker Combo",
-"ano": "2025",
-"preco": 98.73,
-"foto": "https://m.media-amazon.com/images/I/61OJGz-EehL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"bandcamp": "https://kurtbakerwcr.bandcamp.com/album/in-orbit"
 },
 {
 "asin": "B0CMNC1TBV",
@@ -7632,15 +7548,6 @@
 "bandcamp": "https://allisonrussell.bandcamp.com/album/the-returner"
 },
 {
-"asin": "B0939MR9QL",
-"titulo": "The Best Of The Intruders",
-"artista": "The Intruders",
-"ano": "2021",
-"preco": 117.56,
-"foto": "https://m.media-amazon.com/images/I/71F00+yb70S._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
-},
-{
 "asin": "B07JK2D8PS",
 "titulo": "Kidz Bop Christmas",
 "artista": "Kidz Bop Kids",
@@ -8017,15 +7924,6 @@
 "preco": 119.18,
 "foto": "https://m.media-amazon.com/images/I/71Cq0Kw6RjL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B07SDKZ2T4",
-"titulo": "Iceman Cometh (180-Gram Vinyl)",
-"artista": "",
-"ano": "2025",
-"preco": 119.18,
-"foto": "https://m.media-amazon.com/images/I/81kURvhaM1L._AC_UY218_.jpg",
-"visto": "2026-11-22T19:57-03:00"
 },
 {
 "asin": "B09VTSNCM7",
@@ -9232,19 +9130,6 @@
 "visto": "2026-11-05T11:22-03:00"
 },
 {
-"asin": "B07BQN12YK",
-"titulo": "Tomorrow's Daughter",
-"artista": "Matthew Sweet",
-"ano": "2018",
-"preco": 124.57,
-"foto": "https://m.media-amazon.com/images/I/91Wk8lUf0+L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"nota": 73,
-"nota_url": "https://www.metacritic.com/music/tomorrows-daughter/matthew-sweet/critic-reviews/",
-"nota_desde": "2026-11-02T17:21",
-"bandcamp": "https://matthewsweet.bandcamp.com/album/tomorrows-daughter"
-},
-{
 "asin": "B0CJ5LWGNR",
 "titulo": "Life After Vida (Live)",
 "artista": "Draco Rosa",
@@ -10060,6 +9945,16 @@
 "visto": "2026-12-03T09:40-03:00"
 },
 {
+"asin": "B00U8GBGL8",
+"titulo": "Best of Gallagher",
+"artista": "Gallagher",
+"ano": "2025",
+"preco": 128.26,
+"foto": "https://m.media-amazon.com/images/I/71m8I+M02yS._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"bandcamp": "https://comedydynamics.bandcamp.com/album/best-of-gallagher"
+},
+{
 "asin": "B0CNDB372V",
 "titulo": "Nightlife Stories",
 "artista": "Billy Tibbals",
@@ -10076,16 +9971,6 @@
 "preco": 128.32,
 "foto": "https://m.media-amazon.com/images/I/71y5p3uPj-L._AC_UY218_.jpg",
 "visto": "2026-11-10T10:17-03:00"
-},
-{
-"asin": "B00U8GBGL8",
-"titulo": "Best of Gallagher",
-"artista": "Gallagher",
-"ano": "2025",
-"preco": 128.34,
-"foto": "https://m.media-amazon.com/images/I/71m8I+M02yS._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"bandcamp": "https://comedydynamics.bandcamp.com/album/best-of-gallagher"
 },
 {
 "asin": "B0DTQ7Y2GW",
@@ -10566,6 +10451,15 @@
 "preco": 130.59,
 "foto": "https://m.media-amazon.com/images/I/91GRq34-1IL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B0C8DF9B4L",
+"titulo": "The End [LP]",
+"artista": "Cody Fry",
+"ano": "",
+"preco": 130.64,
+"foto": "https://m.media-amazon.com/images/I/8131nbvdFOL._AC_UY218_.jpg",
+"visto": "2026-12-16T09:28-03:00"
 },
 {
 "asin": "B0D6DNDRV4",
@@ -11206,6 +11100,15 @@
 "preco": 133.63,
 "foto": "https://m.media-amazon.com/images/I/81DaBF3XEpL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
+},
+{
+"asin": "B0CLBP3D44",
+"titulo": "MOON FACED & STARRY EYED (VERVE BY REQUEST SERIES)",
+"artista": "Max Roach + 4",
+"ano": "2023",
+"preco": 133.69,
+"foto": "https://m.media-amazon.com/images/I/61p5bW0pyUL._AC_UY218_.jpg",
+"visto": "2026-12-16T09:28-03:00"
 },
 {
 "asin": "B0CKWCHK6H",
@@ -12127,15 +12030,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B0BLQYMQKS",
-"titulo": "Welcome Back",
-"artista": "Lackerschmid, Wolfgang / Baker, Chet",
-"ano": "2025",
-"preco": 138.7,
-"foto": "https://m.media-amazon.com/images/I/91-NXv832xL._AC_UY218_.jpg",
-"visto": "2026-12-03T09:40-03:00"
-},
-{
 "asin": "B0F7M5H4M1",
 "titulo": "Last Stop On The Underground",
 "artista": "Rain Parade",
@@ -12182,16 +12076,6 @@
 "preco": 138.92,
 "foto": "https://m.media-amazon.com/images/I/61g4fSrrz7L._AC_UY218_.jpg",
 "visto": "2026-12-12T17:40-03:00"
-},
-{
-"asin": "B0BZWNJDC3",
-"titulo": "LOVE WILL TEAR US APART (PURPLE/BLACK SPLATTER VINYL)",
-"artista": "Joy Division",
-"ano": "2023",
-"preco": 138.93,
-"foto": "https://m.media-amazon.com/images/I/71Uy2RRjDRL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"bandcamp": "https://joydivisionvinyl.bandcamp.com/album/love-will-tear-us-apart"
 },
 {
 "asin": "B0CD2TFJB8",
@@ -12256,6 +12140,16 @@
 "preco": 139.14,
 "foto": "https://m.media-amazon.com/images/I/71r3sA46F1L._AC_UY218_.jpg",
 "visto": "2026-12-12T17:40-03:00"
+},
+{
+"asin": "B0BZWNJDC3",
+"titulo": "LOVE WILL TEAR US APART (PURPLE/BLACK SPLATTER VINYL)",
+"artista": "Joy Division",
+"ano": "2023",
+"preco": 139.2,
+"foto": "https://m.media-amazon.com/images/I/71Uy2RRjDRL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"bandcamp": "https://joydivisionvinyl.bandcamp.com/album/love-will-tear-us-apart"
 },
 {
 "asin": "B00NW6KU04",
@@ -12333,16 +12227,6 @@
 "preco": 139.74,
 "foto": "https://m.media-amazon.com/images/I/61YXIRmmAHL._AC_UY218_.jpg",
 "visto": "2026-12-13T09:45-03:00"
-},
-{
-"asin": "B0BY5F5GDS",
-"titulo": "TRANSIT DAMAGE",
-"artista": "Shinyribs",
-"ano": "2025",
-"preco": 139.77,
-"foto": "https://m.media-amazon.com/images/I/81635LOsEeL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"bandcamp": "https://shinyribs.bandcamp.com/album/transit-damage"
 },
 {
 "asin": "B0F1GH7RNC",
@@ -12890,7 +12774,7 @@
 {
 "asin": "B0CVSLSL79",
 "titulo": "A Different Life (Colored Vinyl, Black, Red, White)",
-"artista": "COLD YEARS",
+"artista": "",
 "ano": "2025",
 "preco": 142.4,
 "foto": "https://m.media-amazon.com/images/I/711rVjHej-L._AC_UY218_.jpg",
@@ -13580,15 +13464,6 @@
 "foto": "https://m.media-amazon.com/images/I/61-QxIDiK0L._AC_UY218_.jpg",
 "visto": "2026-12-12T17:40-03:00",
 "bandcamp": "https://carolkidd.bandcamp.com/album/both-sides-now"
-},
-{
-"asin": "B096ZHJM9W",
-"titulo": "One Wish",
-"artista": "Whitney Houston",
-"ano": "2021",
-"preco": 146.81,
-"foto": "https://m.media-amazon.com/images/I/718ffcWi5iS._AC_UY218_.jpg",
-"visto": "2026-11-19T07:59-03:00"
 },
 {
 "asin": "B0CM849LBK",
