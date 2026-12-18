@@ -1,10 +1,10 @@
 {
  "estado": "buscando",
- "mensagem": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
- "quando": "2026-12-18T11:03:03-03:00",
- "etapa": "esperando",
+ "mensagem": "",
+ "quando": "2026-12-18T11:04:03-03:00",
+ "etapa": "buscando",
  "pagina": 1,
  "previstas": 94,
- "discos": 0,
+ "discos": 16,
  "inicio": "2026-12-18T11:03:02-03:00"
 }
