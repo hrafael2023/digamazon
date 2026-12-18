@@ -299,6 +299,15 @@
 "nota": null,
 "quando": "2026-12-17T09:35"
 },
+"B0062Y9DF6": {
+"album": "The Lion's Roar",
+"artista": "First Aid Kit",
+"bandcamp": "https://firstaidkitband.bandcamp.com/album/the-lions-roar",
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": 81,
+"quando": "2026-12-18T11:53",
+"url": "https://www.metacritic.com/music/the-lions-roar/first-aid-kit/critic-reviews/"
+},
 "B006P0FDK6": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -636,6 +645,8 @@
 "B00J8JQ6NE": {
 "album": "Metamodern Sounds in Country Music",
 "artista": "Sturgill Simpson",
+"bandcamp": "https://sturgillsimpson.bandcamp.com/album/metamodern-sounds-in-country-music",
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": 81,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/metamodern-sounds-in-country-music/sturgill-simpson/critic-reviews/"
@@ -975,6 +986,8 @@
 "quando": "2026-11-02T17:21"
 },
 "B010CGPTCK": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": null,
 "quando": "2026-12-07T09:57"
 },
@@ -1513,6 +1526,18 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B01LGAPAXE": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
+"B01LTI9PQG": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
 "B01LW6U22M": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -1566,9 +1591,9 @@
 },
 "B01M7SS4N0": {
 "bandcamp": "https://robertearlkeen.bandcamp.com/album/live-dinner-reunion",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": null,
-"quando": "2026-11-17T09:49"
+"quando": "2026-12-18T11:53"
 },
 "B01M7ZFDVS": {
 "nota": null,
@@ -1675,8 +1700,10 @@
 "quando": "2026-11-02T17:21"
 },
 "B01N7LQ19I": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": null,
-"quando": "2026-11-06T12:21"
+"quando": "2026-12-18T11:53"
 },
 "B01N7VDTSK": {
 "nota": null,
@@ -1754,9 +1781,9 @@
 },
 "B06XNM1N3P": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": null,
-"quando": "2026-11-17T09:49"
+"quando": "2026-12-18T11:53"
 },
 "B06XPB5MB7": {
 "bandcamp": null,
@@ -1929,8 +1956,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B074749Q22": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-18T11:53"
 },
 "B074BLDKZG": {
 "nota": null,
@@ -3154,6 +3183,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B07QLSJBFF": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
 "B07QRN3QWK": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -3961,6 +3996,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B088GJHFVR": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
 "B088GNKD3L": {
 "album": "Orcorara 2010",
 "artista": "Elysia Crampton",
@@ -3997,9 +4038,9 @@
 },
 "B089M2GZ7Q": {
 "bandcamp": "https://tommylee.bandcamp.com/album/andro",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": null,
-"quando": "2026-11-18T11:28"
+"quando": "2026-12-18T11:53"
 },
 "B089TRZLYJ": {
 "nota": null,
@@ -4421,6 +4462,12 @@
 "B08SSK1NZ9": {
 "nota": null,
 "quando": "2026-11-02T17:21"
+},
+"B08ST7DMRF": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
 },
 "B08SZ1HXZT": {
 "nota": null,
@@ -7796,6 +7843,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0BXB7KKD3": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
 "B0BXF5KWVT": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -7890,6 +7943,12 @@
 "B0BYM1CTTS": {
 "nota": null,
 "quando": "2026-12-04T09:55"
+},
+"B0BYM6WV9N": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
 },
 "B0BYMTFPBK": {
 "bandcamp": "https://breland.bandcamp.com/album/cross-country",
@@ -9520,6 +9579,18 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0CHZBXCLY": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
+"B0CHZPC497": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
 "B0CJ1QNPXJ": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -10227,9 +10298,9 @@
 },
 "B0CQ8R8KGQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": null,
-"quando": "2026-11-18T11:28"
+"quando": "2026-12-18T11:53"
 },
 "B0CQ8SW1BS": {
 "nota": null,
@@ -11087,6 +11158,8 @@
 "quando": "2026-12-02T09:22"
 },
 "B0CZ2CQ1W3": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
 "nota": null,
 "quando": "2026-11-26T10:19"
 },
@@ -11833,6 +11906,15 @@
 "nota": null,
 "quando": "2026-11-25T15:02"
 },
+"B0D9QVGCB3": {
+"album": "Boys These Days",
+"artista": "Sports Team",
+"bandcamp": "https://sportsteamband.bandcamp.com/album/boys-these-days",
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": 80,
+"quando": "2026-12-18T11:53",
+"url": "https://www.metacritic.com/music/boys-these-days/sports-team/critic-reviews/"
+},
 "B0D9R8D8DF": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -12447,6 +12529,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0DSFDQFZN": {
+"bandcamp": "https://kscopemusic.bandcamp.com/album/firehose-of-falsehoods",
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
 "B0DSG5Z2SN": {
 "nota": null,
 "quando": "2026-11-25T15:02"
@@ -12840,6 +12928,12 @@
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
+"B0F1V2HTQT": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
+},
 "B0F1YZ3XJ9": {
 "bandcamp": "https://bendelacour.bandcamp.com/album/new-roses",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -13063,6 +13157,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-11-22T19:57"
+},
+"B0F67GYFHD": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-18T11:53",
+"nota": null,
+"quando": "2026-12-18T11:53"
 },
 "B0F6KMF9TK": {
 "bandcamp": null,
