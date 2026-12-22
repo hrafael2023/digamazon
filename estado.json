@@ -1,10 +1,10 @@
 {
  "estado": "buscando",
- "mensagem": "The read operation timed out",
- "quando": "2026-12-22T14:16:24-03:00",
- "etapa": "esperando",
+ "mensagem": "",
+ "quando": "2026-12-22T16:33:37-03:00",
+ "etapa": "buscando",
  "pagina": 15,
  "previstas": 94,
- "discos": 0,
+ "discos": 240,
  "inicio": "2026-12-19T13:18:53-03:00"
 }
