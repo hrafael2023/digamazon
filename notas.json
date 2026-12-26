@@ -5,6 +5,12 @@
 "nota": null,
 "quando": "2026-12-11T09:34"
 },
+"6317828792": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B000046PV7": {
 "nota": null,
 "quando": "2026-11-02T17:21"
@@ -27,15 +33,23 @@
 "nota": null,
 "quando": "2026-11-02T17:21"
 },
+"B0001Z35N8": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B00065TZSC": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B000A2XCT4": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B000AA4JJS": {
 "nota": null,
@@ -49,9 +63,9 @@
 },
 "B000BX34JU": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B000NA2654": {
 "bandcamp": null,
@@ -61,9 +75,9 @@
 },
 "B000TXNK6Y": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
 },
 "B000V6JVQW": {
 "nota": null,
@@ -77,9 +91,9 @@
 },
 "B0017HFAV4": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0017HFBXG": {
 "bandcamp": null,
@@ -102,6 +116,8 @@
 "B001CVCB08": {
 "album": "Furr",
 "artista": "Blitzen Trapper",
+"bandcamp": "https://blitzentrapper.bandcamp.com/album/furr",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 80,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/furr/blitzen-trapper/critic-reviews/"
@@ -166,15 +182,15 @@
 },
 "B00369XILU": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B003GEDLNA": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B003H38T3W": {
 "bandcamp": null,
@@ -184,9 +200,9 @@
 },
 "B003RDZ8NQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B003WSFXOU": {
 "nota": null,
@@ -195,6 +211,8 @@
 "B003ZYJS1U": {
 "album": "Easy Wonderful",
 "artista": "Guster",
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 81,
 "quando": "2026-12-03T09:40",
 "url": "https://www.metacritic.com/music/easy-wonderful/guster/critic-reviews/"
@@ -216,6 +234,13 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-11-29T19:22"
+},
+"B004I3U7Z8": {
+"album": "Go-Go Boots",
+"artista": "Drive-By Truckers",
+"nota": 78,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/go-go-boots/drive-by-truckers/critic-reviews/"
 },
 "B004PGGH3E": {
 "bandcamp": null,
@@ -326,9 +351,9 @@
 },
 "B006YTLO10": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B006ZJTPBA": {
 "nota": null,
@@ -395,6 +420,8 @@
 "B008SVS6AE": {
 "album": "Overgrown Path",
 "artista": "Chris Cohen",
+"bandcamp": "https://chriscohen.bandcamp.com/album/overgrown-path-2",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 73,
 "quando": "2026-11-25T15:02",
 "url": "https://www.metacritic.com/music/overgrown-path/chris-cohen/critic-reviews/"
@@ -409,9 +436,18 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0096V98WK": {
+"album": "Loma Vista",
+"artista": "Family of the Year",
+"bandcamp": "https://nettwerk.bandcamp.com/album/loma-vista",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 78,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/loma-vista/family-of-the-year/critic-reviews/"
+},
 "B0099WWPCG": {
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B009E9XANW": {
 "bandcamp": null,
@@ -487,9 +523,9 @@
 },
 "B00CZAYP7M": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B00D4ABSHW": {
 "bandcamp": null,
@@ -545,6 +581,8 @@
 "B00F2HW3NI": {
 "album": "In the Silence",
 "artista": "Ásgeir",
+"bandcamp": "https://asgeirtrausti.bandcamp.com/album/in-the-silence",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 78,
 "quando": "2026-11-08T16:28",
 "url": "https://www.metacritic.com/music/in-the-silence/sgeir/critic-reviews/"
@@ -560,8 +598,10 @@
 "quando": "2026-11-02T17:21"
 },
 "B00F7K5PNK": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B00FG0LUIK": {
 "nota": null,
@@ -665,9 +705,9 @@
 },
 "B00JJNM26Y": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-20T10:18"
+"quando": "2026-12-26T18:46"
 },
 "B00JLY6S0M": {
 "bandcamp": null,
@@ -676,8 +716,10 @@
 "quando": "2026-11-29T19:22"
 },
 "B00JM29POE": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B00JVQ7PL6": {
 "nota": null,
@@ -744,6 +786,10 @@
 "nota": null,
 "quando": "2026-11-26T10:19"
 },
+"B00MBNZFX6": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B00MU1017E": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -796,9 +842,9 @@
 },
 "B00P834Q4A": {
 "bandcamp": "https://lowhum.bandcamp.com/album/nonfiction",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B00P8G5FWO": {
 "bandcamp": null,
@@ -838,9 +884,18 @@
 },
 "B00Q99V0MS": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
+},
+"B00QW82ZIE": {
+"album": "Supermoon [EP]",
+"artista": "S. Carey",
+"bandcamp": "https://scarey.bandcamp.com/album/supermoon",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 60,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/supermoon-ep/s-carey/critic-reviews/"
 },
 "B00R26ABJ0": {
 "bandcamp": null,
@@ -926,6 +981,12 @@
 "nota": null,
 "quando": "2026-12-13T17:12"
 },
+"B00USIGLOI": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B00V862GXE": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -950,6 +1011,16 @@
 "nota": null,
 "quando": "2026-11-02T17:21"
 },
+"B00WIRKUSU": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B00WOFON66": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B00WU9FZBS": {
 "album": "Pickpocket's Locket",
 "artista": "Frog Eyes",
@@ -965,15 +1036,15 @@
 },
 "B00XCDUA7A": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B00XRFTF92": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B00Y0P609G": {
 "bandcamp": null,
@@ -1062,14 +1133,16 @@
 "quando": "2026-11-02T17:21"
 },
 "B015GHYFJS": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B015JQ8SG2": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B015WQ8K26": {
 "bandcamp": null,
@@ -1111,15 +1184,17 @@
 "B018RLBAHU": {
 "album": "More Rain",
 "artista": "M. Ward",
+"bandcamp": "https://m-ward.bandcamp.com/album/more-rain",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 75,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/more-rain/m-ward/critic-reviews/"
 },
 "B018WFD87Q": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0199AHWKC": {
 "bandcamp": null,
@@ -1156,6 +1231,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B01A6J2XHC": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B01AHCZ3L6": {
 "bandcamp": null,
@@ -1264,6 +1343,10 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B01DPLSD0Y": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B01DPTBXSA": {
 "album": "Colvin & Earle",
 "artista": "Colvin & Earle",
@@ -1309,9 +1392,9 @@
 },
 "B01EOT2SYI": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B01EU0HCEC": {
 "nota": null,
@@ -1325,6 +1408,12 @@
 "nota": 65,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/s+dium-rock-five-nights-at-the-opera-live/titus-andronicus/critic-reviews/"
+},
+"B01FCQJBFG": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B01FG9982A": {
 "nota": null,
@@ -1361,10 +1450,8 @@
 "quando": "2026-12-03T09:40"
 },
 "B01H5IV0VW": {
-"bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
 },
 "B01H77QU9I": {
 "bandcamp": null,
@@ -1419,6 +1506,8 @@
 "quando": "2026-12-03T09:40"
 },
 "B01IPCSSPI": {
+"bandcamp": "https://bobbyrush.bandcamp.com/album/porcupine-meat",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
@@ -1429,6 +1518,8 @@
 "B01J3SJYLU": {
 "album": "Shine on Rainy Day",
 "artista": "Brent Cobb",
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 81,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/shine-on-rainy-day/brent-cobb/critic-reviews/"
@@ -1441,6 +1532,12 @@
 "nota": 71,
 "quando": "2026-11-22T19:57",
 "url": "https://www.metacritic.com/music/im-glad-trouble-dont-last-always/luke-winslow-king/critic-reviews/"
+},
+"B01J6T4NRG": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B01J6T4NWG": {
 "bandcamp": null,
@@ -1477,9 +1574,15 @@
 "nota": null,
 "quando": "2026-11-17T09:49"
 },
+"B01K5840WK": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B01K68F57I": {
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B01KO8Z42Q": {
 "bandcamp": null,
@@ -1607,9 +1710,9 @@
 },
 "B01MQE9FZ9": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B01MRD6UFV": {
 "nota": null,
@@ -1630,8 +1733,10 @@
 "quando": "2026-12-04T09:55"
 },
 "B01MSBBGXS": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B01MT8IWME": {
 "nota": null,
@@ -1667,9 +1772,9 @@
 },
 "B01MY91XTY": {
 "bandcamp": "https://cherryglazerr.bandcamp.com/album/haxel-princess",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B01MZWI6FU": {
 "nota": null,
@@ -1699,6 +1804,10 @@
 "nota": null,
 "quando": "2026-11-02T17:21"
 },
+"B01N5F1C0K": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B01N7LQ19I": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-18T11:53",
@@ -1709,9 +1818,19 @@
 "nota": null,
 "quando": "2026-11-04T20:36"
 },
+"B01N97MI1F": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B01NA8LFFY": {
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B06WWLS5V8": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B06X1C5GMW": {
 "album": "The  Breaker",
@@ -1731,6 +1850,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-11-25T15:02"
+},
+"B06X92PLMK": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B06X9BNYYR": {
 "bandcamp": "https://shugotokumarumusic.bandcamp.com/album/toss",
@@ -1752,9 +1877,9 @@
 },
 "B06XDB2YYZ": {
 "bandcamp": "https://jonathancoulton.bandcamp.com/album/solid-state",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B06XDDBSNH": {
 "album": "Los Angeles Police Department",
@@ -1807,9 +1932,9 @@
 },
 "B06XXVGKPB": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B06Y2CHPX4": {
 "bandcamp": "https://comedydynamics.bandcamp.com/album/cinco",
@@ -1825,6 +1950,12 @@
 "nota": 77,
 "quando": "2026-12-11T09:34",
 "url": "https://www.metacritic.com/music/tomorrow-forever/matthew-sweet/critic-reviews/"
+},
+"B06Y399G6B": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B06Y44CJRN": {
 "bandcamp": null,
@@ -1904,8 +2035,16 @@
 "url": "https://www.metacritic.com/music/swim-inside-the-moon/angelo-de-augustine/critic-reviews/"
 },
 "B072Q2KZXN": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-08T09:24"
+},
+"B072RBY3HC": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B072ZLXZ9H": {
 "nota": null,
@@ -1987,9 +2126,9 @@
 },
 "B074JS68BQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B074RNKLSV": {
 "bandcamp": "https://terra-lightfoot.bandcamp.com/album/new-mistakes",
@@ -2017,6 +2156,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0759MKFLR": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B075G1KXHV": {
 "bandcamp": "https://comedydynamics.bandcamp.com/album/3-mics",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -2031,7 +2174,7 @@
 },
 "B075M6QZ3N": {
 "nota": null,
-"quando": "2026-11-06T18:16"
+"quando": "2026-12-26T18:46"
 },
 "B075MJP992": {
 "nota": null,
@@ -2039,9 +2182,9 @@
 },
 "B075MKD26W": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B075N23YDQ": {
 "nota": null,
@@ -2053,11 +2196,17 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B075PBSGYF": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B075VLRSZZ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B075X63MKJ": {
 "bandcamp": null,
@@ -2081,9 +2230,9 @@
 },
 "B076DJM5X9": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B076DQZ3SR": {
 "album": "I Like Fun",
@@ -2101,6 +2250,10 @@
 "B076KG8GXH": {
 "nota": null,
 "quando": "2026-11-05T11:22"
+},
+"B076PZ1KV7": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B076WGR7SM": {
 "album": "Versatile",
@@ -2130,9 +2283,9 @@
 },
 "B07765H4VF": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0776K6NKG": {
 "album": "Rifles and Rosary Beads",
@@ -2164,6 +2317,15 @@
 "B077HKJXTG": {
 "nota": null,
 "quando": "2026-12-06T09:51"
+},
+"B077HKZGW8": {
+"album": "One Drop of Truth",
+"artista": "The Wood Brothers",
+"bandcamp": "https://thewoodbrothers.bandcamp.com/album/one-drop-of-truth",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 84,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/one-drop-of-truth/the-wood-brothers/critic-reviews/"
 },
 "B077T5W8FM": {
 "bandcamp": null,
@@ -2208,9 +2370,9 @@
 },
 "B07895ZVD8": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B078Y21FT6": {
 "album": "Girl Going Nowhere",
@@ -2276,6 +2438,8 @@
 "B07B12HRZ6": {
 "album": "Other Arrangements",
 "artista": "Parker Millsap",
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 79,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/other-arrangements/parker-millsap/critic-reviews/"
@@ -2289,6 +2453,8 @@
 "quando": "2026-11-02T17:21"
 },
 "B07BC6KQWW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
@@ -2319,9 +2485,9 @@
 },
 "B07BFBT35P": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07BGB8Y6M": {
 "bandcamp": null,
@@ -2344,6 +2510,10 @@
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/tomorrows-daughter/matthew-sweet/critic-reviews/"
 },
+"B07BYM9WJ6": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B07BZBCWN6": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -2352,9 +2522,9 @@
 },
 "B07C597266": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07C5BQMY2": {
 "bandcamp": null,
@@ -2369,8 +2539,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B07C5K7SR2": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-14T07:31"
+"quando": "2026-12-26T18:46"
 },
 "B07C8Q5FKW": {
 "nota": null,
@@ -2448,9 +2620,9 @@
 },
 "B07CYJVS3S": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07CZ5LK4J": {
 "bandcamp": null,
@@ -2499,8 +2671,10 @@
 "quando": "2026-11-02T17:21"
 },
 "B07D5QY7XF": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-04T17:29"
+"quando": "2026-12-26T18:46"
 },
 "B07DKRPFW1": {
 "bandcamp": null,
@@ -2600,9 +2774,9 @@
 },
 "B07FSVYSK2": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07FSWS472": {
 "nota": null,
@@ -2622,9 +2796,9 @@
 },
 "B07FT3G8VQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B07FVFD6GX": {
 "bandcamp": null,
@@ -2646,9 +2820,9 @@
 },
 "B07G1XX2L3": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-17T09:35",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07G1XX3BL": {
 "nota": null,
@@ -2671,6 +2845,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B07G24KRZT": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B07G24NZFP": {
 "bandcamp": null,
@@ -2696,9 +2876,9 @@
 },
 "B07GJFSN69": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07GJG4PCK": {
 "bandcamp": null,
@@ -2715,6 +2895,13 @@
 "B07GTGKM9F": {
 "nota": null,
 "quando": "2026-11-04T10:20"
+},
+"B07GVSKBH3": {
+"album": "Shake the Spirit",
+"artista": "Elle King",
+"nota": 76,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/shake-the-spirit/elle-king/critic-reviews/"
 },
 "B07GVXBKFG": {
 "bandcamp": null,
@@ -2759,9 +2946,9 @@
 },
 "B07HBPS1R9": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07HGKV6N8": {
 "nota": null,
@@ -2829,9 +3016,9 @@
 },
 "B07JK2D8PS": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B07JYYJHXK": {
 "bandcamp": null,
@@ -2877,9 +3064,9 @@
 },
 "B07KBT58J8": {
 "bandcamp": "https://leadbelly1888.bandcamp.com/album/easy-rider",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07KCFYW3J": {
 "album": "Why You So Crazy",
@@ -2890,9 +3077,9 @@
 },
 "B07KGYVHTH": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B07KHLF4R9": {
 "nota": null,
@@ -2924,6 +3111,13 @@
 "B07KYFC8NP": {
 "nota": null,
 "quando": "2026-11-04T10:20"
+},
+"B07KZKCFYG": {
+"album": "Nuthin' 2 Prove",
+"artista": "Lil Yachty",
+"nota": 52,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/nuthin-2-prove/lil-yachty/critic-reviews/"
 },
 "B07LD2CDD4": {
 "album": "Patty Griffin",
@@ -2965,9 +3159,9 @@
 },
 "B07MM6MXLL": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07MQXZRGJ": {
 "nota": null,
@@ -2979,9 +3173,15 @@
 },
 "B07MW9XSJX": {
 "bandcamp": "https://rosielowe.bandcamp.com/album/yu",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
+},
+"B07MWQGLDZ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B07MWXTN94": {
 "album": "Boat",
@@ -3012,6 +3212,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B07N3RL8GC": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B07N47JXL3": {
 "album": "Fever Breaks",
 "artista": "Josh Ritter",
@@ -3031,8 +3235,16 @@
 "url": "https://www.metacritic.com/music/absolute-zero/bruce-hornsby/critic-reviews/"
 },
 "B07NBCMW7W": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
+},
+"B07NBCWMJX": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B07NHQHWVT": {
 "album": "Undress",
@@ -3118,6 +3330,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B07PK6K31T": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B07PVN3L17": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -3161,9 +3379,9 @@
 },
 "B07PZN49ZB": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B07Q4NYR4Q": {
 "nota": null,
@@ -3183,6 +3401,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B07QHG8PQF": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B07QLSJBFF": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-18T11:53",
@@ -3191,15 +3415,15 @@
 },
 "B07QRN3QWK": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07QWNQQP3": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B07QYS7VKN": {
 "bandcamp": "https://theesinseers.bandcamp.com/album/it-was-only-a-dream-3",
@@ -3218,8 +3442,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B07R6YHCV7": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-14T07:31"
+"quando": "2026-12-26T18:46"
 },
 "B07RB893CV": {
 "bandcamp": null,
@@ -3229,9 +3455,9 @@
 },
 "B07RG2WNTZ": {
 "bandcamp": "https://harryandthepotters.bandcamp.com/album/lumos",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B07RH686XV": {
 "bandcamp": null,
@@ -3242,6 +3468,12 @@
 "B07RMGBZ92": {
 "nota": null,
 "quando": "2026-11-02T17:21"
+},
+"B07RNYKSV7": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B07RS8ZTHR": {
 "nota": null,
@@ -3304,9 +3536,9 @@
 },
 "B07SSDQS6T": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B07STGZMDJ": {
 "bandcamp": null,
@@ -3314,11 +3546,17 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B07SZBLFDH": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B07T1LHJP7": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B07T4RYT3B": {
 "bandcamp": null,
@@ -3341,6 +3579,12 @@
 "B07THF87PX": {
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B07TJKBTBF": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B07TKM71B6": {
 "bandcamp": null,
@@ -3369,6 +3613,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-12T17:40"
+},
+"B07TNVWNNL": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B07TNVXJJM": {
 "bandcamp": null,
@@ -3524,9 +3774,9 @@
 },
 "B07YTDY1H1": {
 "bandcamp": "https://clppng.bandcamp.com/album/the-deep-3",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B07YTDYFC1": {
 "bandcamp": null,
@@ -3572,9 +3822,15 @@
 },
 "B07Z75ZHZQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
+},
+"B07ZLJKM9C": {
+"bandcamp": "https://asgeirtrausti.bandcamp.com/album/bury-the-moon",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B07ZW8VYS3": {
 "bandcamp": null,
@@ -3662,9 +3918,9 @@
 },
 "B081WPY6C4": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B081WQY6LR": {
 "nota": null,
@@ -3675,6 +3931,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-11-22T19:57"
+},
+"B082BX172Z": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B082JNSTWX": {
 "bandcamp": null,
@@ -3710,9 +3972,9 @@
 },
 "B083K2LMQG": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B083N17RSY": {
 "bandcamp": "https://honeycuttband.bandcamp.com/album/coasting",
@@ -3722,21 +3984,21 @@
 },
 "B083N1C1XV": {
 "bandcamp": "https://comedydynamics.bandcamp.com/album/riddled-with-disease",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B083WB14HM": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B083WCSWL5": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B083XQ1MCB": {
 "bandcamp": "https://clemsnideband.bandcamp.com/album/forever-just-beyond",
@@ -3752,6 +4014,12 @@
 "nota": 80,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/hermitage/ron-sexsmith/critic-reviews/"
+},
+"B083XVDMJW": {
+"bandcamp": "https://heathenforay.bandcamp.com/album/weltenwandel",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B083XVGVVR": {
 "nota": null,
@@ -3772,6 +4040,12 @@
 "nota": 73,
 "quando": "2026-12-04T09:55",
 "url": "https://www.metacritic.com/music/birthmarks/hilary-woods/critic-reviews/"
+},
+"B083YK8XKQ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0849F4KKR": {
 "album": "Devotion",
@@ -3916,9 +4190,9 @@
 },
 "B0863R7XHQ": {
 "bandcamp": "https://photay.bandcamp.com/album/waking-hours",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0863RP33P": {
 "bandcamp": "https://sweetwhirl.bandcamp.com/album/how-much-works",
@@ -3959,9 +4233,9 @@
 },
 "B087CP8634": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B087CRN3BQ": {
 "nota": null,
@@ -4010,6 +4284,12 @@
 "nota": 87,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/orcorara-2010/elysia-crampton/critic-reviews/"
+},
+"B088LBXC78": {
+"bandcamp": "https://listen.irationmusic.com/album/coastin",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B088N62GXN": {
 "nota": null,
@@ -4061,15 +4341,19 @@
 "quando": "2026-11-18T11:28",
 "url": "https://www.metacritic.com/music/the-third-gleam/the-avett-brothers/critic-reviews/"
 },
+"B08CGBTYQH": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B08CJP5JGS": {
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
 "B08CWBFC68": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B08CWD67BL": {
 "album": "A Muse In Her Feelings",
@@ -4079,8 +4363,10 @@
 "url": "https://www.metacritic.com/music/a-muse-in-her-feelings/dvsn/critic-reviews/"
 },
 "B08CWG45HD": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-14T07:31"
+"quando": "2026-12-26T18:46"
 },
 "B08CWM8S11": {
 "nota": null,
@@ -4102,6 +4388,12 @@
 "nota": null,
 "quando": "2026-11-22T19:57"
 },
+"B08DPPF6DY": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B08DSS7HJ3": {
 "nota": null,
 "quando": "2026-12-02T09:22"
@@ -4114,15 +4406,21 @@
 },
 "B08DSX6YFQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B08DT1FMYL": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B08F6QCS6N": {
+"bandcamp": "https://christiankjellvander.bandcamp.com/album/about-love-and-loving-again",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B08F6YCZH2": {
 "nota": null,
@@ -4164,9 +4462,9 @@
 },
 "B08FP9NXF8": {
 "bandcamp": "https://seaway.bandcamp.com/album/big-vibe",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B08FS9NN9X": {
 "bandcamp": null,
@@ -4175,8 +4473,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B08FTSTVW9": {
+"bandcamp": "https://tomberlin.bandcamp.com/album/projections",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-14T07:31"
+"quando": "2026-12-26T18:46"
 },
 "B08FWMNS1H": {
 "nota": null,
@@ -4213,8 +4513,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B08H4WQXG7": {
+"bandcamp": "https://jeremiahsand.bandcamp.com/album/lift-it-down",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B08H5BXT84": {
 "bandcamp": "https://jeremiahsand.bandcamp.com/album/lift-it-down",
@@ -4242,9 +4544,9 @@
 },
 "B08HTG8WFB": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B08HZNM8Y6": {
 "bandcamp": null,
@@ -4279,9 +4581,9 @@
 },
 "B08JB4Y7CJ": {
 "bandcamp": "https://twain.bandcamp.com/album/adventure",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B08KFYXKWG": {
 "bandcamp": "https://jordananye.bandcamp.com/album/something-to-say-to-you",
@@ -4295,9 +4597,9 @@
 },
 "B08KHR4J16": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B08KJNCNDD": {
 "nota": null,
@@ -4305,9 +4607,9 @@
 },
 "B08KR16SXR": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B08L3NW8R5": {
 "nota": null,
@@ -4364,9 +4666,9 @@
 },
 "B08LSGJB4P": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B08LT15ZYC": {
 "bandcamp": null,
@@ -4380,9 +4682,9 @@
 },
 "B08M7JBF5M": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B08N2HGXKN": {
 "nota": null,
@@ -4443,11 +4745,17 @@
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
+"B08SH41WM5": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B08SNMCMCW": {
 "bandcamp": "https://bbemusic.bandcamp.com/album/sonatina-for-maria",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B08SPKR4BK": {
 "bandcamp": null,
@@ -4456,6 +4764,8 @@
 "quando": "2026-12-03T09:40"
 },
 "B08SPKRJG4": {
+"bandcamp": "https://parkermillsap.bandcamp.com/album/be-here-instead",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -4552,15 +4862,15 @@
 },
 "B08VM1KN62": {
 "bandcamp": "https://devinthedude.bandcamp.com/album/soulful-distance",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B08VR8M1YH": {
 "bandcamp": "https://kaktuseinarsson.bandcamp.com/album/kick-the-ladder",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B08VYKJ3B3": {
 "nota": null,
@@ -4568,9 +4878,15 @@
 },
 "B08W7DWQLF": {
 "bandcamp": "https://yspwsd.bandcamp.com/album/xxxx",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
+},
+"B08W7DWRC8": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B08W7SQCQ4": {
 "bandcamp": null,
@@ -4607,9 +4923,9 @@
 },
 "B08WT383MM": {
 "bandcamp": "https://bowerbirds.bandcamp.com/album/becalmyounglovers",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B08XFJ8XGT": {
 "nota": null,
@@ -4658,6 +4974,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B08YNZY9PD": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B08YT4TFNL": {
 "album": "Seeking New Gods",
 "artista": "Gruff Rhys",
@@ -4666,6 +4988,10 @@
 "nota": 85,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/seeking-new-gods/gruff-rhys/critic-reviews/"
+},
+"B08Z2JL3R3": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B08Z2THQ8N": {
 "album": "Nightmare Vacation",
@@ -4687,6 +5013,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B08ZW315M2": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B08ZW315PP": {
 "nota": null,
@@ -4716,15 +5046,17 @@
 "B091WJ9W3M": {
 "album": "A Few Stars Apart",
 "artista": "Lukas Nelson & Promise of the Real",
+"bandcamp": "https://lukasnelsonandpromiseofthereal.bandcamp.com/album/a-few-stars-apart",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 82,
 "quando": "2026-11-10T10:17",
 "url": "https://www.metacritic.com/music/a-few-stars-apart/lukas-nelson-promise-of-the-real/critic-reviews/"
 },
 "B091YZ88ZT": {
 "bandcamp": "https://hildegard.bandcamp.com/album/hildegard",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0923ZXZD1": {
 "bandcamp": null,
@@ -4856,9 +5188,9 @@
 },
 "B095GJVX3F": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B095GS5HH9": {
 "nota": null,
@@ -4904,9 +5236,9 @@
 },
 "B096LXYD54": {
 "bandcamp": "https://bnnyband.bandcamp.com/album/everything",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B096M1JFPQ": {
 "bandcamp": null,
@@ -4926,11 +5258,13 @@
 },
 "B096TN8QWH": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B096TTTYK4": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-08T09:24"
 },
@@ -4968,9 +5302,9 @@
 },
 "B097X5KLFQ": {
 "bandcamp": "https://realwillienelson.bandcamp.com/album/legendary-outlaw",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B097XB8YN5": {
 "album": "Conquering",
@@ -4989,9 +5323,9 @@
 },
 "B0987FRCGY": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-20T10:18"
+"quando": "2026-12-26T18:46"
 },
 "B0988PPVXT": {
 "nota": null,
@@ -5011,8 +5345,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B098GSRNX4": {
+"bandcamp": "https://dorifreeman1.bandcamp.com/album/ten-thousand-roses",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B098M9GJ3B": {
 "nota": null,
@@ -5050,6 +5386,10 @@
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/the-dreaming-fields/matraca-berg/critic-reviews/"
 },
+"B0997W2P6T": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0997ZKGQ6": {
 "album": "True Love",
 "artista": "Hovvdy",
@@ -5084,6 +5424,15 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B099RYC3H1": {
+"album": "Use Me",
+"artista": "PVRIS",
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 87,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/use-me/pvris/critic-reviews/"
 },
 "B099TNJWR9": {
 "bandcamp": null,
@@ -5126,9 +5475,9 @@
 },
 "B09B1J6GZ9": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09BCB92L7": {
 "nota": null,
@@ -5159,15 +5508,21 @@
 },
 "B09BT5CW9H": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09BTGN8QK": {
 "bandcamp": "https://asleepatthewheel.bandcamp.com/album/half-a-hundred-years",
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-12T17:40"
+},
+"B09BY3NNFZ": {
+"bandcamp": "https://tkandtheholyknownothings.bandcamp.com/album/the-incredible-heat-machine",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B09BY7XHV5": {
 "nota": null,
@@ -5207,9 +5562,9 @@
 },
 "B09CGMTD23": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B09CH7FN2Y": {
 "bandcamp": null,
@@ -5236,9 +5591,9 @@
 },
 "B09DFKFVWJ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B09DFSHDF5": {
 "bandcamp": null,
@@ -5258,9 +5613,9 @@
 },
 "B09DN18ZNW": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09DN2Z6L7": {
 "bandcamp": null,
@@ -5271,6 +5626,12 @@
 "B09F1FJCH6": {
 "nota": null,
 "quando": "2026-11-22T19:57"
+},
+"B09F1FXR81": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B09F1N377Q": {
 "bandcamp": null,
@@ -5333,6 +5694,8 @@
 "quando": "2026-12-12T17:40"
 },
 "B09GRZZHRW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -5345,6 +5708,13 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-04T09:55"
+},
+"B09GW3KXL4": {
+"album": "The Family Sign",
+"artista": "Atmosphere",
+"nota": 73,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/the-family-sign/atmosphere/critic-reviews/"
 },
 "B09GXPY7XT": {
 "nota": null,
@@ -5384,9 +5754,9 @@
 },
 "B09H5JC7LL": {
 "bandcamp": "https://beautypill.bandcamp.com/album/instant-night",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09HDPT1H7": {
 "bandcamp": null,
@@ -5469,6 +5839,12 @@
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
+"B09JCK1KV3": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B09JCLHKPS": {
 "album": "Garbology",
 "artista": "Aesop Rock",
@@ -5530,6 +5906,12 @@
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
+"B09KM8Q75C": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B09KN2Q84V": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -5538,9 +5920,9 @@
 },
 "B09KTCDM5M": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B09L1F5H3D": {
 "nota": null,
@@ -5563,9 +5945,9 @@
 },
 "B09LZ8FRHS": {
 "bandcamp": "https://erikshicotte.bandcamp.com/album/missry-pacific-1",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09LZVBR9K": {
 "nota": null,
@@ -5589,9 +5971,9 @@
 },
 "B09MJZH9HH": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B09MKTZ4LT": {
 "nota": null,
@@ -5758,15 +6140,15 @@
 },
 "B09R38Q4TY": {
 "bandcamp": "https://thehangingstars.bandcamp.com/album/hollow-heart",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09R85BY6R": {
 "bandcamp": "https://gabrielkahane.bandcamp.com/album/magnificent-bird",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
 },
 "B09RGHMNYR": {
 "bandcamp": null,
@@ -5788,9 +6170,9 @@
 },
 "B09RQ34N19": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09RQ3G78Z": {
 "album": "Whatever the Weather",
@@ -5809,9 +6191,9 @@
 },
 "B09RSVHBCV": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B09RZPTCMM": {
 "bandcamp": "https://izaakopatz.bandcamp.com/album/extra-medium",
@@ -5821,9 +6203,9 @@
 },
 "B09S13GQ4V": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-19T07:59"
+"quando": "2026-12-26T18:46"
 },
 "B09S2444RJ": {
 "bandcamp": null,
@@ -5900,10 +6282,8 @@
 "quando": "2026-12-03T09:40"
 },
 "B09TTMNNVM": {
-"bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
-"quando": "2026-11-19T07:59"
+"quando": "2026-12-26T18:46"
 },
 "B09TTSPFZS": {
 "album": "Further Joy",
@@ -5966,14 +6346,16 @@
 "quando": "2026-11-02T17:21"
 },
 "B09VQZW4RP": {
+"bandcamp": "https://therealpierrekwenders.bandcamp.com/album/jos-louis-and-the-paradox-of-love",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09VRR4LSH": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09VT6JY1P": {
 "bandcamp": null,
@@ -5987,6 +6369,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B09VTNDPN6": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B09VTSNCM7": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -5999,9 +6385,9 @@
 },
 "B09VWMZRKN": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09VY64RB9": {
 "bandcamp": null,
@@ -6126,6 +6512,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B09XRB3386": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B09XRC37LX": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -6141,6 +6531,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-04T09:55"
+},
+"B09XVL68B2": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B09XVL818J": {
 "nota": null,
@@ -6179,9 +6575,9 @@
 },
 "B09Y28WJFD": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09YBYZT24": {
 "bandcamp": null,
@@ -6273,9 +6669,9 @@
 },
 "B09ZQ7V8LW": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B09ZRFT733": {
 "album": "Remember Her Name",
@@ -6344,9 +6740,9 @@
 },
 "B0B1HXV8TG": {
 "bandcamp": "https://vinylwilliams.bandcamp.com/album/opal",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0B1JMS7YN": {
 "bandcamp": null,
@@ -6373,6 +6769,10 @@
 "quando": "2026-11-25T15:02",
 "url": "https://www.metacritic.com/music/mascara-streakz/altered-images/critic-reviews/"
 },
+"B0B29B9XYM": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0B29FJ2Y5": {
 "nota": null,
 "quando": "2026-11-02T17:21"
@@ -6383,9 +6783,9 @@
 },
 "B0B2WKKQMF": {
 "bandcamp": "https://annativel.bandcamp.com/album/outsiders",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-20T10:18"
+"quando": "2026-12-26T18:46"
 },
 "B0B2WWHPZ3": {
 "bandcamp": null,
@@ -6395,13 +6795,15 @@
 },
 "B0B39MZZ7T": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0B3F3K88X": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0B3FTGN7F": {
 "bandcamp": "https://enumclaw6.bandcamp.com/album/save-the-baby",
@@ -6416,6 +6818,8 @@
 "quando": "2026-12-15T19:23"
 },
 "B0B3RSVKTH": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -6471,9 +6875,9 @@
 },
 "B0B4X4DTW1": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0B52MC2S4": {
 "bandcamp": null,
@@ -6501,9 +6905,9 @@
 },
 "B0B59SZSCZ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0B59V7BPD": {
 "bandcamp": null,
@@ -6536,6 +6940,14 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0B5KQNBQW": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B0B5KQRRQC": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0B5MRPFKD": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -6548,15 +6960,23 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B0B5QT9CC1": {
+"bandcamp": "https://arnymargret.bandcamp.com/album/they-only-talk-about-the-weather",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0B5RWKQY1": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0B5S4L6MW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0B61RZG7T": {
 "nota": null,
@@ -6603,9 +7023,9 @@
 },
 "B0B6L3Q5M7": {
 "bandcamp": "https://magic-sword.bandcamp.com/album/legend-ep",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0B6RH62BC": {
 "bandcamp": null,
@@ -6614,8 +7034,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0B6SJDDPR": {
+"bandcamp": "https://slowhollows.bandcamp.com/album/bullhead",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0B6XFK5F2": {
 "nota": null,
@@ -6717,6 +7139,13 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0B8GB3JRL": {
+"album": "Better in the Shade",
+"artista": "Patrick Watson",
+"nota": 78,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/better-in-the-shade/patrick-watson/critic-reviews/"
+},
 "B0B8JLH3QQ": {
 "bandcamp": "https://corybranan.bandcamp.com/album/when-i-go-i-ghost",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -6749,15 +7178,15 @@
 },
 "B0B92D3BB9": {
 "bandcamp": "https://pwnt.bandcamp.com/album/days-in-the-summer",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0B92K4TBF": {
 "bandcamp": "https://rubblebucket.bandcamp.com/album/earth-worship",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0B92NQ457": {
 "bandcamp": null,
@@ -6774,6 +7203,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-11-23T15:01"
+},
+"B0B9HK26VL": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0B9QRT16T": {
 "bandcamp": "https://flipturn.bandcamp.com/album/shadowglow",
@@ -6842,8 +7275,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0BC69GMGQ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BCD511S3": {
 "nota": null,
@@ -6877,6 +7312,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0BDC4JZZ5": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0BDFW1VCQ": {
 "bandcamp": "https://danmangan.bandcamp.com/album/being-somewhere",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -6889,9 +7328,9 @@
 },
 "B0BDS96G6D": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-20T10:18"
+"quando": "2026-12-26T18:46"
 },
 "B0BDSBLCFR": {
 "album": "Cazimi",
@@ -6922,9 +7361,9 @@
 },
 "B0BFQMBDR6": {
 "bandcamp": "https://bornwithoutbones.bandcamp.com/album/dancer",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0BFWQ3NNV": {
 "nota": null,
@@ -7000,9 +7439,9 @@
 },
 "B0BHC4FTXR": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BHDJD6Q7": {
 "bandcamp": null,
@@ -7028,9 +7467,9 @@
 },
 "B0BHKZFWS5": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BHL15XJ3": {
 "bandcamp": "https://bombaestereo.bandcamp.com/album/live-in-dublin",
@@ -7060,9 +7499,19 @@
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
+"B0BJ1WNXLN": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0BJ327LGD": {
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0BJ35953K": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BJ4FV7T6": {
 "nota": null,
@@ -7092,9 +7541,9 @@
 },
 "B0BJQP9B5R": {
 "bandcamp": "https://atomicolor.bandcamp.com/album/anywhere",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0BJSK29HR": {
 "nota": null,
@@ -7109,6 +7558,10 @@
 "B0BK1YPCLB": {
 "nota": null,
 "quando": "2026-11-02T17:21"
+},
+"B0BK9TC4Y4": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BKH6RNX7": {
 "bandcamp": null,
@@ -7130,9 +7583,9 @@
 },
 "B0BKWX55R1": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BL7BJP91": {
 "bandcamp": null,
@@ -7149,6 +7602,10 @@
 "B0BLHQ8XG9": {
 "nota": null,
 "quando": "2026-11-25T15:02"
+},
+"B0BLHT7DXZ": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BLNZTP8L": {
 "nota": null,
@@ -7173,9 +7630,15 @@
 "B0BLWFJT62": {
 "album": "Sylvan Esso",
 "artista": "Sylvan Esso",
+"bandcamp": "https://sylvanesso.bandcamp.com/album/sylvan-esso",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 77,
 "quando": "2026-12-04T09:55",
 "url": "https://www.metacritic.com/music/sylvan-esso/sylvan-esso/critic-reviews/"
+},
+"B0BLZLV7Z1": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BM395WV3": {
 "bandcamp": "https://nicklowe.bandcamp.com/album/labour-of-lust",
@@ -7188,6 +7651,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0BM46J8JZ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BM4RW7NT": {
 "nota": null,
@@ -7244,9 +7713,9 @@
 },
 "B0BN2FN91F": {
 "bandcamp": "https://alabama3.bandcamp.com/album/la-peste",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BN4HR6RS": {
 "bandcamp": null,
@@ -7324,13 +7793,17 @@
 },
 "B0BP88WDBD": {
 "bandcamp": "https://catclydeband.bandcamp.com/album/down-rounder",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
 },
 "B0BP9T9WDN": {
 "nota": null,
 "quando": "2026-11-10T10:17"
+},
+"B0BPCWNR6V": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BPCYYNZZ": {
 "nota": null,
@@ -7364,9 +7837,9 @@
 },
 "B0BPPS2TPY": {
 "bandcamp": "https://orchestragold.bandcamp.com/album/medicine",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BPWLQ926": {
 "nota": null,
@@ -7380,19 +7853,23 @@
 },
 "B0BQ3S4168": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
 },
 "B0BQ3VC5QS": {
 "nota": null,
 "quando": "2026-11-25T15:02"
 },
+"B0BQ3VL67Q": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0BQ7DDJH7": {
 "bandcamp": "https://snottynoserezkids.bandcamp.com/album/im-good-hbu",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BQ9LQZMQ": {
 "bandcamp": null,
@@ -7434,9 +7911,9 @@
 },
 "B0BRJ39231": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BRLZ51G9": {
 "bandcamp": null,
@@ -7471,15 +7948,21 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0BRT45CKC": {
+"bandcamp": "https://atrak.bandcamp.com/album/10-seconds-vol-2",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0BRYZYK4G": {
 "nota": null,
 "quando": "2026-11-07T22:34"
 },
 "B0BRZ2TQ59": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0BRZ68D6Z": {
 "bandcamp": "https://nanowarofsteel.bandcamp.com/album/dislike-to-false-metal",
@@ -7537,15 +8020,15 @@
 },
 "B0BSFBVZ8J": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BSG35F6N": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BSJ9JYKP": {
 "bandcamp": null,
@@ -7566,8 +8049,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0BSJJPJXW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BSNTQKHN": {
 "bandcamp": "https://upstatelovesyou.bandcamp.com/album/you-only-get-a-few",
@@ -7578,6 +8063,10 @@
 "B0BSR3TP4R": {
 "nota": null,
 "quando": "2026-11-29T19:22"
+},
+"B0BSS5VKSL": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BSVGYZ9S": {
 "bandcamp": null,
@@ -7625,9 +8114,9 @@
 },
 "B0BT235Y84": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BT24FPT6": {
 "bandcamp": null,
@@ -7636,6 +8125,8 @@
 "quando": "2026-12-03T09:40"
 },
 "B0BT5447WN": {
+"bandcamp": "https://acidjazz.bandcamp.com/album/un",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -7740,9 +8231,9 @@
 },
 "B0BVRN6FQC": {
 "bandcamp": "https://eatyourheartout.bandcamp.com/album/cant-stay-forever",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BW1YLXB4": {
 "bandcamp": null,
@@ -7785,11 +8276,13 @@
 },
 "B0BWK6BY6D": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0BWNK6495": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -7892,6 +8385,12 @@
 "nota": null,
 "quando": "2026-11-30T10:07"
 },
+"B0BXPWTV56": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0BXY68RKG": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -7900,9 +8399,9 @@
 },
 "B0BXYW9P7C": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B0BY31F9SB": {
 "nota": null,
@@ -7952,13 +8451,19 @@
 },
 "B0BYMTFPBK": {
 "bandcamp": "https://breland.bandcamp.com/album/cross-country",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
 },
 "B0BYPLBS6T": {
 "nota": null,
 "quando": "2026-11-29T19:22"
+},
+"B0BYT4N5JJ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BZ912RFQ": {
 "bandcamp": null,
@@ -7977,6 +8482,12 @@
 "B0BZFJ6PL6": {
 "nota": null,
 "quando": "2026-11-02T17:21"
+},
+"B0BZGWRFL9": {
+"bandcamp": "https://pronouncedkroog.bandcamp.com/album/snakes-got-a-leg",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BZJR4Z7T": {
 "nota": null,
@@ -8026,6 +8537,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-04T09:55"
+},
+"B0BZX9V9QW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0BZXKYV1X": {
 "bandcamp": null,
@@ -8104,8 +8621,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0C1VY9XQ8": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B0C26QH4N9": {
 "bandcamp": null,
@@ -8177,9 +8696,9 @@
 },
 "B0C3JNS8FD": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0C3KH9826": {
 "bandcamp": "https://grentperez.bandcamp.com/album/when-we-were-younger",
@@ -8189,9 +8708,9 @@
 },
 "B0C3KRWKQ9": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0C3L45MKT": {
 "nota": null,
@@ -8221,15 +8740,15 @@
 },
 "B0C3RT4R5M": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0C3RV8NXK": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0C3W6WQQB": {
 "bandcamp": null,
@@ -8308,8 +8827,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0C4CZ9TVH": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0C4H3B5LR": {
 "bandcamp": null,
@@ -8340,14 +8861,26 @@
 "quando": "2026-11-29T19:22"
 },
 "B0C4V6L6LR": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-20T10:18"
+"quando": "2026-12-26T18:46"
+},
+"B0C4YDXGTZ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0C4Z2GK1H": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
+},
+"B0C4Z719D6": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0C54JY795": {
 "bandcamp": null,
@@ -8382,13 +8915,15 @@
 },
 "B0C5B24Q78": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0C5JCR499": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-05T11:22"
+"quando": "2026-12-26T18:46"
 },
 "B0C5JXSBGV": {
 "bandcamp": null,
@@ -8398,11 +8933,13 @@
 },
 "B0C5N1WGTY": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0C5TQYRVW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-09T09:29"
 },
@@ -8411,6 +8948,8 @@
 "quando": "2026-11-02T17:21"
 },
 "B0C5TTJTDB": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -8435,8 +8974,10 @@
 "quando": "2026-11-22T19:57"
 },
 "B0C63ZDMC6": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B0C64DPSRK": {
 "bandcamp": null,
@@ -8464,9 +9005,9 @@
 },
 "B0C6B3HF59": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0C6B7CWDQ": {
 "nota": null,
@@ -8530,13 +9071,13 @@
 },
 "B0C6VW6D2X": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0C6XF6M94": {
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B0C6YBPBB4": {
 "bandcamp": null,
@@ -8549,6 +9090,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-09T09:29"
+},
+"B0C783TP9H": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0C7BGSBWN": {
 "nota": null,
@@ -8588,6 +9133,12 @@
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
+"B0C7RK8XT6": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0C7YFM8DH": {
 "bandcamp": "https://godflesh.bandcamp.com/album/nero",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -8608,9 +9159,9 @@
 },
 "B0C825B5DJ": {
 "bandcamp": "https://urashima.bandcamp.com/album/vestal-spacy-ritual",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0C825KR4R": {
 "bandcamp": null,
@@ -8737,7 +9288,7 @@
 },
 "B0C9R1KD6B": {
 "nota": null,
-"quando": "2026-11-14T07:31"
+"quando": "2026-12-26T18:46"
 },
 "B0C9SH88SV": {
 "nota": null,
@@ -8851,9 +9402,9 @@
 },
 "B0CBPQ7KSC": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CBQGTWPJ": {
 "nota": null,
@@ -8865,15 +9416,15 @@
 },
 "B0CBQPBWQM": {
 "bandcamp": "https://blankformseditions.bandcamp.com/album/solo-for-tamburium",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CBQV44TP": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CBQV61J4": {
 "nota": null,
@@ -8891,9 +9442,9 @@
 },
 "B0CBSLMR5N": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CBT3HKY7": {
 "bandcamp": null,
@@ -8926,6 +9477,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0CBW9YPQ6": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CBXK7SGY": {
 "bandcamp": "https://cimarron615.bandcamp.com/album/brand-new-distance",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -8952,6 +9507,10 @@
 "nota": null,
 "quando": "2026-11-02T17:21"
 },
+"B0CC51XM2K": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CC6FDPSW": {
 "bandcamp": "https://allisonmiller.bandcamp.com/album/rivers-in-our-veins",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -8968,15 +9527,15 @@
 },
 "B0CC9NZP7W": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CC9S3MVR": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CCBH6CHY": {
 "nota": null,
@@ -8998,15 +9557,15 @@
 },
 "B0CCK2SMF9": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CCK4YZP4": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B0CCSJ7J41": {
 "bandcamp": null,
@@ -9114,6 +9673,12 @@
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
+"B0CDG98NL7": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CDGD973C": {
 "nota": null,
 "quando": "2026-12-02T09:22"
@@ -9181,10 +9746,8 @@
 "quando": "2026-12-12T17:40"
 },
 "B0CDSNJ6X8": {
-"bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CF2PBP9K": {
 "bandcamp": null,
@@ -9255,15 +9818,15 @@
 },
 "B0CFKX71JZ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CFPJBLFM": {
 "bandcamp": "https://johnmcguire.bandcamp.com/album/vanishing-points-a-cappella",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CFR33Z6R": {
 "album": "Santhosam",
@@ -9278,15 +9841,31 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0CFW1K2ML": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B0CFW342KP": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B0CFWQRJX1": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CFWT7ZCJ": {
 "nota": null,
 "quando": "2026-11-02T17:21"
 },
 "B0CFWTR42W": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CFYQTSPM": {
 "bandcamp": null,
@@ -9318,9 +9897,9 @@
 },
 "B0CG9VMXWQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CGB35D4F": {
 "bandcamp": "https://cleopatrarecords.bandcamp.com/album/starvation-box",
@@ -9337,6 +9916,10 @@
 "B0CGC7BQ6Q": {
 "nota": null,
 "quando": "2026-11-07T22:34"
+},
+"B0CGCNXQ7Z": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CGF3GBDX": {
 "bandcamp": null,
@@ -9385,6 +9968,12 @@
 "nota": null,
 "quando": "2026-11-22T19:57"
 },
+"B0CGNXZTNK": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CGR4N14V": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -9393,15 +9982,15 @@
 },
 "B0CGRVVL5M": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CGVVFYZK": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CGW4LGZC": {
 "bandcamp": "https://purenoise.bandcamp.com/album/house-trance",
@@ -9442,9 +10031,9 @@
 },
 "B0CH3WRWDD": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CH6BD9FX": {
 "nota": null,
@@ -9455,6 +10044,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0CH8VQH3K": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CHC7G55P": {
 "nota": null,
@@ -9468,9 +10061,9 @@
 },
 "B0CHDTQR14": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CHFV9VSW": {
 "bandcamp": "https://sweetmegg.bandcamp.com/album/my-window-faces-the-south",
@@ -9486,9 +10079,9 @@
 },
 "B0CHGHCHNZ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CHK1BX82": {
 "bandcamp": "https://hannahgillmusic.bandcamp.com/album/everybody-loves-a-lover",
@@ -9502,9 +10095,9 @@
 },
 "B0CHKJM6QV": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CHL85D8H": {
 "nota": null,
@@ -9536,9 +10129,9 @@
 },
 "B0CHN25ZJN": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CHTTN3PX": {
 "nota": null,
@@ -9560,6 +10153,12 @@
 "B0CHXZ7BCM": {
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0CHYKVPVW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CHZ1174F": {
 "nota": null,
@@ -9638,6 +10237,8 @@
 "quando": "2026-12-03T09:40"
 },
 "B0CJ63CNFT": {
+"bandcamp": "https://thesleepingsouls.bandcamp.com/album/just-before-the-world-starts-burning",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -9655,23 +10256,35 @@
 },
 "B0CJ8XJ75T": {
 "bandcamp": "https://vandoliers.bandcamp.com/album/forever",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CJBDZL6W": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
+},
+"B0CJCR9XYJ": {
+"bandcamp": "https://8salamanda8.bandcamp.com/album/in-parallel",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CJG1FDFT": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
 "B0CJG1GTZS": {
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0CJG4LXK4": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CJG5VNB9": {
 "bandcamp": null,
@@ -9680,8 +10293,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0CJHCNPHL": {
+"bandcamp": "https://elliottbrood.bandcamp.com/album/town",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B0CJHZ3W9S": {
 "nota": null,
@@ -9693,9 +10308,9 @@
 },
 "B0CJJY1K9X": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T19:23",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
 },
 "B0CJK2K6G8": {
 "nota": null,
@@ -9707,9 +10322,9 @@
 },
 "B0CJKYD166": {
 "bandcamp": "https://brownhorse.bandcamp.com/album/reservoir",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CJMH63WR": {
 "bandcamp": null,
@@ -9719,9 +10334,9 @@
 },
 "B0CJMMN1MY": {
 "bandcamp": "https://talkofficial.bandcamp.com/album/lord-of-the-flies-birds-bees",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CJP32D6J": {
 "bandcamp": null,
@@ -9753,6 +10368,15 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0CJT1FDS7": {
+"album": "Bashed Out",
+"artista": "This Is the Kit",
+"bandcamp": "https://thisisthekit.bandcamp.com/album/bashed-out",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 75,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/bashed-out/this-is-the-kit/critic-reviews/"
+},
 "B0CJT79W1C": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -9762,6 +10386,10 @@
 "B0CJWBLW3G": {
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0CJYFFFHC": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CJZW4R9X": {
 "bandcamp": null,
@@ -9819,6 +10447,10 @@
 "nota": null,
 "quando": "2026-11-02T17:21"
 },
+"B0CKC3Y9KC": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CKFNR6V4": {
 "nota": null,
 "quando": "2026-11-03T20:14"
@@ -9847,9 +10479,9 @@
 },
 "B0CKLWCZG4": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CKRZ3322": {
 "bandcamp": null,
@@ -9885,9 +10517,9 @@
 },
 "B0CKWL8THP": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CKWM9FCP": {
 "nota": null,
@@ -9912,6 +10544,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0CL2HSMS3": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CL2PJ49D": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -9920,9 +10556,9 @@
 },
 "B0CL4C3YYT": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CL7CYQ6J": {
 "bandcamp": "https://odettahartman.bandcamp.com/album/swansongs-3",
@@ -9979,13 +10615,22 @@
 },
 "B0CLH9JZWS": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CLHCRK4T": {
 "nota": null,
 "quando": "2026-11-02T17:21"
+},
+"B0CLHM8DN5": {
+"album": "Scope Neglect",
+"artista": "Ben Frost",
+"bandcamp": "https://benfrost.bandcamp.com/album/scope-neglect",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 72,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/scope-neglect/ben-frost/critic-reviews/"
 },
 "B0CLHMWSKY": {
 "bandcamp": "https://highspiritsmetal.bandcamp.com/album/safe-on-the-other-side",
@@ -10014,9 +10659,9 @@
 },
 "B0CLS853F8": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CLS925XK": {
 "bandcamp": null,
@@ -10026,9 +10671,9 @@
 },
 "B0CLSJ6RL3": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CLT84GM9": {
 "nota": null,
@@ -10036,7 +10681,7 @@
 },
 "B0CLVHMX7C": {
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B0CM6TL6FY": {
 "bandcamp": null,
@@ -10084,9 +10729,9 @@
 },
 "B0CMNC1TBV": {
 "bandcamp": "https://finnogunswake.bandcamp.com/album/stay-young",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CMQB5L7K": {
 "nota": null,
@@ -10114,6 +10759,12 @@
 "nota": null,
 "quando": "2026-11-02T17:21"
 },
+"B0CN3WYQD6": {
+"bandcamp": "https://bloomsyd.bandcamp.com/album/maybe-in-another-life",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CN3YDDYC": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -10136,15 +10787,15 @@
 },
 "B0CNBZ41VF": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CNDB372V": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CNK35S73": {
 "bandcamp": "https://abhoria.bandcamp.com/album/depths",
@@ -10154,9 +10805,9 @@
 },
 "B0CNM73DK7": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CNPH2QZQ": {
 "bandcamp": null,
@@ -10184,15 +10835,15 @@
 },
 "B0CNW1S4KZ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CNWDF3D1": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CNXGYT4Q": {
 "nota": null,
@@ -10203,6 +10854,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0CNY5NT9Z": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CNY5VK5S": {
 "nota": null,
@@ -10265,10 +10920,8 @@
 "quando": "2026-12-06T09:51"
 },
 "B0CPN23H7F": {
-"bandcamp": "https://fortemusicdistribution.bandcamp.com/album/more-you-becomes-you",
-"bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CPP59S57": {
 "nota": null,
@@ -10291,6 +10944,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-12T17:40"
+},
+"B0CPT98JWF": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CPVX98LR": {
 "nota": null,
@@ -10350,15 +11007,24 @@
 },
 "B0CQNVWL9J": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CQRYWVFX": {
 "bandcamp": "https://holidayghosts.bandcamp.com/album/coat-of-arms",
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0CQTMSRX4": {
+"album": "Flora Ocean Tiger Bloom",
+"artista": "Meatbodies",
+"bandcamp": "https://meatbodies-band.bandcamp.com/album/flora-ocean-tiger-bloom",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 73,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/flora-ocean-tiger-bloom/meatbodies/critic-reviews/"
 },
 "B0CQXBZ63P": {
 "bandcamp": "https://sheherazaad.bandcamp.com/album/qasr",
@@ -10368,9 +11034,9 @@
 },
 "B0CR7BWZML": {
 "bandcamp": "https://aoifeodonovan.bandcamp.com/album/all-my-friends",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CRFCJ9YZ": {
 "bandcamp": "https://soulglophl.bandcamp.com/album/songs-to-yeet-at-the-sun",
@@ -10400,9 +11066,9 @@
 },
 "B0CRN41147": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CRNCCZGN": {
 "bandcamp": null,
@@ -10439,12 +11105,20 @@
 "quando": "2026-11-02T17:21"
 },
 "B0CS3VPJCS": {
+"bandcamp": "https://closedcasketactivities.bandcamp.com/album/aztl-n",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
 "B0CS3VYJK5": {
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0CS3W3BFD": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CS3WVCLX": {
 "album": "In Lieu of Flowers",
@@ -10479,15 +11153,15 @@
 },
 "B0CS9FZ5V9": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CS9WGJYN": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CSB39QW3": {
 "bandcamp": "https://aodon.bandcamp.com/album/portraits",
@@ -10512,9 +11186,9 @@
 },
 "B0CSJ6PH5D": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CSJP6FWH": {
 "album": "Akoma",
@@ -10546,15 +11220,15 @@
 },
 "B0CSM22MQH": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CSPSD6GY": {
 "bandcamp": "https://kylekimbrell.bandcamp.com/album/easy-truths",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CSR8XZ8H": {
 "nota": null,
@@ -10563,6 +11237,18 @@
 "B0CST6JJ16": {
 "nota": null,
 "quando": "2026-11-22T19:57"
+},
+"B0CSVFM2BG": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B0CT3X83KW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CT494ZX6": {
 "album": "Revelator",
@@ -10595,15 +11281,19 @@
 },
 "B0CTFMG9GH": {
 "bandcamp": "https://bigstirrecords.bandcamp.com/album/box-of-letters",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B0CTFNJFY3": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
+},
+"B0CTGJ2DXY": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CTH6KMXF": {
 "bandcamp": null,
@@ -10629,11 +11319,17 @@
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
+"B0CTMB7ZVM": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CTMVN3LD": {
 "bandcamp": "https://officialtourist.bandcamp.com/album/memory-morning",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CTSDYQ63": {
 "bandcamp": null,
@@ -10663,6 +11359,12 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B0CV4KFHTR": {
+"bandcamp": "https://annativel.bandcamp.com/album/the-question",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CV4KR9H4": {
 "album": "As Above, So Below",
 "artista": "Sampa the Great",
@@ -10670,27 +11372,48 @@
 "quando": "2026-11-29T19:22",
 "url": "https://www.metacritic.com/music/as-above-so-below/sampa-the-great/critic-reviews/"
 },
+"B0CV57GM2H": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B0CV5YDK5V": {
+"album": "American Primitive",
+"artista": "Old 97's",
+"bandcamp": "https://old97s.bandcamp.com/album/american-primitive",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 77,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/american-primitive/old-97s/critic-reviews/"
+},
 "B0CV63NWXW": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-13T17:12"
 },
+"B0CV6ZY77Q": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CV7NHQV9": {
+"bandcamp": "https://benedictcork.bandcamp.com/album/notes-on-a-hopeless-romance",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
 "B0CV7V7ND9": {
 "bandcamp": "https://emilybarker.bandcamp.com/album/fragile-as-humans",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CV8KD4TQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CV8V6Z6B": {
 "nota": null,
@@ -10715,8 +11438,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0CVBZRLD4": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-19T07:59"
+"quando": "2026-12-26T18:46"
 },
 "B0CVF7DP5V": {
 "bandcamp": null,
@@ -10739,6 +11464,8 @@
 "B0CVLBWVQ6": {
 "album": "Year of the Hare [EP]",
 "artista": "Fucked Up",
+"bandcamp": "https://fuckedup.bandcamp.com/album/year-of-the-hare",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": 70,
 "quando": "2026-11-25T15:02",
 "url": "https://www.metacritic.com/music/year-of-the-hare-ep/fucked-up/critic-reviews/"
@@ -10763,9 +11490,9 @@
 },
 "B0CVNGRDLT": {
 "bandcamp": "https://thelostines.bandcamp.com/album/meet-the-lostines",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CVNGY4R4": {
 "nota": null,
@@ -10829,15 +11556,15 @@
 },
 "B0CW3KVB5L": {
 "bandcamp": "https://melts.bandcamp.com/album/field-theory",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CW3NT2LQ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CW3QD4PT": {
 "album": "Hex Dealer",
@@ -10848,9 +11575,9 @@
 },
 "B0CW6LGBCH": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CW7FY97X": {
 "nota": null,
@@ -10866,6 +11593,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0CWBS4NJK": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CWC35R74": {
 "nota": null,
 "quando": "2026-11-25T15:02"
@@ -10876,9 +11609,9 @@
 },
 "B0CWDFG8KH": {
 "bandcamp": "https://joekaplow.bandcamp.com/album/posh-poodle-krystal-and-toe",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CWDGMNHS": {
 "bandcamp": "https://uniqueleaderrecords.bandcamp.com/album/devoid-of-love-light",
@@ -10900,9 +11633,9 @@
 },
 "B0CWLRPPBN": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CWN5913J": {
 "bandcamp": null,
@@ -10914,11 +11647,21 @@
 "nota": null,
 "quando": "2026-11-25T15:02"
 },
+"B0CWPGC189": {
+"bandcamp": "https://silverada.bandcamp.com/album/silverada",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0CWPVQN9Q": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
+},
+"B0CWRXPQRY": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CWS31MHX": {
 "bandcamp": "https://audreypowne.bandcamp.com/album/from-the-fire",
@@ -10932,15 +11675,21 @@
 },
 "B0CWS3BSDH": {
 "bandcamp": "https://dottimerecords.bandcamp.com/album/sensual",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
+},
+"B0CWS5BFP2": {
+"bandcamp": "https://sugarayrayford.bandcamp.com/album/human-decency",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CWSJD3KW": {
 "bandcamp": "https://caoilfhionnrose.bandcamp.com/album/constellation",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CWVGG8S6": {
 "nota": null,
@@ -10990,15 +11739,19 @@
 },
 "B0CX7JKHMB": {
 "bandcamp": "https://nathanielrussell.bandcamp.com/album/songs-of",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CX9CCXQ6": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0CXF8QWGW": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CXGXFWB8": {
 "bandcamp": "https://adeemtheartist.bandcamp.com/album/anniversary",
@@ -11011,10 +11764,14 @@
 "quando": "2026-12-04T09:55"
 },
 "B0CXL87Y6Y": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-06T17:12"
+"quando": "2026-12-26T18:46"
 },
 "B0CXMCH5TN": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
@@ -11035,6 +11792,8 @@
 "quando": "2026-12-12T17:40"
 },
 "B0CXSKGYDG": {
+"bandcamp": "https://johnmulaney.bandcamp.com/album/baby-j-1",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -11092,6 +11851,18 @@
 "B0CYFJWBRV": {
 "nota": null,
 "quando": "2026-11-03T20:14"
+},
+"B0CYGRX9WH": {
+"bandcamp": "https://fourstrokebaron.bandcamp.com/album/data-diamond",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B0CYGS3PGR": {
+"bandcamp": "https://goat.bandcamp.com/album/the-gallows-pole-original-score",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0CYHD8TNY": {
 "bandcamp": "https://wyndhambaird.bandcamp.com/album/after-the-morning",
@@ -11225,15 +11996,15 @@
 },
 "B0CZTSKXTZ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0CZTVH49B": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CZTVKXDY": {
 "bandcamp": "https://oliverwoodmusic.bandcamp.com/album/fat-cat-silhouette",
@@ -11243,9 +12014,9 @@
 },
 "B0CZTW8D3G": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0CZW9GTQZ": {
 "nota": null,
@@ -11305,11 +12076,17 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0D1GS3DWV": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D1GSBYLD": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0D1MRZKKX": {
 "bandcamp": "https://ajleebluesummit.bandcamp.com/album/city-of-glass",
@@ -11349,11 +12126,15 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
-"B0D22ZGLJT": {
-"bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"B0D1YP3NWD": {
+"bandcamp": "https://masterwilburnburchette.bandcamp.com/album/opens-the-seven-gates-of-transcendental-consciousness",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
+},
+"B0D22ZGLJT": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0D234BW94": {
 "bandcamp": "https://jeffpark.bandcamp.com/album/dark-and-deep",
@@ -11412,6 +12193,10 @@
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
+"B0D2KCBB3M": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D2L8569R": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -11429,6 +12214,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0D2RXPY6W": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0D2V66DM6": {
 "bandcamp": null,
@@ -11448,9 +12237,9 @@
 },
 "B0D33TLNFG": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0D33VV33C": {
 "nota": null,
@@ -11502,6 +12291,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0D3R7L2BZ": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D3RD3SV5": {
 "nota": null,
 "quando": "2026-11-02T17:21"
@@ -11534,6 +12327,12 @@
 "nota": null,
 "quando": "2026-11-14T07:31"
 },
+"B0D47SGCMQ": {
+"bandcamp": "https://asiwyfa.bandcamp.com/album/megafauna",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D49VMT8P": {
 "bandcamp": "https://maita.bandcamp.com/album/want",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -11548,9 +12347,9 @@
 },
 "B0D4G7SDMV": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0D4GC657T": {
 "bandcamp": null,
@@ -11627,6 +12426,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0D54JMQJ5": {
+"bandcamp": "https://kanaanband.bandcamp.com/album/langt-langt-vekk",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D58GP4NS": {
 "bandcamp": "https://wayneescofferysmoke.bandcamp.com/album/alone",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -11639,11 +12444,13 @@
 },
 "B0D5J5MBNR": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0D5N2G9PZ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -11669,9 +12476,9 @@
 },
 "B0D5Y49K78": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0D63G6214": {
 "bandcamp": "https://liambenzvi.bandcamp.com/album/and-his-splash-band",
@@ -11680,8 +12487,10 @@
 "quando": "2026-11-29T19:22"
 },
 "B0D63KR51V": {
+"bandcamp": "https://shovelsandrope.bandcamp.com/album/something-is-working-up-above-my-head",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
 },
 "B0D6548B5M": {
 "bandcamp": "https://yogisoul.bandcamp.com/album/let-tha-dopeness-begin",
@@ -11695,9 +12504,9 @@
 },
 "B0D6C1S7BM": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0D6CP4M57": {
 "album": "One of a Kind",
@@ -11744,15 +12553,26 @@
 },
 "B0D6M7QC3P": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
+},
+"B0D6W53WY7": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0D6XGQ664": {
 "album": "Hole Erth",
 "artista": "Toro y Moi",
 "nota": 76,
 "quando": "2026-11-02T17:21",
+"url": "https://www.metacritic.com/music/hole-erth/toro-y-moi/critic-reviews/"
+},
+"B0D6XJBJ77": {
+"album": "Hole Erth",
+"artista": "Toro y Moi",
+"nota": 76,
+"quando": "2026-12-26T18:46",
 "url": "https://www.metacritic.com/music/hole-erth/toro-y-moi/critic-reviews/"
 },
 "B0D6ZV25HR": {
@@ -11796,6 +12616,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0D7MZCLGS": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D7PNHVHQ": {
 "bandcamp": "https://cassmccombs.bandcamp.com/album/prefection",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -11808,17 +12632,29 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0D7ZBHQRL": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D7ZBHWP5": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0D84FN2HX": {
+"bandcamp": "https://makotokawashima.bandcamp.com/album/zoe",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D8BXDRR7": {
 "bandcamp": "https://bobsumner.bandcamp.com/album/some-place-to-rest-easy-2",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0D8CZ5RLL": {
 "bandcamp": null,
@@ -11834,9 +12670,9 @@
 },
 "B0D8QRJM2X": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0D8QSJC1S": {
 "bandcamp": null,
@@ -11880,6 +12716,15 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B0D9HSY78T": {
+"album": "White Roses, My God",
+"artista": "Alan Sparhawk",
+"bandcamp": "https://alansparhawk.bandcamp.com/album/white-roses-my-god",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": 81,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/white-roses-my-god/alan-sparhawk/critic-reviews/"
+},
 "B0D9KZNGDH": {
 "nota": null,
 "quando": "2026-11-05T11:22"
@@ -11896,15 +12741,23 @@
 "nota": null,
 "quando": "2026-11-25T15:02"
 },
+"B0D9MKQVT6": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0D9ML3H1H": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
 "B0D9PGZPT2": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0D9QVGCB3": {
 "album": "Boys These Days",
@@ -11928,6 +12781,8 @@
 "quando": "2026-12-12T17:40"
 },
 "B0D9SQB1DR": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -11959,11 +12814,15 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B0DB8LHZLX": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0DB8WPXQW": {
 "bandcamp": "https://colinstetson.bandcamp.com/album/the-love-it-took-to-leave-you",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DB8WSYDK": {
 "nota": null,
@@ -11991,15 +12850,15 @@
 },
 "B0DBNXWZF1": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DBRB2R7B": {
 "bandcamp": "https://ninaryser.bandcamp.com/album/water-giants",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DC14D2ND": {
 "nota": null,
@@ -12017,9 +12876,9 @@
 },
 "B0DCCFSSTN": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DCGJ548Q": {
 "bandcamp": "https://thecopyrights.bandcamp.com/album/new-ghosts",
@@ -12044,9 +12903,9 @@
 },
 "B0DCTZWFDN": {
 "bandcamp": "https://kingstingray.bandcamp.com/album/for-the-dreams",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DD4GMT4H": {
 "bandcamp": null,
@@ -12080,13 +12939,17 @@
 },
 "B0DFBQR1WV": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DFHS6TW2": {
 "nota": null,
 "quando": "2026-12-12T17:40"
+},
+"B0DFMPJQMH": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0DFTY5FKC": {
 "bandcamp": "https://gatekeepers-official.bandcamp.com/album/nostalgia-for-the-great-american-monoculture",
@@ -12111,6 +12974,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0DGDBT9CD": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0DGDDGQ46": {
 "bandcamp": "https://lawrecords.bandcamp.com/album/lifeline",
@@ -12138,6 +13005,12 @@
 "B0DGY4TZVW": {
 "nota": null,
 "quando": "2026-11-02T17:21"
+},
+"B0DH2TXQ14": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0DH52LVV3": {
 "bandcamp": null,
@@ -12177,9 +13050,9 @@
 },
 "B0DHLGP4CN": {
 "bandcamp": "https://dirtydollhouse.bandcamp.com/album/the-end",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DHLKGDKG": {
 "nota": null,
@@ -12198,9 +13071,17 @@
 "nota": null,
 "quando": "2026-11-02T17:21"
 },
-"B0DHYQJKTR": {
+"B0DHY4C988": {
+"bandcamp": "https://springhouse.bandcamp.com/album/from-now-to-ok",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-26T18:46"
+},
+"B0DHYQJKTR": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0DJ1Q1SC3": {
 "bandcamp": null,
@@ -12209,6 +13090,8 @@
 "quando": "2026-12-03T09:40"
 },
 "B0DJ38RJZ4": {
+"bandcamp": "https://tmbg.bandcamp.com/album/beast-of-horns",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -12220,9 +13103,9 @@
 },
 "B0DJ5QFVF2": {
 "bandcamp": "https://droneassembly.bandcamp.com/album/drone-assembly-2",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DJ8NW65D": {
 "album": "Humanhood",
@@ -12235,9 +13118,9 @@
 },
 "B0DJGJ6D3T": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DJRRQJHV": {
 "bandcamp": null,
@@ -12246,6 +13129,8 @@
 "quando": "2026-11-25T15:02"
 },
 "B0DJTGMSC7": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
@@ -12257,9 +13142,9 @@
 },
 "B0DK7GTMQT": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DK9TL6Q5": {
 "bandcamp": null,
@@ -12290,11 +13175,18 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0DLBTYLJN": {
+"album": "Based on a T.R.U. Story",
+"artista": "2 Chainz",
+"nota": 55,
+"quando": "2026-12-26T18:46",
+"url": "https://www.metacritic.com/music/based-on-a-tru-story/2-chainz/critic-reviews/"
+},
 "B0DLBXFS8R": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DLH3ZLCW": {
 "bandcamp": null,
@@ -12331,6 +13223,10 @@
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/mr-luck-ms-doom/the-delines/critic-reviews/"
 },
+"B0DMJVKBCN": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0DMPDW9CF": {
 "bandcamp": "https://hayescarll.bandcamp.com/album/little-rock",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -12345,9 +13241,9 @@
 },
 "B0DMTJ4NC7": {
 "bandcamp": "https://stinkyhc.bandcamp.com/album/solace",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DMWK8W81": {
 "bandcamp": null,
@@ -12383,6 +13279,10 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0DNSTNVRL": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0DNWR234L": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -12395,9 +13295,9 @@
 },
 "B0DP4GDM5Q": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DP57FRVF": {
 "bandcamp": null,
@@ -12457,6 +13357,10 @@
 "nota": null,
 "quando": "2026-12-11T09:34"
 },
+"B0DQS63KN7": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0DQTFR2YQ": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -12465,9 +13369,9 @@
 },
 "B0DQTKNZTW": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DQVFG7R7": {
 "bandcamp": null,
@@ -12540,12 +13444,16 @@
 "quando": "2026-11-25T15:02"
 },
 "B0DSG9TN6K": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
 "B0DSGCGTT1": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DSQB7GP3": {
 "bandcamp": null,
@@ -12559,9 +13467,9 @@
 },
 "B0DSTCLND3": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DT1JHBYT": {
 "bandcamp": "https://wyldlife.bandcamp.com/album/sorted",
@@ -12580,9 +13488,9 @@
 },
 "B0DT4NXTYD": {
 "bandcamp": "https://champianfulton.bandcamp.com/album/at-home",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DT4STBX8": {
 "bandcamp": "https://flypaper.bandcamp.com/album/big-nada-another-orbit-lp",
@@ -12596,6 +13504,12 @@
 "nota": null,
 "quando": "2026-11-22T19:57"
 },
+"B0DT78DHRZ": {
+"bandcamp": "https://kassivalazza.bandcamp.com/album/from-newman-street",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0DTBNZNM8": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -12603,12 +13517,12 @@
 "quando": "2026-12-03T09:40"
 },
 "B0DTFB1MQR": {
-"bandcamp": "https://trousdale.bandcamp.com/album/growing-pains",
-"bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DTP19S98": {
+"bandcamp": "https://population2.bandcamp.com/album/maintenant-jamais",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -12671,7 +13585,19 @@
 "nota": null,
 "quando": "2026-12-06T09:51"
 },
+"B0DVM2YMTF": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B0DVSWHK4B": {
+"bandcamp": "https://idleheirs.bandcamp.com/album/life-is-violence",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0DVSXFC29": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
@@ -12685,11 +13611,23 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B0DVZQQSLR": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0DW26WSKL": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-15T10:13"
+},
+"B0DW4BX5NK": {
+"bandcamp": "https://watchhouse.bandcamp.com/album/rituals",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0DW4DKNGP": {
 "nota": null,
@@ -12697,9 +13635,9 @@
 },
 "B0DW4DYXKF": {
 "bandcamp": "https://mattstagraham.bandcamp.com/album/yellow-paint",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DW6V7P68": {
 "album": "Anxious",
@@ -12736,9 +13674,9 @@
 },
 "B0DX2TR241": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DX7J1RYJ": {
 "bandcamp": null,
@@ -12796,21 +13734,31 @@
 },
 "B0DXVVP82T": {
 "bandcamp": "https://cdsm.bandcamp.com/album/convertible-hearse",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
+},
+"B0DXW3JWCV": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0DXYNM7VB": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-26T10:19"
+"quando": "2026-12-26T18:46"
 },
 "B0DY1WZGPD": {
 "bandcamp": "https://juanitajuan.bandcamp.com/album/jungle-cruise",
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0DYGVB96X": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0DYK64NP7": {
 "bandcamp": "https://theairport77s.bandcamp.com/album/dont-let-go",
@@ -12819,6 +13767,8 @@
 "quando": "2026-12-14T10:11"
 },
 "B0DYK7453C": {
+"bandcamp": "https://nowindowsmusic.bandcamp.com/album/the-great-traitor",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
@@ -12830,21 +13780,27 @@
 },
 "B0DYPB9TDT": {
 "bandcamp": "https://threelayercake.bandcamp.com/album/sounds-the-color-of-grounds-2",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0DYPJFFX6": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
+},
+"B0DYYW8ZQ5": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0DZ2W6DTL": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0DZ2WCMZ6": {
 "bandcamp": null,
@@ -12866,6 +13822,12 @@
 "nota": null,
 "quando": "2026-11-22T19:57"
 },
+"B0DZK3JCMT": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0DZNQKFMZ": {
 "bandcamp": "https://carolynwonderland.bandcamp.com/album/truth-is",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -12878,6 +13840,10 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B0F142ZKDJ": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0F193S99J": {
 "nota": null,
 "quando": "2026-11-09T09:49"
@@ -12886,11 +13852,21 @@
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
+"B0F194RXVD": {
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0F19D3KS4": {
 "bandcamp": "https://emahoytsegemariamgebru.bandcamp.com/album/church-of-kidane-mehret",
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0F19D8J41": {
+"bandcamp": "https://thinklikeakey.bandcamp.com/album/hell-hound-the-lost-1971-cbs-album",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0F1BKRJG1": {
 "bandcamp": null,
@@ -12900,15 +13876,21 @@
 },
 "B0F1G6WC3R": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0F1GH7RNC": {
 "bandcamp": "https://liamfinn.bandcamp.com/album/hyperverse",
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-12T17:40"
+},
+"B0F1KX2PJK": {
+"bandcamp": "https://leftoversalmon.bandcamp.com/album/lets-party-about-it",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0F1LVX76J": {
 "bandcamp": "https://florry.bandcamp.com/album/sounds-like",
@@ -12942,9 +13924,9 @@
 },
 "B0F1ZC4YWV": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-24T17:07"
+"quando": "2026-12-26T18:46"
 },
 "B0F25G33JK": {
 "bandcamp": null,
@@ -12954,15 +13936,23 @@
 },
 "B0F25LP4J5": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
+},
+"B0F29W41ZN": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0F2FZXX5M": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0F2GNXFH2": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
@@ -12971,6 +13961,10 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-11-29T19:22"
+},
+"B0F2NB7RCQ": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0F2Z48TKT": {
 "bandcamp": null,
@@ -13003,6 +13997,10 @@
 "B0F3PCMYBV": {
 "nota": null,
 "quando": "2026-12-12T17:40"
+},
+"B0F3TYHPXD": {
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0F3V4N2C7": {
 "bandcamp": null,
@@ -13102,6 +14100,12 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B0F4YCSVLM": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
 "B0F4YWXBCB": {
 "bandcamp": "https://danmangan.bandcamp.com/album/natural-light",
 "bandcamp_quando": "2026-12-15T18:27",
@@ -13114,9 +14118,9 @@
 },
 "B0F5HWKRPT": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0F5J51NR2": {
 "bandcamp": null,
@@ -13142,9 +14146,9 @@
 },
 "B0F5NBTS62": {
 "bandcamp": "https://jmirecordings.bandcamp.com/album/flutes-strings",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0F63PTHY8": {
 "bandcamp": null,
@@ -13166,9 +14170,9 @@
 },
 "B0F6KMF9TK": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0F6PW8PLK": {
 "bandcamp": null,
@@ -13208,31 +14212,39 @@
 },
 "B0F6Z1TWMH": {
 "bandcamp": "https://nathansalsburg.bandcamp.com/album/ipsa-corpora",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0F6Z9SMF9": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
 "quando": "2026-11-29T19:22"
 },
 "B0F71Z96LN": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-26T18:46"
 },
 "B0F79P9K48": {
 "bandcamp": "https://bloodshotbill.bandcamp.com/album/so-fed-up",
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-26T18:46",
 "nota": null,
-"quando": "2026-11-22T19:57"
+"quando": "2026-12-26T18:46"
 },
 "B0F7M5H4M1": {
 "bandcamp": "https://rainparadelabel51.bandcamp.com/album/last-stop-on-the-underground",
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0F7RQP4ZX": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0F8LYBNLV": {
 "album": "Crown Of Roses",
@@ -13250,6 +14262,18 @@
 "B0FBX7XDBK": {
 "nota": null,
 "quando": "2026-11-02T17:21"
+},
+"B0FG87BCLZ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
+},
+"B0FPMNTWR4": {
+"bandcamp": "https://anafrangoeletrico.bandcamp.com/album/a-sua-divers-o-n-o-tem-nada-n-o",
+"bandcamp_quando": "2026-12-26T18:46",
+"nota": null,
+"quando": "2026-12-26T18:46"
 },
 "B0H736389Q": {
 "nota": null,
