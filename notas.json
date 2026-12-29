@@ -510,8 +510,10 @@
 "quando": "2026-12-09T09:29"
 },
 "B00BHWG2F2": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-29T09:24"
 },
 "B00BMUKZO8": {
 "bandcamp": null,
@@ -1045,6 +1047,12 @@
 "B00WVN2D5O": {
 "nota": null,
 "quando": "2026-11-19T07:59"
+},
+"B00XA0O346": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-29T09:24",
+"nota": null,
+"quando": "2026-12-29T09:24"
 },
 "B00XCDUA7A": {
 "bandcamp": null,
@@ -2382,8 +2390,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0788XQ1BZ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
-"quando": "2026-11-05T11:22"
+"quando": "2026-12-29T09:24"
 },
 "B0788XRYD6": {
 "bandcamp": null,
@@ -2705,8 +2715,10 @@
 "quando": "2026-11-20T10:18"
 },
 "B07D5952NB": {
+"bandcamp": "https://withconfidence.bandcamp.com/album/love-and-loathing",
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-29T09:24"
 },
 "B07D5QY7XF": {
 "bandcamp": null,
@@ -3001,8 +3013,10 @@
 "quando": "2026-12-14T10:11"
 },
 "B07HQ9XT8F": {
+"bandcamp": "https://billjustis.bandcamp.com/album/raunchy-other-great-instrumentals",
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2026-12-29T09:24"
 },
 "B07HSLV94Y": {
 "bandcamp": null,
@@ -3152,6 +3166,12 @@
 "nota": null,
 "quando": "2026-11-04T10:20"
 },
+"B07KZ3ZNSZ": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-29T09:24",
+"nota": null,
+"quando": "2026-12-29T09:24"
+},
 "B07KZKCFYG": {
 "album": "Nuthin' 2 Prove",
 "artista": "Lil Yachty",
@@ -3237,6 +3257,12 @@
 "nota": 78,
 "quando": "2026-11-02T17:21",
 "url": "https://www.metacritic.com/music/boat/pip-blom/critic-reviews/"
+},
+"B07MWXTT2B": {
+"bandcamp": "https://youthfountain.bandcamp.com/album/letters-to-our-former-selves",
+"bandcamp_quando": "2026-12-29T09:24",
+"nota": null,
+"quando": "2026-12-29T09:24"
 },
 "B07MX1TFHH": {
 "bandcamp": null,
@@ -3957,6 +3983,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-12T17:40"
+},
+"B081KRTDNW": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-29T09:24",
+"nota": null,
+"quando": "2026-12-29T09:24"
 },
 "B081KRTDV9": {
 "bandcamp": "https://willsextonmemphis.bandcamp.com/album/dont-walk-the-darkness",
@@ -6537,6 +6569,8 @@
 "quando": "2026-11-02T17:21"
 },
 "B09WYW3C2X": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
@@ -6739,9 +6773,9 @@
 },
 "B09ZPGGXMZ": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-29T09:24"
 },
 "B09ZQ7V8LW": {
 "bandcamp": null,
@@ -8615,9 +8649,9 @@
 },
 "B0BZJRR7RP": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-29T09:24"
 },
 "B0BZK732BK": {
 "bandcamp": null,
@@ -8671,8 +8705,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B0BZXVGTZC": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
-"quando": "2026-11-25T15:02"
+"quando": "2026-12-29T09:24"
 },
 "B0BZZLV4TM": {
 "bandcamp": "https://kurtbaker.bandcamp.com/album/rock-n-roll-club",
@@ -11954,6 +11990,8 @@
 "quando": "2026-12-03T09:40"
 },
 "B0CXJLCQYC": {
+"bandcamp": null,
+"bandcamp_quando": "2026-12-29T09:24",
 "nota": null,
 "quando": "2026-12-04T09:55"
 },
@@ -14245,6 +14283,15 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0F3HYHRPJ": {
+"album": "My First Album",
+"artista": "Jessica Winter",
+"bandcamp": "https://jessicawinter.bandcamp.com/album/my-first-album",
+"bandcamp_quando": "2026-12-29T09:24",
+"nota": 78,
+"quando": "2026-12-29T09:24",
+"url": "https://www.metacritic.com/music/my-first-album/jessica-winter/critic-reviews/"
 },
 "B0F3JYKZ6W": {
 "bandcamp": null,
