@@ -1,13 +1,16 @@
 {
-"atualizado": "2026-12-31T17:09-03:00",
+"atualizado": "2027-01-01T09:23-03:00",
 "limite": 150.0,
 "primeira": false,
 "paginas": 93,
 "novos": [
-"B098RWWY9G",
-"B0DB65PZFH",
-"B0BLT3ZYCW",
-"B0BSXRH51H"
+"B077Y6Q2N6",
+"B071NGYF13",
+"B0DKC4ZD3N",
+"B006UFHGWY",
+"B073WD55NZ",
+"B0BWNXM2X5",
+"B01I0MYWF8"
 ],
 "jazz": [
 "B0D1VWKQK8",
@@ -41,13 +44,14 @@
 "B0DXYNM7VB",
 "B0DZPJRY9V",
 "B07FDQRK9Y",
-"B0C1P9Z655",
 "B0D9YXJFJF",
 "B0D84FN2HX",
+"B0C1P9Z655",
 "B0D58GP4NS",
 "B08ZW315M2",
 "B0DB8LHZLX",
-"B0DNSTNVRL"
+"B0DNSTNVRL",
+"B01I0MYWF8"
 ],
 "discos": [
 {
@@ -66,6 +70,15 @@
 "ano": "2019",
 "preco": 51.9,
 "foto": "https://m.media-amazon.com/images/I/81YwJw8RBlL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B07BGB8Y6M",
+"titulo": "Compacto A Man Without Qualities",
+"artista": "Vespas Mandarinas",
+"ano": "2019",
+"preco": 51.9,
+"foto": "https://m.media-amazon.com/images/I/91ge3jU5A9L._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -1072,6 +1085,15 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B07GVXBKFG",
+"titulo": "Split Tooth",
+"artista": "Tanya Tagaq",
+"ano": "2025",
+"preco": 84.96,
+"foto": "https://m.media-amazon.com/images/I/71dFL1HShsL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0988SR79Z",
 "titulo": "Due North",
 "artista": "KAZAR,LIAM",
@@ -1170,15 +1192,6 @@
 "ano": "2025",
 "preco": 85.87,
 "foto": "https://m.media-amazon.com/images/I/91X-zW-+JJL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B07GVXBKFG",
-"titulo": "Split Tooth",
-"artista": "Tanya Tagaq",
-"ano": "2025",
-"preco": 85.87,
-"foto": "https://m.media-amazon.com/images/I/71dFL1HShsL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
 {
@@ -4026,6 +4039,19 @@
 "bandcamp": "https://ninaryser.bandcamp.com/album/water-giants"
 },
 {
+"asin": "B07BQN12YK",
+"titulo": "Tomorrow's Daughter",
+"artista": "Matthew Sweet",
+"ano": "2018",
+"preco": 100.64,
+"foto": "https://m.media-amazon.com/images/I/91Wk8lUf0+L._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"nota": 73,
+"nota_url": "https://www.metacritic.com/music/tomorrows-daughter/matthew-sweet/critic-reviews/",
+"nota_desde": "2026-11-02T17:21",
+"bandcamp": "https://matthewsweet.bandcamp.com/album/tomorrows-daughter"
+},
+{
 "asin": "B004GA6PCC",
 "titulo": "Live in Aught Three",
 "artista": "",
@@ -4388,6 +4414,19 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B001CVCB08",
+"titulo": "Furr",
+"artista": "Blitzen Trapper",
+"ano": "2008",
+"preco": 102.32,
+"foto": "https://m.media-amazon.com/images/I/71XatiFVCUL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"nota": 80,
+"nota_url": "https://www.metacritic.com/music/furr/blitzen-trapper/critic-reviews/",
+"nota_desde": "2026-11-02T17:21",
+"bandcamp": "https://blitzentrapper.bandcamp.com/album/furr"
+},
+{
 "asin": "B0CGW4LGZC",
 "titulo": "House & Trance",
 "artista": "Crime In Stereo",
@@ -4406,6 +4445,15 @@
 "foto": "https://m.media-amazon.com/images/I/51l576dZNKL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00",
 "bandcamp": "https://jayejayle.bandcamp.com/album/after-alter"
+},
+{
+"asin": "B0C71DFZLK",
+"titulo": "20 Number Ones[Silver Metallic 2 LP]",
+"artista": "Thomas Rhett",
+"ano": "",
+"preco": 102.56,
+"foto": "https://m.media-amazon.com/images/I/A11QXhQGNFL._AC_UY218_.jpg",
+"visto": "2026-12-09T09:29-03:00"
 },
 {
 "asin": "B0CHM6P3V1",
@@ -4709,15 +4757,6 @@
 "foto": "https://m.media-amazon.com/images/I/81RF9HwadLL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00",
 "bandcamp": "https://thelostines.bandcamp.com/album/meet-the-lostines"
-},
-{
-"asin": "B07VFQMF81",
-"titulo": "May Your Kindness Remain",
-"artista": "",
-"ano": "",
-"preco": 103.95,
-"foto": "https://m.media-amazon.com/images/I/81L81bd7U-L._AC_UY218_.jpg",
-"visto": "2026-11-05T11:22-03:00"
 },
 {
 "asin": "B0BDFW1VCQ",
@@ -5263,19 +5302,6 @@
 "foto": "https://m.media-amazon.com/images/I/A1yoBTe31cL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00",
 "bandcamp": "https://liambenzvi.bandcamp.com/album/and-his-splash-band"
-},
-{
-"asin": "B001CVCB08",
-"titulo": "Furr",
-"artista": "Blitzen Trapper",
-"ano": "2008",
-"preco": 106.56,
-"foto": "https://m.media-amazon.com/images/I/71XatiFVCUL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"nota": 80,
-"nota_url": "https://www.metacritic.com/music/furr/blitzen-trapper/critic-reviews/",
-"nota_desde": "2026-11-02T17:21",
-"bandcamp": "https://blitzentrapper.bandcamp.com/album/furr"
 },
 {
 "asin": "B09VRR4LSH",
@@ -6471,19 +6497,6 @@
 "preco": 111.82,
 "foto": "https://m.media-amazon.com/images/I/61LVagLJbFL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
-},
-{
-"asin": "B07BQN12YK",
-"titulo": "Tomorrow's Daughter",
-"artista": "Matthew Sweet",
-"ano": "2018",
-"preco": 111.82,
-"foto": "https://m.media-amazon.com/images/I/91Wk8lUf0+L._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"nota": 73,
-"nota_url": "https://www.metacritic.com/music/tomorrows-daughter/matthew-sweet/critic-reviews/",
-"nota_desde": "2026-11-02T17:21",
-"bandcamp": "https://matthewsweet.bandcamp.com/album/tomorrows-daughter"
 },
 {
 "asin": "B09V8B5ZCC",
@@ -7796,15 +7809,6 @@
 "visto": "2026-12-03T09:40-03:00"
 },
 {
-"asin": "B0C71DFZLK",
-"titulo": "20 Number Ones[Silver Metallic 2 LP]",
-"artista": "Thomas Rhett",
-"ano": "",
-"preco": 118.48,
-"foto": "https://m.media-amazon.com/images/I/A11QXhQGNFL._AC_UY218_.jpg",
-"visto": "2026-12-09T09:29-03:00"
-},
-{
 "asin": "B09JJ9B42V",
 "titulo": "LP3",
 "artista": "Hippo Campus",
@@ -7947,6 +7951,15 @@
 "preco": 119.0,
 "foto": "https://m.media-amazon.com/images/I/81NCoLTyoFL._AC_UY218_.jpg",
 "visto": "2026-12-03T09:40-03:00"
+},
+{
+"asin": "B0BWV6KL79",
+"titulo": "The Moth, the Lizard, and the Secret Machines (180 Gram Vinyl, Colored Vinyl)",
+"artista": "",
+"ano": "",
+"preco": 119.03,
+"foto": "https://m.media-amazon.com/images/I/A1jGQlKPAdL._AC_UY218_.jpg",
+"visto": "2026-11-29T19:22-03:00"
 },
 {
 "asin": "B0CW3NT2LQ",
@@ -8107,13 +8120,13 @@
 "visto": "2026-11-03T15:59-03:00"
 },
 {
-"asin": "B0CYR3BN5S",
-"titulo": "Ain't No Peril",
-"artista": "Jim All Stars Jones",
-"ano": "2024",
-"preco": 119.7,
-"foto": "https://m.media-amazon.com/images/I/71WYCNZ4LcL._AC_UY218_.jpg",
-"visto": "2026-12-03T09:40-03:00"
+"asin": "B0BGNKJNFT",
+"titulo": "We The Kingdom [2 LP]",
+"artista": "We The Kingdom",
+"ano": "",
+"preco": 119.68,
+"foto": "https://m.media-amazon.com/images/I/71vi5jovXML._AC_UY218_.jpg",
+"visto": "2026-12-27T10:47-03:00"
 },
 {
 "asin": "B0CBSLMR5N",
@@ -8251,15 +8264,6 @@
 "preco": 120.17,
 "foto": "https://m.media-amazon.com/images/I/91cZclrg4PL._AC_UY218_.jpg",
 "visto": "2026-11-19T07:59-03:00"
-},
-{
-"asin": "B0C55NLP4C",
-"titulo": "Greatest Hits (180 Gram Vinyl, Colored Vinyl, Blue, Black, Limited Edition)",
-"artista": "",
-"ano": "2025",
-"preco": 120.18,
-"foto": "https://m.media-amazon.com/images/I/81adun0wB5L._AC_UY218_.jpg",
-"visto": "2026-12-03T09:40-03:00"
 },
 {
 "asin": "B0DX7J4748",
@@ -8497,6 +8501,15 @@
 "bandcamp": "https://shugotokumarumusic.bandcamp.com/album/toss"
 },
 {
+"asin": "B0C55NLP4C",
+"titulo": "Greatest Hits (180 Gram Vinyl, Colored Vinyl, Blue, Black, Limited Edition)",
+"artista": "",
+"ano": "2025",
+"preco": 121.49,
+"foto": "https://m.media-amazon.com/images/I/81adun0wB5L._AC_UY218_.jpg",
+"visto": "2026-12-03T09:40-03:00"
+},
+{
 "asin": "B0DV9RKJFL",
 "titulo": "Ghosts in the Garden",
 "artista": "Kris Delmhorst",
@@ -8642,6 +8655,15 @@
 "preco": 122.4,
 "foto": "https://m.media-amazon.com/images/I/71YK8GT+ODS._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
+},
+{
+"asin": "B077Y6Q2N6",
+"titulo": "Goin' Places",
+"artista": "The Jacksons",
+"ano": "2018",
+"preco": 122.42,
+"foto": "https://m.media-amazon.com/images/I/81rNDqS9JfL._AC_UY218_.jpg",
+"visto": "2027-01-01T09:23-03:00"
 },
 {
 "asin": "B08HTG8WFB",
@@ -9303,6 +9325,15 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B07PYJ3Y7S",
+"titulo": "Crow Jane Alley (Limited Edition, With CD)",
+"artista": "",
+"ano": "2025",
+"preco": 125.87,
+"foto": "https://m.media-amazon.com/images/I/81aTr0SrX1L._AC_UY218_.jpg",
+"visto": "2026-12-12T17:40-03:00"
+},
+{
 "asin": "B09F1N377Q",
 "titulo": "The Beautiful Liar [Marigold LP]",
 "artista": "X Ambassadors",
@@ -9818,6 +9849,16 @@
 "bandcamp": "https://richardbarbieri.bandcamp.com/album/stranger-inside"
 },
 {
+"asin": "B00U8GBGL8",
+"titulo": "Best of Gallagher",
+"artista": "Gallagher",
+"ano": "2025",
+"preco": 128.05,
+"foto": "https://m.media-amazon.com/images/I/71m8I+M02yS._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"bandcamp": "https://comedydynamics.bandcamp.com/album/best-of-gallagher"
+},
+{
 "asin": "B0C35TYMQB",
 "titulo": "Propane Tape / Bronze Tape - Gold/ red Splatter (Colored Vinyl, Red, Gold, Splatter)",
 "artista": "",
@@ -9871,16 +9912,6 @@
 "foto": "https://m.media-amazon.com/images/I/81jhzZR0YrL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00",
 "bandcamp": "https://photay.bandcamp.com/album/waking-hours"
-},
-{
-"asin": "B00U8GBGL8",
-"titulo": "Best of Gallagher",
-"artista": "Gallagher",
-"ano": "2025",
-"preco": 128.31,
-"foto": "https://m.media-amazon.com/images/I/71m8I+M02yS._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"bandcamp": "https://comedydynamics.bandcamp.com/album/best-of-gallagher"
 },
 {
 "asin": "B00CF0QKL6",
@@ -10049,15 +10080,6 @@
 "preco": 129.11,
 "foto": "https://m.media-amazon.com/images/I/61uWqyxt6GL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
-},
-{
-"asin": "B0BGNKJNFT",
-"titulo": "We The Kingdom [2 LP]",
-"artista": "We The Kingdom",
-"ano": "",
-"preco": 129.22,
-"foto": "https://m.media-amazon.com/images/I/71vi5jovXML._AC_UY218_.jpg",
-"visto": "2026-12-27T10:47-03:00"
 },
 {
 "asin": "B096TTTYK4",
@@ -10496,15 +10518,6 @@
 "bandcamp": "https://carolynwonderland.bandcamp.com/album/truth-is"
 },
 {
-"asin": "B0BV7HQS6H",
-"titulo": "JESUS CHANGED MY LIFE",
-"artista": "Katy Nichole",
-"ano": "2023",
-"preco": 131.55,
-"foto": "https://m.media-amazon.com/images/I/91qH9kv7VoL._AC_UY218_.jpg",
-"visto": "2026-12-12T17:40-03:00"
-},
-{
 "asin": "B0BLTN9W14",
 "titulo": "A Fistful of Peaches",
 "artista": "",
@@ -10577,24 +10590,6 @@
 "foto": "https://m.media-amazon.com/images/I/91-B7jRIUzL._AC_UY218_.jpg",
 "visto": "2026-12-03T09:40-03:00",
 "bandcamp": "https://sheherazaad.bandcamp.com/album/qasr"
-},
-{
-"asin": "B0C1P9Z655",
-"titulo": "Our Meanings And Our Feelings",
-"artista": "Michel Portal",
-"ano": "2025",
-"preco": 131.99,
-"foto": "https://m.media-amazon.com/images/I/71r3sA46F1L._AC_UY218_.jpg",
-"visto": "2026-12-12T17:40-03:00"
-},
-{
-"asin": "B0BWV6KL79",
-"titulo": "The Moth, the Lizard, and the Secret Machines (180 Gram Vinyl, Colored Vinyl)",
-"artista": "",
-"ano": "",
-"preco": 132.05,
-"foto": "https://m.media-amazon.com/images/I/A1jGQlKPAdL._AC_UY218_.jpg",
-"visto": "2026-11-29T19:22-03:00"
 },
 {
 "asin": "B0F3BCR2V4",
@@ -11270,6 +11265,15 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B071NGYF13",
+"titulo": "This One's For You",
+"artista": "Luke Combs",
+"ano": "",
+"preco": 136.28,
+"foto": "https://m.media-amazon.com/images/I/81el5+uA2ZL._AC_UY218_.jpg",
+"visto": "2027-01-01T09:23-03:00"
+},
+{
 "asin": "B0B61SBM5X",
 "titulo": "Live At Levitation (Colored Vinyl, Pink, Blue)",
 "artista": "",
@@ -11589,6 +11593,15 @@
 "visto": "2026-12-26T18:46-03:00"
 },
 {
+"asin": "B0C1P9Z655",
+"titulo": "Our Meanings And Our Feelings",
+"artista": "Michel Portal",
+"ano": "2025",
+"preco": 138.15,
+"foto": "https://m.media-amazon.com/images/I/71r3sA46F1L._AC_UY218_.jpg",
+"visto": "2026-12-12T17:40-03:00"
+},
+{
 "asin": "B0DYK7453C",
 "titulo": "The Great Traitor",
 "artista": "No Windows",
@@ -11691,15 +11704,6 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
-"asin": "B00MBNZFX6",
-"titulo": "Control",
-"artista": "",
-"ano": "2026",
-"preco": 138.61,
-"foto": "https://m.media-amazon.com/images/I/81svMjBO4RL._AC_UY218_.jpg",
-"visto": "2026-12-26T18:46-03:00"
-},
-{
 "asin": "B01K5840WK",
 "titulo": "All Night Live, Vol. 1",
 "artista": "The Mavericks",
@@ -11765,6 +11769,15 @@
 "visto": "2026-12-26T18:46-03:00"
 },
 {
+"asin": "B00MBNZFX6",
+"titulo": "Control",
+"artista": "",
+"ano": "2026",
+"preco": 138.84,
+"foto": "https://m.media-amazon.com/images/I/81svMjBO4RL._AC_UY218_.jpg",
+"visto": "2026-12-26T18:46-03:00"
+},
+{
 "asin": "B0CWLMRKGH",
 "titulo": "CENTRAL PARK 1974 (PINK VINYL)",
 "artista": "Melanie",
@@ -11773,15 +11786,6 @@
 "foto": "https://m.media-amazon.com/images/I/81SLGGsn3ML._AC_UY218_.jpg",
 "visto": "2026-12-12T17:40-03:00",
 "bandcamp": "https://melaniesafka.bandcamp.com/album/central-park-1974"
-},
-{
-"asin": "B09CC4JC91",
-"titulo": "Blind Willie McTell",
-"artista": "",
-"ano": "2025",
-"preco": 138.95,
-"foto": "https://m.media-amazon.com/images/I/61u-nymL-oL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B0C6YBPBB4",
@@ -11922,15 +11926,6 @@
 "visto": "2026-12-26T18:46-03:00"
 },
 {
-"asin": "B07PYJ3Y7S",
-"titulo": "Crow Jane Alley (Limited Edition, With CD)",
-"artista": "",
-"ano": "2025",
-"preco": 139.85,
-"foto": "https://m.media-amazon.com/images/I/81aTr0SrX1L._AC_UY218_.jpg",
-"visto": "2026-12-12T17:40-03:00"
-},
-{
 "asin": "B0C4V6L6LR",
 "titulo": "F.L.M. - Limited Edition Ochre Colored Vinyl",
 "artista": "Mel & Kim",
@@ -11947,16 +11942,6 @@
 "preco": 139.86,
 "foto": "https://m.media-amazon.com/images/I/81MObzNpTwL._AC_UY218_.jpg",
 "visto": "2026-12-26T18:46-03:00"
-},
-{
-"asin": "B0BZWNJDC3",
-"titulo": "LOVE WILL TEAR US APART (PURPLE/BLACK SPLATTER VINYL)",
-"artista": "Joy Division",
-"ano": "2023",
-"preco": 139.94,
-"foto": "https://m.media-amazon.com/images/I/71Uy2RRjDRL._AC_UY218_.jpg",
-"visto": "2026-11-01T20:08-03:00",
-"bandcamp": "https://joydivisionvinyl.bandcamp.com/album/love-will-tear-us-apart"
 },
 {
 "asin": "B0D9HSY78T",
@@ -12018,6 +12003,15 @@
 "visto": "2026-11-25T15:02-03:00"
 },
 {
+"asin": "B09CC4JC91",
+"titulo": "Blind Willie McTell",
+"artista": "",
+"ano": "2025",
+"preco": 140.29,
+"foto": "https://m.media-amazon.com/images/I/61u-nymL-oL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
+},
+{
 "asin": "B0CN2G64ST",
 "titulo": "KIDZ BOP 2024[Pop Star Pink LP]",
 "artista": "KIDZ BOP Kids",
@@ -12034,6 +12028,16 @@
 "preco": 140.34,
 "foto": "https://m.media-amazon.com/images/I/61nOcV2ZWKL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
+},
+{
+"asin": "B0BZWNJDC3",
+"titulo": "LOVE WILL TEAR US APART (PURPLE/BLACK SPLATTER VINYL)",
+"artista": "Joy Division",
+"ano": "2023",
+"preco": 140.37,
+"foto": "https://m.media-amazon.com/images/I/71Uy2RRjDRL._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00",
+"bandcamp": "https://joydivisionvinyl.bandcamp.com/album/love-will-tear-us-apart"
 },
 {
 "asin": "B009E9XANW",
@@ -12095,6 +12099,15 @@
 "preco": 140.61,
 "foto": "https://m.media-amazon.com/images/I/81ZzthUwwkL._AC_UY218_.jpg",
 "visto": "2026-12-26T18:46-03:00"
+},
+{
+"asin": "B07STGZMDJ",
+"titulo": "Wanted The Outlaws",
+"artista": "",
+"ano": "",
+"preco": 140.75,
+"foto": "https://m.media-amazon.com/images/I/81Wzbx0cS5L._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B08W7DWRC8",
@@ -12565,6 +12578,16 @@
 "bandcamp": "https://kassivalazza.bandcamp.com/album/from-newman-street"
 },
 {
+"asin": "B0DKC4ZD3N",
+"titulo": "7 Songs For Spiders",
+"artista": "Dax Riggs",
+"ano": "2025",
+"preco": 143.79,
+"foto": "https://m.media-amazon.com/images/I/81RnrdhnbFL._AC_UY218_.jpg",
+"visto": "2027-01-01T09:23-03:00",
+"bandcamp": "https://daxriggs.bandcamp.com/album/7-songs-for-spiders"
+},
+{
 "asin": "B0BSJJPJXW",
 "titulo": "GREAT BALLADS",
 "artista": "",
@@ -12572,6 +12595,18 @@
 "preco": 143.82,
 "foto": "https://m.media-amazon.com/images/I/61PvwDx9vML._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
+},
+{
+"asin": "B006UFHGWY",
+"titulo": "Young and Old",
+"artista": "Tennis",
+"ano": "",
+"preco": 143.83,
+"foto": "https://m.media-amazon.com/images/I/81jqzI6Iz5L._AC_UY218_.jpg",
+"visto": "2027-01-01T09:23-03:00",
+"nota": 68,
+"nota_url": "https://www.metacritic.com/music/young-old/tennis/critic-reviews/",
+"nota_desde": "2027-01-01T09:23"
 },
 {
 "asin": "B0D5Y49K78",
@@ -12690,6 +12725,15 @@
 "preco": 144.46,
 "foto": "https://m.media-amazon.com/images/I/91P-vJLatVL._AC_UY218_.jpg",
 "visto": "2026-12-26T18:46-03:00"
+},
+{
+"asin": "B073WD55NZ",
+"titulo": "Changing Shades",
+"artista": "Lil Smokies",
+"ano": "2025",
+"preco": 144.55,
+"foto": "https://m.media-amazon.com/images/I/91hDAiT71fL._AC_UY218_.jpg",
+"visto": "2027-01-01T09:23-03:00"
 },
 {
 "asin": "B0BSS5VKSL",
@@ -12833,6 +12877,15 @@
 "preco": 145.32,
 "foto": "https://m.media-amazon.com/images/I/61n0uZuJsyL._AC_UY218_.jpg",
 "visto": "2026-11-25T15:02-03:00"
+},
+{
+"asin": "B06XHL12LV",
+"titulo": "A King At Night (the Songs Of Bonnie Prince Billy)",
+"artista": "",
+"ano": "2025",
+"preco": 145.37,
+"foto": "https://m.media-amazon.com/images/I/81ttd2Gj-4L._AC_UY218_.jpg",
+"visto": "2026-11-01T20:08-03:00"
 },
 {
 "asin": "B0CBW9YPQ6",
@@ -13031,6 +13084,15 @@
 "nota_desde": "2026-12-03T09:40"
 },
 {
+"asin": "B0BWNXM2X5",
+"titulo": "PARTY favours (BABY PINK)",
+"artista": "Sir Chloe",
+"ano": "2023",
+"preco": 146.2,
+"foto": "https://m.media-amazon.com/images/I/71sfNVgUuvL._AC_UY218_.jpg",
+"visto": "2027-01-01T09:23-03:00"
+},
+{
 "asin": "B0CP4C3WN1",
 "titulo": "ALUNARIAN BELLMASTER (CLEAR/BLACK MARBLE VINYL/2LP)",
 "artista": "Aureole",
@@ -13122,7 +13184,7 @@
 "titulo": "One Day Week: Sum Up Broke",
 "artista": "",
 "ano": "",
-"preco": 146.57,
+"preco": 146.44,
 "foto": "https://m.media-amazon.com/images/I/91LBU2oFTIL._AC_UY218_.jpg",
 "visto": "2026-11-01T20:08-03:00"
 },
@@ -13251,6 +13313,24 @@
 "visto": "2026-11-01T20:08-03:00"
 },
 {
+"asin": "B010CGPTCK",
+"titulo": "Tangled (Songs From the Motion Picture)",
+"artista": "Various Artists",
+"ano": "",
+"preco": 147.33,
+"foto": "https://m.media-amazon.com/images/I/71tQe8-vECL._AC_UY218_.jpg",
+"visto": "2026-11-06T17:12-03:00"
+},
+{
+"asin": "B0CC51XM2K",
+"titulo": "One Step Ahead b/w Instrumental",
+"artista": "Sugar Minott",
+"ano": "2026",
+"preco": 147.41,
+"foto": "https://m.media-amazon.com/images/I/61Z004v0QOL._AC_UY218_.jpg",
+"visto": "2026-12-26T18:46-03:00"
+},
+{
 "asin": "B0BPCWNR6V",
 "titulo": "LOOKING BACK (PURPLE VINYL)",
 "artista": "Leon Russell",
@@ -13366,6 +13446,15 @@
 "preco": 147.85,
 "foto": "https://m.media-amazon.com/images/I/81LjA9vP8KL._AC_UY218_.jpg",
 "visto": "2026-12-26T18:46-03:00"
+},
+{
+"asin": "B01I0MYWF8",
+"titulo": "Sweetback",
+"artista": "Sweetback",
+"ano": "2016",
+"preco": 147.92,
+"foto": "https://m.media-amazon.com/images/I/71-aRqweDjL._AC_UY218_.jpg",
+"visto": "2027-01-01T09:23-03:00"
 },
 {
 "asin": "B0F142ZKDJ",
@@ -13573,6 +13662,16 @@
 "preco": 149.4,
 "foto": "https://m.media-amazon.com/images/I/91LhD-mSOvL._AC_UY218_.jpg",
 "visto": "2026-11-29T19:22-03:00"
+},
+{
+"asin": "B0997W2P6T",
+"titulo": "The Blurred Horizon",
+"artista": "Tuesday The Sky",
+"ano": "2025",
+"preco": 149.55,
+"foto": "https://m.media-amazon.com/images/I/71VkusFTQeS._AC_UY218_.jpg",
+"visto": "2026-12-26T18:46-03:00",
+"bandcamp": "https://tuesdaythesky.bandcamp.com/album/the-blurred-horizon"
 },
 {
 "asin": "B0CNY5NT9Z",

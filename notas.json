@@ -345,6 +345,15 @@
 "nota": null,
 "quando": "2026-12-12T17:40"
 },
+"B006UFHGWY": {
+"album": "Young & Old",
+"artista": "Tennis",
+"bandcamp": null,
+"bandcamp_quando": "2027-01-01T09:23",
+"nota": 68,
+"quando": "2027-01-01T09:23",
+"url": "https://www.metacritic.com/music/young-old/tennis/critic-reviews/"
+},
 "B006Y9ZJ5C": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -1515,6 +1524,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B01I0MYWF8": {
+"bandcamp": null,
+"bandcamp_quando": "2027-01-01T09:23",
+"nota": null,
+"quando": "2027-01-01T09:23"
+},
 "B01I1JCA4K": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -1939,8 +1954,10 @@
 "quando": "2026-12-03T09:40"
 },
 "B06XHL12LV": {
+"bandcamp": null,
+"bandcamp_quando": "2027-01-01T09:23",
 "nota": null,
-"quando": "2026-11-02T17:21"
+"quando": "2027-01-01T09:23"
 },
 "B06XHSQ8YD": {
 "nota": null,
@@ -2029,6 +2046,12 @@
 "nota": null,
 "quando": "2026-12-03T09:40"
 },
+"B071NGYF13": {
+"bandcamp": null,
+"bandcamp_quando": "2027-01-01T09:23",
+"nota": null,
+"quando": "2027-01-01T09:23"
+},
 "B071XKRQV3": {
 "bandcamp": null,
 "bandcamp_quando": "2026-12-15T18:27",
@@ -2111,6 +2134,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B073WD55NZ": {
+"bandcamp": null,
+"bandcamp_quando": "2027-01-01T09:23",
+"nota": null,
+"quando": "2027-01-01T09:23"
 },
 "B073YB627K": {
 "bandcamp": null,
@@ -2380,6 +2409,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B077Y6Q2N6": {
+"bandcamp": null,
+"bandcamp_quando": "2027-01-01T09:23",
+"nota": null,
+"quando": "2027-01-01T09:23"
 },
 "B0784RJ7TG": {
 "bandcamp": null,
@@ -4315,9 +4350,9 @@
 },
 "B0876ZL9D4": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2027-01-01T09:23",
 "nota": null,
-"quando": "2026-12-02T09:22"
+"quando": "2027-01-01T09:23"
 },
 "B087CP8634": {
 "bandcamp": null,
@@ -6091,9 +6126,9 @@
 },
 "B09MNNCHYG": {
 "bandcamp": null,
-"bandcamp_quando": "2026-12-15T18:27",
+"bandcamp_quando": "2027-01-01T09:23",
 "nota": null,
-"quando": "2026-12-02T09:22"
+"quando": "2027-01-01T09:23"
 },
 "B09MNVPY3M": {
 "bandcamp": null,
@@ -8476,6 +8511,12 @@
 "B0BWNPHV71": {
 "nota": null,
 "quando": "2026-11-02T17:21"
+},
+"B0BWNXM2X5": {
+"bandcamp": null,
+"bandcamp_quando": "2027-01-01T09:23",
+"nota": null,
+"quando": "2027-01-01T09:23"
 },
 "B0BWRKBV55": {
 "nota": null,
@@ -13458,6 +13499,12 @@
 "bandcamp_quando": "2026-12-15T18:27",
 "nota": null,
 "quando": "2026-12-03T09:40"
+},
+"B0DKC4ZD3N": {
+"bandcamp": "https://daxriggs.bandcamp.com/album/7-songs-for-spiders",
+"bandcamp_quando": "2027-01-01T09:23",
+"nota": null,
+"quando": "2027-01-01T09:23"
 },
 "B0DKG4ZVBJ": {
 "album": "California 37",
